@@ -1,0 +1,178 @@
+sites,phase,method,size,reference,occupations,pairs
+16,0.0,moments,96,exact,0.003391,0.010393
+16,0.0,moments,192,exact,0.002378,0.008244
+16,0.0,moments,384,exact,0.000925,0.006150
+60,0.0,moments,72,exact,0.003827,0.004525
+60,0.0,moments,96,exact,0.002737,0.003908
+60,0.0,moments,128,exact,0.002262,0.003435
+60,0.0,moments,192,exact,0.001299,0.002756
+60,0.0,moments,384,exact,0.000444,0.002091
+60,0.0,cores,13,exact,0.168162,0.155605
+60,0.0,cores,14,exact,0.044288,0.041404
+60,0.0,transverse,224,exact,0.000402,0.001144
+60,0.0,transverse,320,exact,0.000139,0.000646
+60,0.0,transverse,448,exact,0.000078,0.000302
+16,0.05,moments,96,exact,0.003866,0.009282
+16,0.05,moments,192,exact,0.001865,0.007104
+16,0.05,moments,384,exact,0.000662,0.005322
+60,0.05,moments,72,transverse 320,0.003177,0.003997
+60,0.05,moments,96,transverse 320,0.002091,0.003354
+60,0.05,moments,128,transverse 320,0.001714,0.002931
+60,0.05,moments,192,transverse 320,0.001014,0.002392
+60,0.05,moments,384,transverse 320,0.000442,0.001766
+60,0.05,cores,13,transverse 320,0.146288,0.127844
+60,0.05,cores,14,transverse 320,0.039191,0.035873
+60,0.05,transverse,224,transverse 320,0.000242,0.000712
+16,0.1,moments,96,exact,0.003589,0.007145
+16,0.1,moments,192,exact,0.001553,0.005146
+16,0.1,moments,384,exact,0.000506,0.003620
+60,0.1,moments,72,transverse 448,0.002807,0.003417
+60,0.1,moments,96,transverse 448,0.001908,0.002845
+60,0.1,moments,128,transverse 448,0.001624,0.002515
+60,0.1,moments,192,transverse 448,0.000920,0.001976
+60,0.1,moments,384,transverse 448,0.000324,0.001334
+60,0.1,cores,13,transverse 448,0.093202,0.072693
+60,0.1,cores,14,transverse 448,0.026273,0.023922
+60,0.1,transverse,224,transverse 448,0.000190,0.000694
+60,0.1,transverse,320,transverse 448,0.000062,0.000312
+16,0.15,moments,96,exact,0.004463,0.006105
+16,0.15,moments,192,exact,0.001487,0.003917
+16,0.15,moments,384,exact,0.000605,0.002403
+60,0.15,moments,72,transverse 320,0.003640,0.003423
+60,0.15,moments,96,transverse 320,0.002852,0.002826
+60,0.15,moments,128,transverse 320,0.001852,0.002164
+60,0.15,moments,192,transverse 320,0.000847,0.001491
+60,0.15,moments,384,transverse 320,0.000395,0.000903
+60,0.15,cores,13,transverse 320,0.037247,0.028663
+60,0.15,cores,14,transverse 320,0.011845,0.013167
+60,0.15,transverse,224,transverse 320,0.000154,0.000425
+16,0.2,moments,96,exact,0.004930,0.005483
+16,0.2,moments,192,exact,0.001608,0.003371
+16,0.2,moments,384,exact,0.000802,0.002051
+60,0.2,moments,72,transverse 448,0.004579,0.003768
+60,0.2,moments,96,transverse 448,0.003180,0.002796
+60,0.2,moments,128,transverse 448,0.001959,0.001995
+60,0.2,moments,192,transverse 448,0.001163,0.001373
+60,0.2,moments,384,transverse 448,0.000668,0.000865
+60,0.2,cores,13,transverse 448,0.005525,0.009768
+60,0.2,cores,14,transverse 448,0.002766,0.008173
+60,0.2,transverse,224,transverse 448,0.000249,0.000514
+60,0.2,transverse,320,transverse 448,0.000094,0.000269
+16,0.3,moments,96,exact,0.004004,0.004630
+16,0.3,moments,192,exact,0.002759,0.003482
+16,0.3,moments,384,exact,0.001472,0.002282
+60,0.3,moments,72,transverse 320,0.004587,0.003602
+60,0.3,moments,96,transverse 320,0.003621,0.002892
+60,0.3,moments,128,transverse 320,0.003029,0.002404
+60,0.3,moments,192,transverse 320,0.002354,0.001902
+60,0.3,moments,384,transverse 320,0.001238,0.001027
+60,0.3,cores,13,transverse 320,0.006849,0.008577
+60,0.3,cores,14,transverse 320,0.004083,0.006913
+60,0.3,transverse,224,transverse 320,0.000318,0.000388
+16,0.4,moments,96,exact,0.003947,0.004669
+16,0.4,moments,192,exact,0.002198,0.003372
+16,0.4,moments,384,exact,0.001769,0.002462
+60,0.4,moments,48,transverse 448,0.006513,0.004985
+60,0.4,moments,64,transverse 448,0.005914,0.004553
+60,0.4,moments,72,transverse 448,0.005205,0.004017
+60,0.4,moments,96,transverse 448,0.002645,0.002316
+60,0.4,moments,128,transverse 448,0.002294,0.002047
+60,0.4,moments,192,transverse 448,0.001452,0.001423
+60,0.4,moments,256,transverse 448,0.001518,0.001346
+60,0.4,moments,384,transverse 448,0.001224,0.001040
+60,0.4,cores,11,transverse 448,0.037082,0.028314
+60,0.4,cores,12,transverse 448,0.013736,0.012206
+60,0.4,cores,13,transverse 448,0.002020,0.006447
+60,0.4,cores,14,transverse 448,0.000781,0.005356
+60,0.4,cores,15,transverse 448,0.000382,0.004705
+60,0.4,transverse,96,transverse 448,0.001632,0.001546
+60,0.4,transverse,160,transverse 448,0.000922,0.000898
+60,0.4,transverse,224,transverse 448,0.000551,0.000586
+60,0.4,transverse,320,transverse 448,0.000190,0.000256
+60,0.4,"moments, not projected",96,transverse 448,0.002831,0.002452
+60,0.4,"processor, raw",0,transverse 448,0.013034,0.010506
+60,0.4,"processor, readout mitigation",0,transverse 448,0.012440,0.009904
+60,0.4,"processor, readout mitigation and decay recovery",0,transverse 448,0.009805,0.007788
+60,0.4,"processor, readout mitigation and decay recovery, projected",0,transverse 448,0.008023,0.006323
+16,0.6,moments,96,exact,0.004998,0.005629
+16,0.6,moments,192,exact,0.002300,0.003659
+16,0.6,moments,384,exact,0.001797,0.002511
+60,0.6,moments,72,transverse 448,0.003707,0.003334
+60,0.6,moments,96,transverse 448,0.003364,0.003056
+60,0.6,moments,128,transverse 448,0.002257,0.002346
+60,0.6,moments,192,transverse 448,0.001857,0.001870
+60,0.6,moments,384,transverse 448,0.001619,0.001360
+60,0.6,cores,13,transverse 448,0.002414,0.006230
+60,0.6,cores,14,transverse 448,0.001055,0.003856
+60,0.6,transverse,224,transverse 448,0.000445,0.000521
+60,0.6,transverse,320,transverse 448,0.000244,0.000272
+16,0.8,moments,96,exact,0.006022,0.006270
+16,0.8,moments,192,exact,0.003740,0.004112
+16,0.8,moments,384,exact,0.002691,0.002645
+60,0.8,moments,72,transverse 448,0.005737,0.004776
+60,0.8,moments,96,transverse 448,0.006248,0.004899
+60,0.8,moments,128,transverse 448,0.004476,0.003631
+60,0.8,moments,192,transverse 448,0.003939,0.003125
+60,0.8,moments,384,transverse 448,0.002543,0.001911
+60,0.8,cores,13,transverse 448,0.002446,0.003645
+60,0.8,cores,14,transverse 448,0.001491,0.002816
+60,0.8,transverse,224,transverse 448,0.000274,0.000404
+60,0.8,transverse,320,transverse 448,0.000165,0.000218
+16,1.0,moments,96,exact,0.006019,0.006388
+16,1.0,moments,192,exact,0.005146,0.004486
+16,1.0,moments,384,exact,0.002675,0.002364
+60,1.0,moments,72,transverse 320,0.009695,0.007350
+60,1.0,moments,96,transverse 320,0.008238,0.006222
+60,1.0,moments,128,transverse 320,0.005975,0.004557
+60,1.0,moments,192,transverse 320,0.006567,0.004789
+60,1.0,moments,384,transverse 320,0.002215,0.001663
+60,1.0,cores,13,transverse 320,0.003870,0.003762
+60,1.0,cores,14,transverse 320,0.002210,0.002683
+60,1.0,transverse,224,transverse 320,0.000174,0.000280
+16,1.2,moments,96,exact,0.005681,0.006087
+16,1.2,moments,192,exact,0.005391,0.004418
+16,1.2,moments,384,exact,0.002581,0.002215
+60,1.2,moments,72,transverse 320,0.010040,0.007522
+60,1.2,moments,96,transverse 320,0.006542,0.005063
+60,1.2,moments,128,transverse 320,0.005483,0.004218
+60,1.2,moments,192,transverse 320,0.006377,0.004615
+60,1.2,moments,384,transverse 320,0.002572,0.001885
+60,1.2,cores,13,transverse 320,0.005400,0.004490
+60,1.2,cores,14,transverse 320,0.003238,0.003073
+60,1.2,transverse,224,transverse 320,0.000233,0.000275
+16,1.5708,moments,96,exact,0.004494,0.005648
+16,1.5708,moments,192,exact,0.006984,0.005292
+16,1.5708,moments,384,exact,0.002795,0.002306
+60,1.5708,moments,72,transverse 448,0.008102,0.006243
+60,1.5708,moments,96,transverse 448,0.005557,0.004418
+60,1.5708,moments,128,transverse 448,0.005759,0.004352
+60,1.5708,moments,192,transverse 448,0.007414,0.005362
+60,1.5708,moments,384,transverse 448,0.002498,0.001841
+60,1.5708,cores,13,transverse 448,0.005254,0.004376
+60,1.5708,cores,14,transverse 448,0.003281,0.003081
+60,1.5708,transverse,224,transverse 448,0.000352,0.000352
+60,1.5708,transverse,320,transverse 448,0.000192,0.000179
+16,2.4,moments,96,exact,0.009133,0.008258
+16,2.4,moments,192,exact,0.007382,0.006119
+16,2.4,moments,384,exact,0.003501,0.003113
+60,2.4,moments,72,transverse 320,0.009251,0.007081
+60,2.4,moments,96,transverse 320,0.009554,0.007066
+60,2.4,moments,128,transverse 320,0.008481,0.006296
+60,2.4,moments,192,transverse 320,0.007719,0.005638
+60,2.4,moments,384,transverse 320,0.003161,0.002363
+60,2.4,cores,13,transverse 320,0.002791,0.004005
+60,2.4,cores,14,transverse 320,0.001327,0.002961
+60,2.4,transverse,224,transverse 320,0.000203,0.000306
+16,3.1416,moments,96,exact,0.022097,0.020351
+16,3.1416,moments,192,exact,0.025914,0.021296
+16,3.1416,moments,384,exact,0.017095,0.015580
+60,3.1416,moments,72,exact,0.016763,0.012500
+60,3.1416,moments,96,exact,0.012287,0.009532
+60,3.1416,moments,128,exact,0.010372,0.008321
+60,3.1416,moments,192,exact,0.008406,0.006875
+60,3.1416,moments,384,exact,0.004575,0.004117
+60,3.1416,cores,13,exact,0.168162,0.155605
+60,3.1416,cores,14,exact,0.044288,0.041404
+60,3.1416,transverse,224,exact,0.000429,0.001150
+60,3.1416,transverse,320,exact,0.000136,0.000646
+60,3.1416,transverse,448,exact,0.000075,0.000297

@@ -1,0 +1,102 @@
+\documentclass[aps,prl,twocolumn,superscriptaddress,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doilink}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\up}{\uparrow}
+\newcommand{\dn}{\downarrow}
+\newcommand{\head}[1]{\par\addvspace{5pt}{\centering\bfseries #1\par}\nobreak\vspace{2pt}}
+\begin{document}
+\title{Symmetry and classical simulation of a 120-qubit Hubbard circuit}
+\author{Sirui Lu}
+\affiliation{Max-Planck-Institut f\"ur Quantenoptik and Munich Center for Quantum Science and Technology}
+\date{December 24, 2026}
+\begin{abstract}
+Quantum processors can now simulate interacting electrons in systems that are too large for exact classical calculations. It is therefore hard to check their results, or to know whether a classical computer could obtain them. We study both points for a recent experiment with 120 qubits and 60 sites. In its circuit, each site with two electrons adds a phase $\varphi$ in every step. We prove that, without noise, all outcomes keep their probabilities when $\varphi$ increases by $\pi$. At $\varphi=\pi$ the interaction entangles the two spins, but every outcome is as likely as without interaction, where it can be calculated. This gives an exact test for processors of any size. The averages measured in the experiment can be computed in seconds on one CPU core, because they belong to short products of operators, which longer products affect only through repeated interactions. Strong interaction alone does not make a circuit hard to simulate.
+\end{abstract}
+\maketitle
+
+The Hubbard model describes electrons that hop between the sites of a lattice and interact when two of them share a site. It is a standard model for magnets and superconductors. Its dynamics is hard to calculate, because the number of configurations grows exponentially with the number of sites. Quantum processors avoid this problem. Hartnett \emph{et al.}~\cite{hartnett} evolved a chain of 60 sites on 120 qubits, and measured how often each mode (one site and one spin) and each pair of modes is occupied. These averages were also computed classically \cite{rausch,ouyang,ccs}, for this chain at one interaction strength.
+
+We study the same circuit at every interaction strength. We find an exact symmetry, Eq.~(\ref{period}), which can be used to test processors, and a rule that explains why the measured averages are easy to compute, Eq.~(\ref{key}).
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{(a) The circuit on six sites: hops of spin up (filled bars) and spin down (open), and interaction (dots). In each shaded region the two signs of a bond cancel. The experiment has 60 sites, 30 steps, $\varphi=-0.4$, and hopping $J=0.2/\Delta t$. (b) Doubly occupied sites per site at the end, computed up to $\pi/2$ (line, $\chi=384$), continued with Eq.~(\ref{period}) (dashed), and computed directly (circles). (c) Rms distance between occupations at the end, weighted with their squared covariance. (d) Rms errors over all steps for occupations (filled) and pairs (open), for moments with $\chi=96$.}
+\label{fig}
+\end{figure*}
+
+\emph{Circuit.---}The circuit follows the electrons in small time steps. In each step they hop in two layers of gates, $A$ and $B$, and interact in between. In a layer $A$, spin up hops on the bonds $(j,j+1)$ with even $j$, and spin down on those with odd $j$. In a layer $B$ the two spins exchange their roles. The interaction $U$ acts for a time $\Delta t$ and gives a phase to every site with two electrons,
+\begin{equation}
+K_\varphi=\exp\Big(\!-i\varphi\sum_j n_{j\up}n_{j\dn}\Big),\qquad \varphi=U\Delta t,
+\label{K}
+\end{equation}
+where $n_{j\sigma}$ is 0 or 1. The order of the layers is reversed in every second step: $A$, $K_\varphi$, $B$, then $B$, $K_\varphi$, $A$, and so on [Fig.~\ref{fig}(a)]. The chain starts with one electron per site, spin down on even and spin up on odd sites. At the end all occupations are measured. An outcome $x$ has the same probability $P_\varphi(x)$ for attraction and repulsion \cite{supplement}.
+
+\head{Results}
+\emph{Symmetry.---}The phases $\varphi$ and $\varphi+\pi$ give the same outcomes after any number of steps,
+\begin{equation}
+P_{\varphi+\pi}=P_\varphi=P_{\pi-\varphi}.
+\label{period}
+\end{equation}
+An extra phase of $\pi$ gives a minus sign for every site with two electrons. The product of these signs can be rewritten with one sign per bond, and the signs of successive interactions cancel (Methods). Equation~(\ref{period}) holds for any initial configuration and any hopping angles, also if the interaction varies in space and time. It requires the alternating order of the layers. If every step is $A$, $K_\varphi$, $B$, only the trivial period $2\pi$ remains \cite{supplement}.
+
+The symmetry has two consequences. First, at $\varphi=\pi$ the interaction is a controlled phase flip on every site and entangles the two spins \cite{supplement}, but the outcomes are those of free electrons [Fig.~\ref{fig}(b)]. Their probabilities are products of two squared determinants, so a processor that runs all its interaction gates can be compared with exact values at any length and depth. Second, the interactions $U$ and $\pi/\Delta t-U$ give the same outcomes. The circuit thus follows the Hubbard model only for phases well below $\pi/2$, and phases up to $\pi/2$ cover all cases.
+
+\emph{Averages of occupations.---}The state of 120 qubits is too large to store, but the experiment measures only averages of one and two occupations. We therefore follow averages and not the state. Each mode has two Majorana operators, so a site has four, $\gamma_1$ to $\gamma_4$. An occupation is given by a product of two of them, and a pair of occupations by products of up to four. Up to a phase that depends only on the number of electrons, the circuit changes each operator in a product as
+\begin{equation}
+\underbrace{\gamma_a\to\sum_bR_{ab}\gamma_b}_{\text{hopping}},\quad
+\underbrace{\gamma_1\to\cos\frac{\varphi}{2}\,\gamma_1+i\sin\frac{\varphi}{2}\,\gamma_2\gamma_3\gamma_4}_{\text{interaction}}.
+\label{key}
+\end{equation}
+Hopping keeps the length of a product. The interaction on a site changes it by two, with the amplitude $\sin(\varphi/2)$. A long product therefore affects a measured average only after several interactions, and can be stored with lower precision than a short one. We use this in a tensor train, a compressed table of all averages (Methods).
+
+\begin{table}[b]
+\caption{Time (processor with error mitigation, or one CPU core) and rms errors in $10^{-3}$ at the phase of the experiment. The reference, a contraction along the chain, has errors of 0.1 and 0.3 where exact values are known ($\varphi=0$ and $\pi$).}
+\label{errors}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+ & Time (s) & Occup. & Pairs\\ \hline
+Processor \cite{hartnett} & 265 & 9.8 & 7.8\\
+\quad with symmetries \cite{supplement} & & 8.0 & 6.3\\
+Windows of 14 sites \cite{ccs} & 7.1 & 0.8 & 5.4\\
+Moments, same symmetries & 2.6 & 2.6 & 2.3\\
+\quad 16 sites, exact reference \cite{ffsim} & & 3.9 & 4.7
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\emph{Accuracy.---}At the phase of the experiment, this method takes seconds on one CPU core, and its errors are about three times smaller than those of the processor (Table~\ref{errors}). Another method combines exact states of short windows of the chain \cite{ccs}. It is more accurate at strong interaction, where correlations reach only a few sites, but fails at weak interaction, where they reach across a window [Fig.~\ref{fig}(c,d)]. Our method works in both cases.
+
+\head{Discussion}
+How hard a circuit is to simulate depends on what is measured. Averages of one and two occupations are easy here, whereas drawing single outcomes is a different task, which we did not study. We considered one initial state and depth in one dimension, without an error bound.
+
+The symmetry also allows a test without any classical calculation. Runs with and without an extra phase flip on every site in every step must agree, up to errors that both share.
+
+\head{Methods}
+\emph{Proof of Eq.~(\ref{period}).---}Let $N_j$ be the number of spin-up electrons on the sites $0,\dots,j$, and $b_j$ the number of spin-down electrons on the bond $(j,j+1)$. A spin-down electron on site $j$ belongs to two bonds, for which $N_{j-1}+N_j=n_{j\up}+2N_{j-1}$. Hence
+\begin{equation}
+\sum_j n_{j\up}n_{j\dn}\equiv\sum_j N_jb_j \pmod 2 .
+\label{parity}
+\end{equation}
+Increasing $\varphi$ by $\pi$ adds the factor $K_\pi=EO$, where $E$ is the product of the signs $(-1)^{N_jb_j}$ over the bonds with even $j$, and $O$ that over the bonds with odd $j$. In a layer $B$, spin up does not cross the bonds with even $j$, and spin down hops only within them. Neither $N_j$ nor $b_j$ changes, so $E$ commutes with $B$, and in the same way $O$ with $A$. Two equal layers separate successive interactions. The two factors $E$ cancel across $B$ and $B$, since $E^2=1$, and the two factors $O$ across $A$ and $A$ [Fig.~\ref{fig}(a)]. The factor left at each end of the circuit is a sign for each configuration and changes no probability.
+
+\emph{Classical simulation.---}We multiply the average of a product of length $\ell$ by $w^\ell$ with $w<1$, write all averages as a tensor train along the chain, and truncate every bond to a rank of about $\chi$ \cite{supplement}. The weight moves the truncation error to long products, which other methods reweight, damp, or drop \cite{long}. No truncation changes an occupation \cite{dmt}. The time grows linearly with the chain.
+
+\emph{Reference.---}No exact values are known for 60 interacting sites. We compare with a contraction along the chain \cite{banuls,ouyang}, which truncates in time and not in space.
+
+\emph{Data and code} accompany this paper \cite{supplement}. AI assistants (ChatGPT and Claude) helped with the proof, the solver, the calculations, and the text.
+
+\begin{thebibliography}{99}
+\bibitem{hartnett} G. S. Hartnett \emph{et al.}, \arxiv{2605.04025v2}. Data: \href{https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/231}{Quantum Advantage Tracker, issue 231}.
+\bibitem{rausch} R. Rausch \emph{et al.}, \arxiv{2606.04771}.
+\bibitem{ouyang} X.-Y. Ouyang \emph{et al.}, \arxiv{2608.13805}.
+\bibitem{ccs} P. Bermejo and M. Cerezo, \arxiv{2612.29058}, \href{https://arxiv.org/abs/2612.17309}{2612.17309}.
+\bibitem{supplement} Proofs, method, code, and data: \href{https://github.com/LionSR/physics/tree/main/papers/majorana-moments}{\nolinkurl{github.com/LionSR/physics}, folder \nolinkurl{papers/majorana-moments}}.
+\bibitem{ffsim} K. J. Sung \emph{et al.}, \doilink{10.22331/q-2026-11-27-2287}{Quantum \textbf{10}, 2287} (2026).
+\bibitem{long} S. Guha Roy and K. Slagle, \doilink{10.21468/SciPostPhys.21.1.015}{SciPost Phys. \textbf{21}, 015} (2026); T. Rakovszky \emph{et al.}, \doilink{10.1103/PhysRevB.105.075131}{Phys. Rev. B \textbf{105}, 075131} (2022); E.-J. Kuo \emph{et al.}, \doilink{10.1103/PhysRevB.110.075149}{Phys. Rev. B \textbf{110}, 075149} (2024); A. Miller \emph{et al.}, \arxiv{2503.18939}.
+\bibitem{dmt} C. D. White \emph{et al.}, \doilink{10.1103/PhysRevB.97.035127}{Phys. Rev. B \textbf{97}, 035127} (2018).
+\bibitem{banuls} M. C. Ba\~nuls \emph{et al.}, \doilink{10.1103/PhysRevLett.102.240603}{Phys. Rev. Lett. \textbf{102}, 240603} (2009).
+\end{thebibliography}
+\end{document}
