@@ -1,0 +1,6 @@
+# Figures, tables and claim checks
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+# Exact diagonalization in the checks on small systems
+quspin==1.0.1

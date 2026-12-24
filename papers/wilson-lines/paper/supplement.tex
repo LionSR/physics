@@ -1,0 +1,291 @@
+% Compile in this folder with: latexmk -pdf supplement.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,graphicx,microtype,titlesec,caption,booktabs}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[top=18mm,bottom=18mm,left=25mm,right=25mm]{geometry}
+\usepackage[super,comma,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\hypersetup{pdftitle={Supplementary Information: Random bitstrings reproduce the Wilson-line signals of two Fermi-Hubbard quantum simulations},pdfauthor={Sirui Lu}}
+\newcommand{\Vhd}{V_{hd}}
+\titleformat{\section}{\normalfont\sffamily\bfseries\boldmath\large}{Supplementary Note \thesection:}{0.4em}{}
+\titleformat{\subsection}[runin]{\normalfont\sffamily\bfseries\boldmath\small}{}{0pt}{}[.]
+\titlespacing*{\section}{0pt}{16pt plus 3pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 2pt minus 1pt}{0.6em}
+\DeclareCaptionLabelSeparator{bar}{ \textbar\ }
+\captionsetup{font={small,sf},labelfont=bf,labelsep=bar,justification=raggedright,singlelinecheck=false}
+\renewcommand{\tablename}{Supplementary Table}
+\setlength{\bibsep}{1.5pt}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\renewcommand{\bibfont}{\small}
+\widowpenalty=10000 \clubpenalty=10000
+\begin{document}
+\noindent{\sffamily\large Supplementary Information\par}
+\vspace{6pt}
+{\sffamily\bfseries\LARGE\raggedright Random bitstrings reproduce the Wilson-line signals of two Fermi--Hubbard quantum simulations\par}
+\vspace{8pt}
+\noindent{\sffamily\large Sirui Lu\par}
+\vspace{10pt}
+\noindent This file contains Supplementary Notes 1 to 8 and Supplementary Tables 1 to 6. The Hamiltonian, the line and the averages are defined in the main text and in Methods. Equation and figure numbers refer to the main text. References are numbered separately in this file, where refs.~\citenum{Alam72} and \citenum{Alam56} are the 72-qubit and the trapped-ion experiment.
+
+\section{Free charges and the raw samples}
+\subsection{Free charges} Even free charges produce a line that grows without a force. On a 10-site Hubbard ring with four up and four down electrons at $U=400$, spin and charge separate and the holes move freely. In the ground state with antiperiodic boundary conditions, the line between the two holes is $-0.153$, $-0.305$ and $-0.457$ at distances $M=3,4,5$, proportional to $M-2$. With periodic boundary conditions, the values are a quarter larger and again proportional to $M-2$.
+
+\subsection{Raw samples} In the raw samples on $6\times6$ sites without flux at $t=1.2$, about three quarters of the $M-2$ inner bonds vanish because they touch another charge on the path. Even so, the line averaged over pairs and divided by $M-2$ does not depend on distance within the errors for $3\le M\le9$. At $M=10$, where only opposite corners contribute, the $U=0$ value is $-0.0030(5)$ instead of $-0.0043(3)$. The published curves still fall at large $M$ because they average over samples and count those without a pair at distance $M$ as zero. Reference~\citenum{Alam72} itself says this fall can be ascribed to combinatorics.
+
+\section{Random bitstrings and the 72-qubit data}
+\label{note:random}
+\subsection{What the constraints fix} The corrected values in equation~(3) are exact at $U=0$ and otherwise come from a fit trained at $U=0$. The authors stress that their method tilts rather than replaces the measured distribution and add that for many-body observables it ``performs well, despite these many-body quantities being in principle independent of the 1- and 2-body observables being trained on''. Yet the constraints fix the equal-spin part of the neighbour correlations summed along a path. The lines of the samples and the random model can still differ because the constraints leave the opposite-spin part free, a holon and a doublon at the ends can change the correlations along a path, or pairs at a given distance can occur more or less often than at random. The line averaged over pairs mainly shows the first two. If none matters, the line follows from the constraints and its growth says nothing about a force between the two charges.
+
+\subsection{Deviation from the published lines} Supplementary Table~\ref{tab:null} compares the lines of the random model with the published ones. The deviation grows with time, and so does the uncertainty of the published curves. On $6\times6$ sites at $U=4$ without flux, the deviation rises from 5\% at $t=0.55$ to 38\% at $t=1.2$, while the half-width of the published band widens from 8\% to 57\% of the line.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Random model against published, tensor-network and exact lines.} Relative rms deviation, normalized to the line itself, between a line and the random model that shares its densities and neighbour correlations over all distances and $0.55\le t\le1.2$ (values for $0.25\le t\le0.5$ in parentheses). The first block uses the constraints of ref.~\citenum{Alam72}, while the other blocks also constrain neighbours of opposite spin.}
+\label{tab:null}
+\begin{tabular}{lccc}
+\toprule
+ & $U=0$ & $U=4$ & $U=8$\\
+\midrule
+\multicolumn{4}{l}{published, error-mitigated}\\
+$5\times5$, no flux & 0.18 (0.12) & 0.07 (0.09) & 0.18 (0.12)\\
+$5\times5$, flux $\pi$ & 0.07 (0.17) & 0.04 (0.08) & 0.22 (0.08)\\
+$6\times6$, no flux & 0.08 (0.15) & 0.09 (0.11) & 0.18 (0.23)\\
+$6\times6$, flux $\pi$ & 0.04 (0.27) & 0.07 (0.24) & 0.14 (0.17)\\
+\midrule
+\multicolumn{4}{l}{tensor network}\\
+$5\times5$, no flux & 0.06 (0.10) & 0.05 (0.04) & 0.11 (0.10)\\
+$5\times5$, flux $\pi$ & 0.02 (0.12) & 0.07 (0.10) & 0.11 (0.11)\\
+$6\times6$, no flux & 0.05 (0.08) & 0.06 (0.04) & 0.13 (0.11)\\
+$6\times6$, flux $\pi$ & 0.02 (0.12) & 0.05 (0.09) & no data\\
+\midrule
+\multicolumn{4}{l}{exact circuit}\\
+$5\times5$, no flux & 0.08 (0.08) & & \\
+$5\times5$, flux $\pi$ & 0.03 (0.11) & & \\
+$6\times6$, no flux & 0.06 (0.06) & & \\
+$6\times6$, flux $\pi$ & 0.03 (0.07) & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The published band is a fairer measure than the relative deviation. It is the 68\% region that ref.~\citenum{Alam72} draws around every mitigated curve after smoothing in time with a Gaussian process. At late times on $6\times6$ sites at $U=0$, the random model lies inside this band at 65\% of the points. Across both sizes and fluxes, it does so at 66\% of late-time points for $U=4$ and 50\% for $U=8$, and at 42\% and 49\% at early times, $0.25\le t\le0.5$. On $5\times5$ sites at $U=0$, the late-time shares drop to 1\% without and 29\% with flux because the measured samples contribute there (see below). Since smoothing correlates neighbouring times, these shares are not a significance test.
+
+The agreement depends on the right constraints. On $6\times6$ sites at $U=0$ and $4$, a random model without the neighbour constraints misses the published late-time lines by 39--76\%, while one with the constraints of the other flux misses them by 44--180\%.
+
+\subsection{Contribution of the measured samples on $6\times6$ sites} After reweighting, any contribution of the measured bitstrings to the 72-qubit line lies within two standard errors. The reweighted samples exceed the random model by 5.1(3.1)\% without and 2.7(1.7)\% with flux at $U=0$, and by $-0.5(4.2)$\% and $-3.4(2.9)$\% at $U=4$, or at most 1.7 standard errors. The 56 single times give $\chi^2=39$ for 56 degrees of freedom, and the four averages give $\chi^2=6.5$ for 4 ($p=0.17$). At $U=0$, the exact result exceeds the random model by 129\% without and 23\% with flux, so two standard errors are 5\% and 15\% of these differences and a larger contribution would have been seen. A small contribution is visible before reweighting, where the raw line exceeds a random model with the raw local values by 2.7(6)\% on average over the four data sets ($\chi^2=115$ for 56).
+
+\subsection{Contribution of the measured samples on $5\times5$ sites} On $5\times5$ sites the less noisy samples make a significant contribution. At $U=0$ it reaches 21(2)\% without flux and 2.8(9)\% with flux (12 and 3.3 standard errors), whereas the exact result requires 114\% and 23\%. At $U=4$ it is 4.0(1.4)\% without flux (2.8 standard errors) and 1.5(1.2)\% with flux. This contribution comes from neighbours of opposite spin, whose correlations the constraints leave free. Adding them to the constraints of both the samples and the random model lowers the 21(2)\% value to 1.7(4)\%, and the two then agree within 2.0\% (errors of 0.7\% to 2.5\%) in the other seven data sets at $U=0$ and $4$.
+
+\subsection{Early times} For $0.25\le t\le0.5$, the published lines deviate from the random model by 8--27\%. On $5\times5$ sites at $U=0$ with flux, the measured samples again contribute and bring the reweighted line 9.3(3.0)\% below the random model towards the exact result, whereas the other $5\times5$ data show no clear contribution. We draw no conclusion from the $6\times6$ samples, because at $t=0.25$ they cannot meet the constraints (missing some by 0.3 to 0.4) and at some early times the effective number of samples, $(\sum_xw_x)^2/\sum_xw_x^2$ for weights $w_x$, falls below 80.
+
+\subsection{Strong interaction} At $U=8$ the late-time deviation is 14--22\%, but the constraints themselves are inconsistent, as ref.~\citenum{Alam72} notes can occur. Some published doublon densities are negative, down to $-0.03$ on $6\times6$ and $-0.11$ on $5\times5$ sites, so no set of bitstrings satisfies them. We shifted the constraints to nearby physical values, which makes the comparison at $U=8$ less certain. On $6\times6$ sites the reweighted samples also miss some constraints by up to 0.28, so we do not test for a contribution of the samples there.
+
+\subsection{Data without hardware noise} Lines without hardware noise behave in the same way. A random model with the densities and all neighbour correlations of the exact circuit reproduces the exact late-time line at $U=0$ to 3--8\%, and one with those of the tensor-network state reproduces the published tensor-network line to 2--13\%. Supplementary Note~\ref{note:open} extends the test to exact interacting states. For a N\'eel state the agreement is worse and fails at $U=8$ (Supplementary Note~\ref{note:string}).
+
+\section{Exact lines at $U=0$}
+\label{note:exact}
+\subsection{Comparison with the published lines} At late times the lines of the circuit and of continuous time agree within 5\%, which is the size of the sampling noise. Supplementary Table~\ref{tab:exact} lists the errors of the published lines, the tensor network and the random bitstrings. The tensor network is closer than the published data in 67 of the 80 combinations of time, flux and size, and in 70 when both are compared with continuous time. Reference~\citenum{Alam72}, which omits the exact line because its cost grows exponentially with the number of singlets, states for this quantity among others that classical methods ``do not always achieve as good quantitative agreement with the exact $U=0$ dynamics as the hardware''. That statement holds in the remaining 13 cases, eight of which have flux and $t\ge0.95$, where the tensor network is at its worst. On $6\times6$ sites with flux for $1.0\le t\le1.2$, the tensor network is off by 46\%, the published data by 30\% and the random bitstrings by 28\%.
+
+The published uncertainty does not cover the deviation of the mitigated data. At late times across both lattice sizes, the exact line falls inside the published 68\% band at none of the points without flux and at 9\% of them with flux.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Errors of the line at $U=0$.} Relative rms error of the line at $U=0$ over all distances and $0.55\le t\le1.2$, with $0.25\le t\le0.5$ in parentheses. Random: random bitstrings with the constraints of ref.~\citenum{Alam72}. All neighbours: our reweighting of the raw samples with opposite-spin neighbours added to the constraints. On $6\times6$ sites the samples cannot meet this larger set of constraints exactly, so the largest residual is 0.05 at late times and rises to 0.4 at $t=0.25$.}
+\label{tab:exact}
+\begin{tabular}{lcccc}
+\toprule
+ & published & tensor netw. & random & all neighb.\\
+\midrule
+$5\times5$, 0 & 0.43 (0.10) & 0.17 (0.04) & 0.53 (0.15) & 0.07 (0.11)\\
+$5\times5$, $\pi$ & 0.28 (0.40) & 0.09 (0.07) & 0.30 (0.60) & 0.05 (0.12)\\
+$6\times6$, 0 & 0.53 (0.12) & 0.26 (0.07) & 0.56 (0.16) & 0.09 (0.19)\\
+$6\times6$, $\pi$ & 0.29 (0.30) & 0.16 (0.07) & 0.30 (0.59) & 0.08 (0.20)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Origin of the deviation} With the constraints of equation~(3), our reweighting of the raw samples reproduces the published late-time errors, giving 0.54 without flux and 0.30 with flux on $6\times6$ sites. Adding the 120 correlations between neighbours of opposite spin cuts these errors to 0.09 and 0.08 for the same samples, and lowers the $5\times5$ errors from 0.43 and 0.28 to 0.07 and 0.05. Random bitstrings with the same constraints do equally well (0.06 and 0.03 on $6\times6$, 0.08 and 0.03 on $5\times5$, Supplementary Table~\ref{tab:null}). At early times the added constraints help with flux but not without (Supplementary Table~\ref{tab:exact}).
+
+\subsection{Flux} Reference~\citenum{Alam72} observes that a flux makes the line ``non-vanishing even for $U=0$, at least up to the largest time we can access'', yet the exact line does not vanish without flux either. Summed over distances on $6\times6$ sites, the flux enhancement reaches a factor of 2.3 at $t=0.85$, falls to 1.3 at $t=1.0$ and disappears from $t=1.1$ on, where the factor is 0.75 to 0.87. In the published data, by contrast, the factor stays between 2.6 and 3.0 for $1.0\le t\le1.2$. Supplementary Note~\ref{note:open} gives the same comparison at $U=4$ on a smaller lattice.
+
+\subsection{Interactions} Without flux, the published line at $U=0$ decays faster than with interactions and faster than the tensor network, and the authors ``ascribe any residual value to a lack of thermalisation''. The exact circuit shows no such fast decay, and averaged over $1.0\le t\le1.2$ its line at $U=0$ exceeds the published one at $U=4$ (Supplementary Table~\ref{tab:sum}). The published line at $U=4$ is also small relative to the two-body data of the same paper. When all published neighbour correlations are imposed as constraints, the raw samples and the random bitstrings both give more than twice the published line without flux, and 9--13\% more with flux. Across all late times, the reweighted samples exceed the published line without flux by 25(2)\% on $5\times5$ and by 56(4)\% on $6\times6$ sites, and with flux by 1(1)\% and 3(2)\%. Because no exact result exists at $U=4$ for these sizes, this comparison tests only the consistency of the published data, not their accuracy.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Line on $6\times6$ sites at the latest times.} Line $|V_{hd}|$ summed over all distances on $6\times6$ sites and averaged over $1.0\le t\le1.2$. ``Paper'' denotes the constraints of ref.~\citenum{Alam72} and ``all'' includes opposite-spin neighbours. Constraint values are exact at $U=0$ and taken from the published mitigated data at $U>0$. Exact values have statistical errors of 0.003. At $U=4$, the raw samples cannot satisfy all constraints exactly (largest residual 0.1 without and 0.07 with flux, about 150 effective samples).}
+\label{tab:sum}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{no flux} & \multicolumn{3}{c}{flux $\pi$}\\
+$U$ & 0 & 4 & 8 & 0 & 4 & 8\\
+\midrule
+published & 0.100 & 0.156 & 0.256 & 0.275 & 0.383 & 0.384\\
+random, paper & 0.092 & 0.155 & 0.231 & 0.268 & 0.396 & 0.430\\
+\midrule
+exact circuit & 0.225 & & & 0.226 & & \\
+raw samples, all & 0.212 & 0.351 & & 0.214 & 0.417 & \\
+random, all & 0.213 & 0.333 & 0.364 & 0.220 & 0.435 & 0.426\\
+tensor network & 0.294 & 0.485 & 0.318 & 0.318 & 0.439 & 0.353\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Because the constraint values are themselves mitigated, the size of the correction is uncertain. Replacing the exact values with the mitigated ones at $U=0$ tests this effect. Without flux, opposite-spin constraints halve the error of the line, from 0.46 to 0.24 on $5\times5$ and from 0.55 to 0.27 on $6\times6$ sites, whereas with flux they make little difference (0.40 to 0.37 and 0.46 to 0.51).
+
+Nor does the line simply follow the interaction. From $U=4$ to $8$ without flux, the average neighbour correlation in the published two-body data grows by half while fewer pairs remain. The line of the random model with all neighbours changes by 9\%, whereas that of the tensor network falls by a third.
+
+\section{Interacting states on open lattices}
+\label{note:open}
+Supplementary Table~\ref{tab:open} gives the line of random configurations relative to the exact one, per sample and averaged over pairs. All averages in this note are over $0.6\le t\le1.2$.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Exact states of open lattices.} Line of random configurations with the same densities, on-site and neighbour correlations, as a percentage of the exact line, summed over distances 3 to 7 on $5\times4$ and 3 to 5 on $4\times3$ sites and averaged over $0.6\le t\le1.2$. Per sample, samples without a pair count as zero. Per pair, pairs at one distance have equal weight and distances count equally in the sum. Here $5\times4$ is the state of Fig.~3 of the main text, corners and centre are other initial positions of the two holes on the same lattice, and $4\times3$ gives the mean over all 123 arrangements of two holes and five singlets of neighbouring sites, with the standard deviation between them in brackets.}
+\label{tab:open}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{per sample} & \multicolumn{2}{c}{per pair}\\
+ & no flux & flux $\pi$ & no flux & flux $\pi$\\
+\midrule
+$5\times4$, $U=0$ & 95 & 100 & 91 & 97\\
+$5\times4$, $U=4$ & 102 & 97 & 98 & 95\\
+$5\times4$, $U=8$ & 112 & 111 & 103 & 103\\
+corners, $U=0$ & 97 & 103 & 93 & 101\\
+corners, $U=4$ & 101 & 98 & 99 & 95\\
+centre, $U=0$ & 94 & 101 & 90 & 98\\
+centre, $U=4$ & 102 & 96 & 98 & 93\\
+$4\times3$, $U=0$ & 94(3) & 101(4) & 93(3) & 98(3)\\
+$4\times3$, $U=4$ & 101(3) & 96(3) & 99(2) & 94(3)\\
+$4\times3$, $U=8$ & 102(6) & 105(6) & 99(6) & 104(7)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The state of Fig.~3 at $U=4$} Summed over distances 3 to 7 per sample, the random configurations give 102\% of the exact line without and 97\% with flux. At single times the ratio stays within 99--104\% without flux, whereas with flux it rises steadily from 90\% at $t=0.6$ to 106\% at $t=1.2$. At single distances it spans 94--108\% and 86--105\%. Averaged over pairs, the exact line grows from $-0.024$ at distance 3 to $-0.109$ at distance 7 without flux and from $-0.026$ to $-0.107$ with flux, factors of 4.5 and 4.1 while the number of bonds rises fivefold. For the other states in this note on the same lattice at $U=0$, 4 and 8, this factor lies between 4.2 and 5.1. The random configurations contain 99\% and 98\% of this growth. The part they miss grows by less than a factor of two across distances 3 to 7, where it is $-0.0012$, $-0.0006$, $-0.0004$, $-0.0010$ and $-0.0022$ without flux and $-0.0039$, $-0.0028$, $-0.0021$, $-0.0024$ and $-0.0051$ with flux.
+
+\subsection{Other initial states} We repeated the $U=4$ evolution on $5\times4$ sites with the holes in opposite corners or adjacent in the centre. In both cases, the random configurations give 96--102\% of the exact line per sample. With flux the ratio again rises between $t=0.6$ and 1.2, from 94\% to 102\% for the corners and 90\% to 104\% for the centre. Averaged over pairs, the random configurations contain 97--101\% of the growth from distance 3 to 7. For all three states, the ratio per sample hides a partial cancellation. The random configurations have a smaller line per pair, removing 1--8\% of the sum, and more pairs at large distances, adding 1--4\%. On $4\times3$ sites at $U=4$, we follow all 123 arrangements of two holes and five singlets of neighbouring sites. The random configurations give on average 101\% of the line without flux and 96\% with flux, with a 3\% standard deviation across arrangements and single arrangements ranging from 90\% to 108\%.
+
+\subsection{Other interactions} At $U=0$ the random configurations give 95\% of the exact line without and 100\% with flux, whereas at $U=8$ they reach 112\% and 111\%. This excess comes from a line per pair that is 1--8\% too large at every distance and from 9--17\% more pairs at distances 5 to 7. Those extra pairs cause half of the excess without flux and two thirds with flux. On $4\times3$ sites at $U=8$, the average is 102\% without and 105\% with flux, with a standard deviation of 6\%. The charges thus weaken the correlations along the path much less than in the N\'eel state on $4\times4$ sites (Supplementary Note~\ref{note:string}).
+
+\subsection{Correlations at all distances} Random configurations that share the correlations of all pairs of modes at any distance contain the correct number of holon--doublon pairs to within 2\% at every distance. For both fluxes they give 97--98\% of the exact line at $U=0$, 100--104\% at $U=4$ and 115\% at $U=8$, or 95--98\%, 101--103\% and 112--113\% when averaged over pairs. At $U=8$ the line is further from the exact one even though the number of pairs is right. With interactions, correlations of three and more modes therefore reduce the line or leave it unchanged.
+
+\subsection{The missing constraint} When random configurations share only the constraints of ref.~\citenum{Alam72}, which omit neighbours of opposite spin, they give 89\% of the exact line without and 95\% with flux at $U=4$, and 51\% and 84\% at $U=0$. Adding the missing constraint at $U=4$ raises their line by 15\% and 2\%. After the same step, the reweighted samples of the experiment exceed the published lines by 25(2)\% on $5\times5$ and 56(4)\% on $6\times6$ sites without flux, and by 1(1)\% and 3(2)\% with flux (Supplementary Note~\ref{note:exact}). The change is in the same direction, though without flux it is smaller in the state without noise.
+
+\subsection{Flux} At $U=4$ the flux enhancement of the line is transient as well. Summed over distances, the line with flux is 1.11, 1.27, 1.25 and 1.07 times that without flux at $t=0.6$, 0.7, 0.8 and 0.9, and 0.90, 0.82 and 0.80 times at $t=1.0$, 1.1 and 1.2, while for the two other initial states the factor is 0.77 to 0.96 at the last three times. In the published data at $U=4$, this factor is still 1.2--1.5 on $5\times5$ and 2.0--3.4 on $6\times6$ sites for $1.0\le t\le1.2$, and random configurations with the same constraints give 1.4--1.5 and 2.2--3.1. With all neighbour correlations the random model gives 1.13--1.15 and 1.24--1.37, and the tensor network gives 0.84--0.96 and 0.88--0.94. The constraint on neighbours of opposite spin thus removes most of the late enhancement of the random model on $6\times6$ sites. It matters much less on the exact $5\times4$ lattices, where leaving it out raises the factor by only 11--18\%, compared with 75--128\% on $6\times6$ and 25--29\% on $5\times5$ sites. The size of this correction is uncertain because the published correlations of opposite spins are mitigated data, as in Supplementary Note~\ref{note:exact}, and the enhancement need not end at the same time on our smaller lattice as in the experiment. At $U=8$ the exact factor falls from 1.37 at $t=0.6$ to 0.91 at $t=0.9$ and rises again to 1.19 at $t=1.2$.
+
+\subsection{Number of pairs} Binding should show more directly in the number of holon--doublon pairs at a given distance relative to the random configurations. Without flux, between distances 3 and 7 this ratio falls from 1.03 to 0.92 at $U=4$ and from 1.02 to 0.85 at $U=8$, yet it also falls from 1.02 to 0.96 at $U=0$, where the electrons do not interact. With flux, the ratios at distance 7 are 0.92, 0.90 and 0.86 at $U=0$, 4 and 8. Pairs at large distance are therefore rarer than at random, though the effect is weak and persists in part without any interaction. Because we cannot distinguish a weak attraction from the finite time that the pairs have had to separate since their creation, the agreement of the line with random configurations does not rule out an attraction.
+
+\section{The string contrast}
+\label{note:string}
+\subsection{Retained fraction at $U=0$} Over $0.3\le t\le0.5$, where the exact contrast is largest, the raw samples retain 48(1)\% of it on $4\times4$ sites, 20(2)\% on $5\times5$ and 6(2)\% on $6\times6$ at $M=2$, and 40(2)\%, 8(2)\% and 7(3)\% at $M=3$. Random models constrained by the raw densities and all raw neighbour correlations give at most 0.001 in magnitude at $M=2$. At this distance the raw samples differ from the random model by 41, 13 and 3.7 standard errors on $4\times4$, $5\times5$ and $6\times6$ sites. Even a stricter random model with the correlations of all pairs of modes fixed to their raw values gives $-0.0038(2)$ of the raw $-0.0319(7)$ on $4\times4$ sites and $0.0000(2)$ of $-0.0121(9)$ on $5\times5$. The retained fraction is meaningful only where the exact contrast is large, because hardware errors can also increase the contrast. On $4\times4$ sites at $M=2$ and $0.6\le t\le0.8$, the raw samples give $-0.0058(7)$, more than the exact $-0.0035$.
+
+\subsection{Interactions} Interactions make the contrast larger and longer-ranged. At $U=8$ on $4\times4$ sites for $0.6\le t\le0.8$, the exact three-step circuit of the experiment gives $-0.079$, $-0.117$ and $-0.084$ at $M=2,3,4$. Part of this is step-size error, as small time steps give $-0.052$, $-0.085$ and $-0.065$. The mitigated samples give $-0.052(4)$, $-0.022(3)$ and $-0.016(4)$, and the random model $-0.018(1)$, $-0.003(1)$ and $-0.007(1)$.
+
+\subsection{Where the count of bonds fails} For the N\'eel state on $4\times4$ sites, a random model given all densities, on-site and neighbour correlations of the exact circuit gives 0.8 to 1.0 times the exact line summed over distances at $U=0$, 1.0 to 1.3 times at $U=4$ and 1.2 to 1.6 times at $U=8$, depending on the time. At $U=8$ and $0.6\le t\le0.8$, a bond on the path at $M=3$ carries $-0.030$, whereas the same bonds carry $-0.065$ away from the path. The charges therefore weaken the correlations between them instead of enhancing them.
+
+\section{Lines of the trapped-ion experiment}
+\label{note:ions}
+All averages in this note are over $1\le t\le2$, as in Fig.~5 of ref.~\citenum{Alam56}, unless we give other times.
+
+\subsection{Accuracy of the data} Reference~\citenum{Alam56} presents its reading as taking the results ``at face value'' and also cites the decay of the local charge difference, which we do not examine. Data accuracy is a separate question, and for the line the device does well. At $U=0$, exact sampling on 28 sites for the four Trotter steps of the experiment gives $-0.0023(1)$, $-0.0052(1)$ and $-0.0109(1)$ at distances 3, 4 and 5, in agreement with $-0.0037(9)$, $-0.0059(14)$ and $-0.0096(17)$ from the device. By contrast, the tensor network gives $-0.0115$, $-0.0225$ and $-0.0338$, three to five times the exact line in continuous time. In both the exact circuit and the device, the line grows with distance without any interaction. That growth does not support the contrast drawn in ref.~\citenum{Alam56}, that ``$U=0$ shows no signal of a growing confining potential between a holon and a doublon with distance, as opposed to the interacting case $U=4$''. At $U=4$ and distance 3, exact state vectors on 20-site clusters of four shapes give $-0.0083$ to $-0.0087$ (averaged over the samples that contain a pair, because the clusters are small), compared with $-0.0080(14)$ from the device and $-0.0142$ from the tensor network.
+
+\subsection{Number of doublons} The mitigated number of doublons is too large at $U=4$. On 28 sites, the data give 4.44(9) doublons (mean of doublons and holons, as in ref.~\citenum{Alam56}, with the released error taken as common to all times), 14\% above the 3.91 from Majorana propagation, an approximate classical simulation of the same circuit. Reference~\citenum{Alam56} notes this excess and finds that the trends in time match. At $U=0$, the data give 6.12(8) doublons, agreeing with 6.21 for the exact circuit, but this is no independent test because the mitigation is trained there. In continuous time at $U=4$, the exact clusters scaled to 28 sites give 4.2 to 4.3 doublons (a scaling that gives 2--13\% too few at $U=0$), and the tensor network gives 3.4.
+
+The four Trotter steps of the experiment explain why the circuit has fewer doublons than the exact clusters. On the $5\times4$ cluster in the first row of Supplementary Table~\ref{tab:ions}, the exact circuit has 9\% fewer doublons than continuous time and, scaled to 28 sites, agrees with Majorana propagation within 0.09 at every time. On two exact $3\times4$ tori, these steps lower the number by 8--9\%. They also explain the increase at late times, which ref.~\citenum{Alam56} considers a possible Trotter artefact. From $t=1.6$ to 2.0, the number grows by 10\% in Majorana propagation, 10\% in the exact circuit on the cluster and 12--14\% on the tori, compared with at most 4\% on the tori and less than 1\% on the clusters in continuous time.
+
+\subsection{Shuffled samples} At $U=4$, the released averages of the measured bitstrings are $-0.0080(14)$, $-0.0124(19)$ and $-0.0163(20)$ at distances 3, 4 and 5, compared with $-0.0057$, $-0.0112$ and $-0.0138$ for the shuffled bitstrings ($\chi^2=3.3$ for three degrees of freedom). The growth with distance that ref.~\citenum{Alam56} reads as ``a signature of a growing confining potential'' is therefore already present in bitstrings with no relation between the positions of charges and spins.
+
+The shuffling test finds clear differences at earlier times, where it gives $\chi^2=256$ for $t\le0.3$ and $\chi^2=29$ for $0.4\le t\le0.9$, and a line as large as that of the tensor network would differ from the shuffled one by more than five standard errors at every distance. Its sensitivity is limited, however. At $U=0$, where the electrons do not interact, the exact line is 33\% to 60\% smaller than its own shuffled version, yet the 1760 measured bitstrings from these times give only $\chi^2=7.0$. A smaller measured line at $U=0$ than at $U=4$ is therefore no sign of an attraction at $U=4$.
+
+Noise in the device acts like shuffling. Although the circuit conserves the 14 up and 14 down electrons, 80\% of the bitstrings at $U=4$ no longer have these numbers, and ref.~\citenum{Alam56} averages over all of them. The 344 bitstrings with the right numbers give $-0.0147(33)$, $-0.0150(45)$ and $-0.0272(46)$, compared with $-0.0068$, $-0.0134$ and $-0.0161$ after shuffling ($\chi^2=9.8$, $p=0.02$). At $U=0$, the same selection of 300 bitstrings gives $\chi^2=3.7$. Because this is one of several selections we tried, we take it as a hint rather than evidence. Exact samples without noise show no such excess. On the 20-site clusters of Supplementary Table~\ref{tab:ions}, the $U=4$ lines are 18\% to 24\% smaller than those of their own shuffled samples.
+
+\subsection{Local averages} Whereas shuffling removes every correlation between sites, the sharper question is whether the line follows from local averages. The measured bitstrings cannot answer this, because 160 bitstrings per time do not fix the local averages well enough and noise has changed them, so we use the exact clusters of 20 sites. In Supplementary Table~\ref{tab:ions}, random configurations at $U=4$ give 79--83\% of the exact line at distance 3 and 85--86\% at distance 4, leaving a remainder beyond local averages. How this remainder changes with distance depends on the average. If samples without a pair count as zero, it grows by at most 0.0003 from distance 3 to 4 on each of the three clusters with both distances, whereas the line grows by 0.0031 to 0.0034, so 91--95\% of the growth lies in the random configurations. However, the share of samples with a pair falls from 0.86--0.88 at distance 3 to 0.62--0.63 at distance 4. Averaged over the samples that contain a pair, the exact line grows by a factor of 2.0, like the number of bonds, and the remainder by a factor of 1.6. At $U=0$ the random configurations give 93--108\% of the exact line.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Exact clusters with the trapped-ion state.} The trapped-ion state at $U=4$ on exact clusters of 20 sites, averaged over $1\le t\le2$. In the first block a sample without a pair at distance $M$ counts as zero, and the second averages over the samples that contain a pair. Exact gives the line times $10^4$, Random the line of configurations with the same densities, on-site and neighbour correlations in percent of the exact line, and Growth the same ratio for the growth from distance 3 to 4. Every cluster closes antiperiodically after four sites along $y$. Along $x$ it closes after five sites with a shift by $s$ sites along $y$ and the phase $\theta$. The cluster with $s=2$ has no pairs at distance 4.}
+\label{tab:ions}
+\begin{tabular}{lccccc}
+\toprule
+ & \multicolumn{2}{c}{$M=3$} & \multicolumn{2}{c}{$M=4$} & \\
+$s$, $\theta$ & exact & random & exact & random & growth\\
+\midrule
+\multicolumn{6}{l}{all samples}\\
+0, 1 & $-72.3(2)$ & 81 & $-106.1(3)$ & 86 & 95\\
+0, $i$ & $-75.1(2)$ & 83 & $-108.7(2)$ & 86 & 91\\
+1, $i$ & $-73.2(2)$ & 81 & $-104.1(2)$ & 85 & 94\\
+2, 1 & $-78.9(3)$ & 79 & & & \\
+\midrule
+\multicolumn{6}{l}{samples with a pair}\\
+0, 1 & $-83.0(3)$ & 79 & $-168.7(4)$ & 84 & 89\\
+0, $i$ & $-87.1(3)$ & 81 & $-175.6(4)$ & 84 & 88\\
+1, $i$ & $-83.6(3)$ & 79 & $-168.3(4)$ & 83 & 87\\
+2, 1 & $-86.1(3)$ & 78 & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Besides resting on two distances and 20 sites, these results have two limits. At earlier times, $0.6\le t\le1.2$, averaged over the samples that contain a pair, the exact line grows by factors of 2.1 to 2.2 and the remainder by 2.4 to 2.8, both faster than the number of bonds. The result also depends on what is counted as local. Without the neighbours of opposite spin, which the mitigation of ref.~\citenum{Alam72} does not constrain, the random line at $U=4$ is 12--19\% larger than the exact one for $t\ge1$, so even the sign of the remainder changes.
+
+\subsection{A test for a force that grows with distance} To test for a force that grows with distance, we subtract the line of random configurations with the same local averages, average the remainder over the samples that contain a pair, and check whether it grows faster than the number of bonds. None of the three states of Supplementary Note~\ref{note:open} on $5\times4$ sites shows faster growth at $U=4$ and $0.6\le t\le1.2$. In five of the six cases, with or without flux, the remainder per pair at distance 7 is 0.5 to 1.9 times that at distance 3, for five times as many bonds. In the sixth, the corners without flux, the remainder at distance 3 is zero within its error and stays below 0.0008 at all distances. For the trapped-ion state, the remainder does not outpace the number of bonds at $t\ge1$, where the experiment reports its signal, but grows faster at earlier times. It builds up first at distance 4, whereas at distance 3 it changes sign between $t=0.6$ and 0.7 before growing until $t=1.2$. Averaged over the three clusters, the factor between the two distances falls from 5.4(1.2) at $t=0.7$ to 2.1(2) at $t=1.0$ and then stays between 1.4 and 1.9. This early growth of the remainder appears only with the interaction. At $U=0$, the exact line still grows by factors of 2.0 to 2.5 on these clusters, whereas for $0.6\le t\le1.2$ the remainder does not. At distance 4, it is 0.5 to 1.0 times that at distance 3, with errors of 0.1 to 0.3. An attraction is one possible origin of this early growth, but we cannot distinguish it from other correlations that the interaction builds up after the quench.
+
+\subsection{Singlets and triplets} At $U=4$, $1.0\le t\le1.2$ and distances 3 and 4, the random configurations give 95--106\% of the exact line for the three states on the open $5\times4$ lattice, compared with 77--84\% for the trapped-ion state. These systems differ in boundaries, charges (two holes versus a holon and a doublon) and initial pairs (singlets versus triplets). On the open $4\times3$ lattice, we vary the charges and pairs one at a time across all 123 arrangements (Supplementary Table~\ref{tab:pairs}). At $U=4$, the random configurations give 99--100\% of the mean line for singlets with either kind of charge, whereas for triplets they give 92--94\% without flux and 80\% with flux. The rms difference between the two lines rises from 3--5\% of the mean line for singlets to 11--22\% for triplets, and the lines for triplets are 1.6 to 3.4 times smaller. With flux the shortfall for triplets requires the interaction, while without flux a holon and a doublon among triplets show this shortfall already at $U=0$.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Other initial pairs and charges.} Sum of the lines at distances 3 and 4 for $1.0\le t\le1.2$ over all 123 arrangements on the open $4\times3$ lattice. Ratio gives the mean line of random configurations with the same densities, on-site and neighbour correlations, and Rms gives the rms difference between this line and the exact one, both in percent of the mean exact line. A sample without a pair counts as zero.}
+\label{tab:pairs}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{ratio} & \multicolumn{2}{c}{rms}\\
+ & no flux & flux $\pi$ & no flux & flux $\pi$\\
+\midrule
+\multicolumn{5}{l}{$U=4$}\\
+singlets, two holes & 100 & 100 & 4 & 5\\
+singlets, holon and doublon & 99 & 99 & 3 & 4\\
+triplets, two holes & 92 & 80 & 12 & 22\\
+triplets, holon and doublon & 94 & 80 & 11 & 21\\
+\midrule
+\multicolumn{5}{l}{$U=0$}\\
+singlets, two holes & 95 & 100 & 8 & 3\\
+singlets, holon and doublon & 95 & 98 & 8 & 3\\
+triplets, two holes & 104 & 111 & 16 & 12\\
+triplets, holon and doublon & 93 & 105 & 20 & 6\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At earlier times, for $t=0.6$ and 0.8 together, the triplets give 110--123\% without flux, whereas with flux both kinds of pairs give 88--89\%. The rms difference is also larger for triplets at these times, at 15--29\% against 3--12\%.
+
+For $1.0\le t\le1.2$ the kind of charges hardly matters, but their absence does. The 20-site runs give 84--91\% with the initial pair and 57--71\% without it. On four $3\times4$ tori closing antiperiodically along $y$ (one arrangement of the pairs each, $M=3$, $1\le t\le2$), random configurations at $U=4$ give 84--95\% of the line for a holon and a doublon among triplets and 100--104\% among singlets, against 96--102\% for both at $U=0$. Without initial charges they give 56--83\% for triplets and 113--138\% for singlets at $U=4$, and 97--249\% and 101--180\% at $U=0$. Averaged over these late times, the random line at $U=4$ is thus 5--44\% too small for triplets in all these cases and 95--138\% of the exact one for singlets.
+
+\section{Closed loops}
+\label{note:loops}
+\subsection{Decay with the perimeter} Reference~\citenum{Alam56} reads the perimeter decay of closed loops as deconfinement of spinons, which carry spin but no charge. Noting that fixed-time loops are not in general a faithful indicator of confinement and that a perimeter law alone does not show spin--charge separation, it rests its claim on closed loops and open lines together. At $U=4$ and area 10, the released raw loops are 0.0347, 0.0198, 0.0107, 0.0052 and 0.0022 for perimeters 14, 16, 18, 20 and 22, against 0.0382, 0.0217, 0.0118, 0.0060 and 0.0028 for the shuffled bitstrings. The decay is nearly the same, with measured values 9\% to 19\% lower (1.9 to 2.3 standard errors) and a largest deviation of 3.1 standard errors over all 13 released shapes, so a loop meets a doublon slightly more often than at random. In bitstrings with the right numbers the loops lie 14\% to 28\% lower (up to 3.9 standard errors), while in noiseless clusters the loops of 19 shapes (4 to 14 sites) differ from random positions by at most 2\% at $U=4$ and 7\% at $U=0$. Both signals combined as evidence for spin--charge separation thus appear, with similar size, in bitstrings with no relation between positions.
+
+\subsection{Growth with the area} At perimeter 16 the mitigated loops also grow with the enclosed area, from 0.020 at area 7 to 0.060 at area 13, whereas the raw loops stay nearly flat between 0.0184 and 0.0208 for areas 7 to 15. The shuffled bitstrings give 0.0217 for every area, and the bitstrings with the right numbers show no growth either, giving 0.0253 at area 7 and 0.0218 at area 15. The growth enters through the mitigation, which applies to the loops of each shape a linear map fitted to a tensor network at $t\le0.3$. The slope of this map rises from 1.07 at area 7 to 2.87 at area 13. At these early times the loops still depend on the position of the initial doublon, whose site lies on 95\% of the loops with area 7 and on none of those with area 14 or 15.
+
+\subsection{Exact loops at $U=0$} Our samples agree with both ref.~\citenum{Oh2026}, which estimated the ideal loops to additive error and found that they broadly follow the tensor network rather than the larger mitigated values, and ref.~\citenum{Heo2026}, which confirmed the ideal values with exact samples. Most of the area dependence of the mitigated loops is absent from the exact ones. From area 7 to 13 the exact loops grow by 19\%, from 0.0073 to 0.0087, whereas the mitigated loops grow by a factor of 2.0, from 0.0056(5) to 0.0113(17), and those of the tensor network by 1.6. Over the same range the raw loops are about half as large as the exact ones and grow by a factor of 1.3. With the errors in brackets, which come from the scatter between bitstrings, the mitigated loops differ from the exact ones by more than two standard errors only at area 7, whereas with the errors of the release (0.0002 at area 7 and 0.0042 at area 13) they do so at areas 7 and 8.
+
+\section{Numerical checks}
+\label{note:checks}
+\subsection{Random model} On $2\times2$ sites the sampler agrees with full enumeration. For the comparison with the published bands and the significance test of Supplementary Note~\ref{note:random}, we use a second run from an independent implementation with statistical errors, and the two runs differ by 1 to 2\% (rms) for a single time and distance. On the open $5\times4$ lattice, two independent implementations of the random model differ by up to 0.0004 in the part of the line per pair that the random configurations miss and by about 1\% in the ratios of Supplementary Table~\ref{tab:open}.
+
+\subsection{Exact sampling at $U=0$} The circuit rebuilt from the description in ref.~\citenum{Alam72} reproduces the published exact densities to better than $10^{-10}$, and its samples agree with the published exact two-point functions within statistical errors. The scatter between chains gives errors two to three times as large as for independent snapshots. The sampler also agrees with a QuSpin\cite{Weinberg2017} state vector on $3\times3$ sites, and we checked the exact string contrast against state vectors on $4\times4$ sites.
+
+Without an initial pair, moving one electron or exchanging two opposite spins does not reach all configurations on the two 20-site clusters without a shift. At $t=\pi/\sqrt8\approx1.11$, every electron has moved to a neighbouring row along the short, antiperiodic direction, and the number of electrons in a row can change only if two electrons move at once. On the clusters we therefore also use such moves. The samples on 20 and 28 sites agree with the exact local averages, with an rms deviation of at most 1.2 standard errors at every time.
+
+\subsection{State vectors} The program agrees with QuSpin within statistical errors on $4\times2$ sites, where its time step of 0.05 changes the line by at most 0.5\% at $U=4$ and 2.3\% at $U=8$. For the trapped-ion state on a $3\times4$ torus with the same kind of boundary, the time step of 0.1 changes the line by at most 0.6\%. On the $5\times4$ cluster and averaged over $1\le t\le2$, it raises the number of doublons by 0.8\% with and 1.1\% without the initial pair, so for the comparison with the circuit we extrapolate the step to zero.
+
+\subsection{Published data} The released samples of ref.~\citenum{Alam72} with the correct particle numbers reproduce the raw line values in its figures to about 1\% for $t\ge0.25$ across both sizes, both fluxes and all $U$. The first four times use circuits with one or two Trotter steps, which we confirmed on $5\times5$ sites at $U=0$ without flux. Because our unsmoothed reweighting has the same late-time error as the published curves, smoothing does not explain the late-time deviation from the exact result. For ref.~\citenum{Alam56}, we reproduce the raw line and loop values to rounding. The jackknife treats the compiled circuits as independent and the target values as exact.
+
+\renewcommand{\refname}{Supplementary References}
+\begin{thebibliography}{9}
+\bibitem{Alam72} Alam, F. et al. Programmable digital quantum simulation of 2D Fermi--Hubbard dynamics using 72 superconducting qubits. Preprint at \url{https://arxiv.org/abs/2510.26845v3} (2025).
+\bibitem{Alam56} Alam, F. et al. Fermionic dynamics on a trapped-ion quantum computer beyond exact classical simulation. Preprint at \url{https://arxiv.org/abs/2510.26300v2} (2025).
+\bibitem{Oh2026} Oh, C., Oszmaniec, M., Reardon-Smith, O. \& Zimbor\'as, Z. Classical simulation of free-fermionic dynamics and quantum chemistry with magic input. Preprint at \url{https://arxiv.org/abs/2604.26813v2} (2026).
+\bibitem{Heo2026} Heo, J., Reardon-Smith, O., Oszmaniec, M., Zimbor\'as, Z. \& Oh, C. Fast classical simulation algorithms for free-fermion dynamics with magic input states. Preprint at \url{https://arxiv.org/abs/2609.40187v1} (2026).
+\bibitem{Weinberg2017} Weinberg, P. \& Bukov, M. QuSpin: a Python package for dynamics and exact diagonalisation of quantum many body systems. \href{https://doi.org/10.21468/SciPostPhys.2.1.003}{\emph{SciPost Phys.} \textbf{2}, 003 (2017)}; \href{https://doi.org/10.21468/SciPostPhys.7.2.020}{\textbf{7}, 020 (2019)}.
+\end{thebibliography}
+\end{document}
