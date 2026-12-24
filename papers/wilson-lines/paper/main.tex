@@ -1,0 +1,271 @@
+% Compile in this folder with: latexmk -pdf main.tex
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,graphicx,microtype,titlesec,caption,booktabs}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[top=19mm,bottom=21mm,left=17mm,right=17mm,columnsep=6.5mm]{geometry}
+\usepackage[super,comma,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\hypersetup{pdftitle={Random bitstrings reproduce the Wilson-line signals of two Fermi-Hubbard quantum simulations},pdfauthor={Sirui Lu}}
+\newcommand{\Vhd}{V_{hd}}
+\titleformat{\section}{\normalfont\sffamily\bfseries\large}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries\boldmath\small}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt plus 3pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 2pt}{2pt}
+\DeclareCaptionLabelSeparator{bar}{ \textbar\ }
+\captionsetup{font={small,sf},labelfont=bf,labelsep=bar,justification=raggedright,singlelinecheck=false}
+\setlength{\bibsep}{1.5pt}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\renewcommand{\bibfont}{\small}
+\setcounter{secnumdepth}{0}
+\renewcommand{\figurename}{Fig.}
+\renewcommand{\dbltopfraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.95}
+\renewcommand{\textfraction}{0.1}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 3pt}
+\raggedbottom
+\begin{document}
+\twocolumn[\begin{@twocolumnfalse}
+{\sffamily\bfseries\LARGE\raggedright Random bitstrings reproduce the Wilson-line signals of two Fermi--Hubbard quantum simulations\par}
+\vspace{8pt}
+{\sffamily\large Sirui Lu\par}
+\vspace{3pt}
+{\small Max-Planck-Institut f\"ur Quantenoptik and Munich Center for Quantum Science and Technology\par}
+\vspace{2pt}
+{\small Draft of 24 December 2026\par}
+\vspace{10pt}
+{\noindent\bfseries\boldmath
+% ABSTRACT
+Quarks are confined, because the force between them does not weaken with distance. Charges that move through a background of antiparallel spins could be bound in a similar way, and quantum simulators have begun to look for this effect. In two recent experiments, with 72 superconducting and 56 trapped-ion qubits, the sum of spin correlations along lines between empty and doubly occupied sites grew with distance, and this growth was taken as a sign of confinement. Here we show that the lines grow for a simpler reason. A longer line contains more bonds, and every bond adds about the same average correlation. Random bitstrings that share only local averages with the data reproduce the late-time lines of the first experiment at weak and intermediate interaction. Placing the sites of the measured bitstrings in random order leaves the late-time lines of the second experiment unchanged within errors. Exact calculations without noise show that local averages determine most of the line at intermediate interaction. The growth therefore needs no confining force, although an attraction is not excluded. Random bitstrings do not reproduce a different correlation, which compares the spins on a path with those next to it. This correlation shows how much information about many particles a quantum processor retains.
+\par}
+\vspace{14pt}
+\end{@twocolumnfalse}]
+
+% INTRODUCTION
+Two quarks cannot be pulled apart, because the energy of the pair grows in proportion to their distance. Something similar may happen to charges in a magnet. A charge that moves through a background of antiparallel spins displaces the spins on its way, and the string of displaced spins costs more energy the longer it is\cite{Grusdt2018,Chiu2019}. Such a string could bind two charges. Quantum simulators can search for this effect directly, because every measurement returns a snapshot of all charges and spins\cite{Gross2021}.
+
+Two recent experiments did so for the two-dimensional Fermi--Hubbard model, in which particles with spin hop between neighbouring sites and repel each other with strength $U$ when two of them share a site. Both prepare a simple arrangement of charges and spins and follow its motion. The first experiment used up to 72 qubits of a superconducting processor for $6\times6$ sites and reports ``attraction of charge carriers on an entangled background state known as a valence bond solid''\cite{Alam72}. The second used 56 qubits of a trapped-ion processor for $7\times4$ sites and reports ``a signature of a growing confining potential'' between holons (empty sites) and doublons (doubly occupied sites)\cite{Alam56}. In both cases the main evidence is an open Wilson line, the sum of the spin correlations between neighbouring sites along a path from a holon to a doublon. Its magnitude grows with the distance between the two charges.
+
+Such growth can have two causes. Charges that are bound by a string change the spins between them. But a longer line also contains more bonds, and every bond contributes even if the charges have no influence on the spins. Here we show that the second cause accounts for most of the growth. We compare the measured lines with those of random bitstrings, that is, random arrangements of the particles that share only local averages with the data. We then repeat the comparison on exact states without noise.
+
+This comparison also shows what the measured samples add to the result. Present devices are noisy, and error mitigation\cite{Cai2023} usually corrects averages of one or two sites. Once these corrected values are imposed on the measured samples, it is difficult to tell how much of a many-particle quantity comes from the device and how much from the imposed values. We therefore also study a correlation that random bitstrings do not reproduce.
+
+\section{Results}
+\subsection{A longer line contains more bonds}
+For a holon and a doublon that are $M$ steps apart, the line is
+\begin{equation}
+\Vhd(M)=\Big\langle \sum_{(m,n)\in\gamma} S^z_m S^z_n\Big\rangle,
+\label{eq:line}
+\end{equation}
+where $(m,n)$ are consecutive sites of a shortest path $\gamma$ and $S^z$ is the spin of a site. The average runs over all shortest paths, all pairs at distance $M$ and all samples, and a sample without such a pair counts as zero. The spin vanishes on empty and on doubly occupied sites, so the first and the last bond of every path give zero and $M-2$ bonds remain (Fig.~\ref{fig:count}a). If the positions of the two charges carry no information about the other sites, every remaining bond contributes the average correlation $c$ of two neighbouring sites. Averaged over pairs, the line is then
+\begin{equation}
+\Vhd(M)=\underbrace{(M-2)}_{\substack{\text{number}\\\text{of bonds}}}\;\times\;\underbrace{c}_{\substack{\text{average neighbour}\\\text{correlation}}}\hspace{-2em}.
+\label{eq:count}
+\end{equation}
+Its magnitude grows in proportion to the number of bonds, without any force between the charges.
+
+Both experiments read growth with distance as a mark of confinement. Reference~\citenum{Alam72} expects it ``[i]n the presence of confinement between chargons'', that is, between holons and doublons, and ref.~\citenum{Alam56} states that ``[i]ncreasing interaction with distance signals confinement''. Equation~(\ref{eq:count}) shows that growth alone is no evidence of a force. Evidence would be a line that differs from this background, and the following sections look for such a difference.
+
+The data follow equation~(\ref{eq:count}). In the raw samples of the 72-qubit experiment on $6\times6$ sites, without magnetic flux and at the latest time, the line averaged over pairs and divided by $M-2$ does not depend on distance within the errors (Fig.~\ref{fig:count}b). The same law holds in a case where no force acts. On a strongly interacting Hubbard ring, where spin and charge separate and the holes move freely, the line between two holes is also proportional to $M-2$ (Supplementary Note~1).
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{\textbf{The holon--doublon line counts bonds.} \textbf{a}, One path at distance $M=5$, where the vanishing spin at both ends leaves $M-2$ bonds. \textbf{b}, Line averaged over pairs and divided by $M-2$ on $6\times6$ sites without flux at $t=1.2$, from the raw samples of ref.~\citenum{Alam72} with the correct particle numbers. Error bars, one standard error from a jackknife over the 20 compiled circuits. \textbf{c}, Published error-mitigated lines on $6\times6$ sites against random bitstrings satisfying the error-mitigation constraints, for both fluxes and all distances $3\le M\le10$. Coloured symbols show $0.55\le t\le1.2$ and grey dots $0.25\le t\le0.5$ for all $U$. Points on the diagonal agree. Error bars at $U=0$ and 4, published 68\% bands.}
+\label{fig:count}
+\end{figure*}
+
+\subsection{Random bitstrings reproduce the 72-qubit lines}
+The 72-qubit experiment corrects errors of the device by reweighting. Every measured sample $x$ receives a weight such that certain local averages $\langle O_k\rangle$ take corrected values, while the distribution changes as little as possible,
+\begin{equation}
+p_{\rm mit}(x)\;\propto\;\underbrace{e^{\sum_k\lambda_kO_k(x)}}_{\substack{\text{imposes}\\\text{local averages}}}\;\underbrace{p_{\rm device}(x)}_{\substack{\text{measured}\\\text{samples}}}.
+\label{eq:mesr}
+\end{equation}
+The observables $O_k$ are the densities, the on-site correlations and the correlations of equal spins on neighbouring sites. The authors stress that they ``are not replacing the quantum measurement distribution with a maximum entropy approximation based on local observables''. We make this replacement to see what the measured samples add to the line. In place of $p_{\rm device}$ we use the uniform distribution over all configurations with the correct particle numbers. The result is the most random distribution with the same local averages (Methods). It contains none of the measured bitstrings and, at $U=0$ where the corrected values are exact, no data from the processor at all.
+
+At $U=0$ and 4, these random bitstrings reproduce the published late-time lines at all distances (Fig.~\ref{fig:count}c, Table~\ref{tab:errors}). This holds without and with a magnetic flux of $\pi$ through every square of the lattice, which changes the interference of the particles. The neighbour correlations are essential, because a random model without them misses the lines. At $U=8$ the agreement is worse, but the published local values are inconsistent there and the comparison is less certain (Supplementary Note~2).
+
+The measured samples therefore add little to the lines. On $6\times6$ sites at $U=0$ and 4, the reweighted samples and the random model agree within two standard errors. On $5\times5$ sites, where the samples are less noisy, they do contribute. This contribution comes from correlations of opposite spins on neighbouring sites, which the mitigation leaves free. It almost disappears when these correlations are constrained as well (Supplementary Note~2).
+
+\begin{table}[t]
+\caption{\textbf{Errors of the late-time lines of the 72-qubit experiment.} Rms deviation in percent of the reference line, over all distances and $0.55\le t\le1.2$. The published mitigation constrains neighbours of equal spin, and ``all neighbours'' includes those of opposite spin with their exact values. Without any neighbour constraint, a random model misses the published lines on $6\times6$ sites at $U=0$ and 4 by 39--76\%. Supplementary Tables~1 and 2 include early times.}
+\label{tab:errors}
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{$6\times6$ sites} & \multicolumn{2}{c}{$5\times5$ sites}\\
+flux & 0 & $\pi$ & 0 & $\pi$\\
+\midrule
+\multicolumn{5}{@{}l}{random bitstrings against the published line}\\
+$U=0$ & 8 & 4 & 18 & 7\\
+$U=4$ & 9 & 7 & 7 & 4\\
+$U=8$ & 18 & 14 & 18 & 22\\
+\midrule
+\multicolumn{5}{@{}l}{against the exact line at $U=0$}\\
+published & 53 & 29 & 43 & 28\\
+tensor network & 26 & 16 & 17 & 9\\
+random bitstrings & 56 & 30 & 53 & 30\\
+measured samples, all neighbours & 9 & 8 & 7 & 5\\
+random bitstrings, all neighbours & 6 & 3 & 8 & 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A missing constraint causes most of the error at $U=0$}
+Without interactions, we compute the line exactly for the full system (Methods). At late times the published lines are far from the exact ones, farther than those of a tensor network, the approximate classical simulation in the same paper (Fig.~\ref{fig:exact}a,b, Table~\ref{tab:errors}). Most of this deviation has a simple origin. The product $S^z_mS^z_n$ contains correlations of equal and of opposite spins, but the mitigation corrects only those of equal spins, so noise remains in the other part. If we add the exact correlations of opposite spins on neighbouring sites to the constraints, the same measured samples come close to the exact line (open circles in Fig.~\ref{fig:exact}). Random bitstrings with these constraints do equally well (Table~\ref{tab:errors}). The improvement therefore comes from the better constraints and not from additional information in the samples. With mitigated instead of exact constraint values, it is smaller without flux and nearly absent with flux (Supplementary Note~3).
+
+The exact line also removes the basis of two conclusions that ref.~\citenum{Alam72} draws from the data at $U=0$. The paper finds the line with flux ``non-vanishing even for $U=0$'', which ``suggests that a magnetic flux induces a stronger confinement between chargons'', although the signal ``is showing transient behaviour''. The exact line does not vanish without flux either. Its enhancement by the flux disappears at late times, whereas it persists in the published data. The paper also states that the fast decay of the line at $U=0$ without flux ``suggests the absence of any confinement between chargons in the non-interacting regime''. The exact line does not decay in this way (Supplementary Note~3).
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig2.pdf}
+\caption{{\bfseries\boldmath Exact lines at $U=0$.} \textbf{a},\textbf{b}, Line at distance 8 on $6\times6$ sites without flux (\textbf{a}) and with flux $\pi$ (\textbf{b}): exact circuit (black), tensor network (blue) and published mitigated data (filled circles) of ref.~\citenum{Alam72}, and random bitstrings with the same constraints (dashed). Shaded areas are published 68\% bands, and the black curve's roughness is sampling noise. \textbf{c}, Line at distance 6 on $5\times5$ sites without flux. Filled circles show published data in all panels, and open circles our reweighting of the same raw samples with opposite-spin neighbour correlations added to the constraints.}
+\label{fig:exact}
+\end{figure*}
+
+\subsection{Local averages determine most of the line without noise}
+With interactions, exact calculations are possible only for small lattices. We evolve initial states of the same kind on an open $5\times4$ lattice, with two holes and with singlets (pairs of neighbouring spins with total spin zero) on all other sites. We compare exact samples with random configurations that share their densities, on-site correlations and all neighbour correlations, including those of opposite spins (Fig.~\ref{fig:open}). At $U=4$, the random configurations give almost the whole line, without and with flux (Table~\ref{tab:share}). The same holds if the holes start at other positions (Supplementary Table~4).
+
+These states show no sign of a confining force. At $U=4$ the exact line itself grows more slowly than the number of bonds, and the random configurations contain almost all of this growth (Supplementary Note~4). At $U=8$ local averages fix the number of distant pairs less well, and the line of the random configurations is about a tenth too large (Table~\ref{tab:share}).
+
+The agreement does not rule out an attraction. At $U=4$, pairs at the largest distance are rarer in the exact states than in the random configurations. A weak attraction could cause this deficit, but so could the finite time available for pairs to separate, and part of the deficit is present even without interaction (Supplementary Note~4).
+
+\begin{table}[t]
+\caption{\textbf{Share of the exact line that follows from local averages.} Line of random configurations with the densities, on-site correlations and all neighbour correlations of an exact state without noise, in percent of the exact line. A sample without a pair counts as zero. The $5\times4$ lattice is that of Fig.~\ref{fig:open}, with distances 3 to 7 and $0.6\le t\le1.2$. The values on $4\times3$ sites compare the mean lines of all 123 arrangements of the charges and spin pairs, with distances 3 and 4 and $1.0\le t\le1.2$. The last row gives the range over clusters with the state of the trapped-ion experiment for $1\le t\le2$. Supplementary Tables~4 to 6 list all cases.}
+\label{tab:share}
+\centering\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & no flux & flux $\pi$\\
+\midrule
+\multicolumn{3}{@{}l}{two holes among singlets, $5\times4$ sites}\\
+$U=4$ & 102 & 97\\
+$U=8$ & 112 & 111\\
+\midrule
+\multicolumn{3}{@{}l}{$4\times3$ sites, $U=4$}\\
+singlets, two holes & 100 & 100\\
+singlets, holon and doublon & 99 & 99\\
+triplets, two holes & 92 & 80\\
+triplets, holon and doublon & 94 & 80\\
+\midrule
+trapped-ion state, 20 sites, $U=4$ & distance 3 & distance 4\\
+range over clusters & 79 to 83 & 85 to 86\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig3.pdf}
+\caption{{\bfseries\boldmath Exact states of an open $5\times4$ lattice with two holes.} All values come from states without hardware noise and are averaged over $0.6\le t\le1.2$ and over pairs. \textbf{a}, $U=0$. \textbf{b}, $U=4$. \textbf{c}, $U=8$. Black, no flux; blue, flux $\pi$. Upper panels: exact line (symbols) and random configurations with the same densities, on-site correlations and all neighbour correlations (lines). Lower panels: magnitude of the exact line minus that of these random configurations (solid) or of random configurations sharing the correlations of all pairs of modes at any distance (dashed). Error bars, one standard error, mostly smaller than the symbols.}
+\label{fig:open}
+\end{figure*}
+
+\subsection{A correlation beyond random bitstrings}
+To show what a device provides beyond local averages, one needs an observable that such averages do not determine. Correlations between charges and the spins around them are an established tool for doped antiferromagnets in cold atoms\cite{Hilker2017,Koepsell2019,Koepsell2021,Bohrdt2021,Chalopin2025}. We apply this idea to those samples of ref.~\citenum{Alam72} that start with two holes in a N\'eel state, a pattern of alternating spins. A charge that moves along a path shifts every spin on the path by one site. The string contrast measures this effect. It compares the spins on the paths between a holon and a doublon with those next to the paths, after subtracting what each charge does alone (Methods). It vanishes if the effects of the two charges simply add.
+
+On $4\times4$ sites at $U=0$, the line cannot separate the exact circuit, the mitigated data and the random model, because all three nearly coincide (Fig.~\ref{fig:string}a). The string contrast separates them. It is about half as large in the mitigated data as in the exact circuit, and almost zero in the random model (Fig.~\ref{fig:string}b).
+
+For this initial state the exact contrast at $U=0$ is known for any system size, so it measures how much of the correlation a device retains. The raw samples retain about half of it on 16 sites, a fifth on 25 sites and a few percent on 36 sites (Fig.~\ref{fig:string}c). Random models with the raw densities and neighbour correlations give almost none. The processor therefore produces genuine correlations between a pair of charges and the spins between them, clearly on 16 and 25 sites and less clearly on 36 sites (Supplementary Note~5). This is not evidence of confinement, because free fermions have a nonzero contrast too.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig4.pdf}
+\caption{\textbf{Two observables from the same samples.} N\'eel state with two holes at $U=0$, averaged over $0.3\le t\le0.5$. \textbf{a}, Line on $4\times4$ sites for the exact circuit (diamonds), mitigated hardware data (circles) and random bitstrings with the same constraints (squares). \textbf{b}, String contrast for the same three data sets. At distance 2 it is $-0.0659(2)$ in the exact circuit, $-0.0340(9)$ in the mitigated data and $-0.0009(2)$ in the random model. \textbf{c}, String contrast at distance 2 in the raw samples (circles) on $4\times4$, $5\times5$ and $6\times6$ sites, with the exact value (diamonds) and a random model constrained by the raw densities and neighbour correlations (squares). Percentages give the retained fraction. Error bars, one standard error, mostly smaller than the symbols.}
+\label{fig:string}
+\end{figure*}
+
+\subsection{Shuffled bitstrings reproduce the trapped-ion lines}
+The trapped-ion experiment uses the same line on a $7\times4$ torus. Its samples allow a test that needs no model. We place the 28 sites of every measured bitstring in random order. This shuffling keeps the number of holons, doublons and spins but removes any relation between their positions. For $U=4$ and $1\le t\le2$, where the experiment reports its signal, the shuffled bitstrings give the same lines at all three distances within the errors (Fig.~\ref{fig:ions}a). The growth that was read as a confining potential is thus present in bitstrings without any relation between charges and spins. The exact line also grows without interactions (Supplementary Note~6).
+
+The test has limits. It is not very sensitive, and noise in the device acts like shuffling. About a fifth of the bitstrings still have the right particle numbers. They give larger lines than when shuffled, but this is only a hint, because we tried several such selections (Supplementary Note~6). The test therefore does not exclude a signal in the ideal state.
+
+The experiment combines the open line with closed loops and interprets their decay with the perimeter as deconfinement of spinons, which carry spin but no charge. A closed loop is the probability that none of its sites holds a doublon. This probability also falls with the length of the loop if the doublons sit at random positions, and the raw loops of the shuffled bitstrings decay almost like the measured ones (Fig.~\ref{fig:ions}b). At fixed perimeter, the raw loops hardly depend on the enclosed area (Fig.~\ref{fig:ions}c), so the growth of the mitigated loops with area enters mostly through the mitigation. At $U=0$, where the ideal loops are known\cite{Oh2026,Heo2026}, they grow much less with the area than the mitigated ones (Supplementary Note~7).
+
+\subsection{What local averages leave open}
+Shuffling removes all correlations between sites. To see how much of the ideal line follows from local averages, we compute exact states of 20-site clusters with the initial state of the trapped-ion experiment. At $U=4$ and $1\le t\le2$, random configurations constrained as on the open lattice give about four fifths of the exact line (Fig.~\ref{fig:ions}d, Table~\ref{tab:share}). The remainder goes beyond local averages. Its size and even its sign depend on which neighbour correlations are constrained (Supplementary Note~6).
+
+We test whether this remainder points to a confining force. Averaged over the samples that contain a pair, the exact line doubles from distance 3 to 4 like the number of bonds, whereas the remainder grows less. Earlier, for $0.6\le t\le1.2$, both grow faster than the number of bonds. The faster growth of the remainder is transient and appears only with the interaction. An attraction is one possible origin, but we cannot distinguish it from other correlations that build up after the start (Supplementary Note~6).
+
+The two experiments also prepare different pairs of spins, singlets in the first and triplets (total spin one) with $S^z=0$ in the second. Although both give the same bitstrings at $t=0$, the Pauli principle forbids hopping inside a triplet. On a small open lattice, random configurations give almost the whole line for singlets but less for triplets, whether the two charges are holes or a holon and a doublon (Table~\ref{tab:share}). How much of the line follows from local averages therefore depends on the initial pairs. At earlier times the difference between singlets and triplets is less regular (Supplementary Note~6).
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig5.pdf}
+\caption{{\bfseries\boldmath The trapped-ion experiment and exact clusters at $U=4$.} All values are averages over $1\le t\le2$. Grey lines in \textbf{a}--\textbf{c} show the measured bitstrings of ref.~\citenum{Alam56} with randomly ordered sites. \textbf{a}, Line from the measured bitstrings (circles) and the tensor network (diamonds). \textbf{b}, Closed loops of area 10 before (circles) and after (triangles) the published mitigation. The dashed line shows the shuffled result after the same mitigation. \textbf{c}, The same for loops of perimeter 16. \textbf{d}, Exact line on three 20-site clusters without noise, random configurations with the same densities, on-site correlations and all neighbour correlations, and their difference. In \textbf{a} and \textbf{d}, samples without a pair count as zero. Error bars show one standard error, in \textbf{b} and \textbf{c} from the scatter between bitstrings.}
+\label{fig:ions}
+\end{figure*}
+
+\section{Discussion}
+An open Wilson line adds up correlations along a path, so it grows with the length of the path even if the charges do not influence each other. At weak and intermediate interaction, the line of the 72-qubit experiment mostly measures neighbour spin correlations and the probability of finding pairs. In the late-time window of each experiment, once samples without a pair are left out, the exact lines at $U=4$ grow like the number of bonds or more slowly, so this growth needs no confining force. Local averages do not always fix the line, however. They leave about a fifth of it open in the trapped-ion state, and for a N\'eel state they give too large a line, above all at $U=8$ (Supplementary Notes~5 and 6).
+
+The same question arises for every many-particle observable from mitigated samples, and we suggest three checks. First, compute it for random bitstrings that obey the same constraints, or for measured ones with shuffled sites. Second, subtract this part, average the remainder over the samples that contain a pair, and test whether it grows faster than the number of bonds. Third, where free fermions allow, compute the exact value at full size. The first two cost little, as a random model for $6\times6$ sites takes less than a minute on one processor core.
+
+Our conclusions have limits. Exact interacting references exist only for up to 20 sites. They reach distance 7 for states like that of the 72-qubit experiment, but only distance 4 for the trapped-ion state, and the comparison of singlets and triplets rests on 12 sites. We read the published 72-qubit curves, which the authors smoothed in time, from the figures. We tested the string contrast with one initial state. Observables of this kind, which local averages do not determine, would show most directly what a quantum simulator provides beyond such averages.
+
+\section{Methods}
+\subsection{Model and conventions}
+Both experiments simulate time evolution under the Hamiltonian
+\begin{equation}
+H=-\sum_{\langle ij\rangle\sigma}\big(e^{i\phi_{ij}}c^\dagger_{i\sigma}c_{j\sigma}+{\rm h.c.}\big)+U\sum_in_{i\uparrow}n_{i\downarrow},
+\label{eq:hubbard}
+\end{equation}
+where the hopping amplitude and $\hbar$ are one and the phases $\phi_{ij}$ describe a magnetic flux. The 72-qubit experiment uses open lattices with flux 0 or $\pi$ per plaquette, and the trapped-ion experiment a $7\times4$ torus antiperiodic along the short direction. We define $S^z=(n_\uparrow-n_\downarrow)/2$ and $Z=1-2n$. Distances are Manhattan distances. In equation~(\ref{eq:count}), $c=\langle S^z_mS^z_n\rangle$ is averaged over neighbouring sites, with charges counted as zero. We take the published few-body data as given unless we state otherwise. Unless other times are given, late times are $0.55\le t\le1.2$ for the 72-qubit experiment, $1\le t\le2$ for the trapped-ion experiment and its clusters, and $0.6\le t\le1.2$ on the open $5\times4$ and $4\times3$ lattices. Both experiments first average the line over the pairs in each sample and count samples without a pair at distance $M$ as zero, so their line includes the probability of finding a pair. We follow this convention except where we state that the line is averaged over pairs, with equal weight per pair, or averaged over the samples that contain a pair. The deviation between two lines is the root mean square of their difference over all distances and the given times, divided by the root mean square of the reference line. Errors in brackets denote one standard error.
+
+\subsection{Random bitstrings}
+The random model, whose samples we call random bitstrings or random configurations, assigns the probability $p(x)\propto\exp[\sum_k\lambda_kO_k(x)]$ to configurations with fixed numbers of up and down spins. Its parameters $\lambda_k$ minimize the convex function $\log\mathcal{N}-\sum_k\lambda_k\langle O_k\rangle$, where $\langle O_k\rangle$ are the prescribed values and $\mathcal{N}$ is the sum of exponentials over all configurations. The constraints of ref.~\citenum{Alam72} fix all $\langle Z\rangle$ (72 values on $6\times6$ sites) and $\langle ZZ\rangle$ for neighbouring sites within each spin species and for both spins of each site (together 156 values). The set with all neighbours adds the 120 values of $\langle ZZ\rangle$ for opposite spins on neighbouring sites. On the $5\times4$ lattice we also fix $\langle ZZ\rangle$ for all pairs of modes at any distance, where a mode is a site together with a spin direction.
+
+We sample the random model with Metropolis moves that exchange an occupied and an empty site of the same spin, and find $\lambda_k$ by Newton steps using the sample covariance of the $O_k$. A penalty $\epsilon\sum_k\lambda_k^2/2$ keeps $\lambda_k$ finite, with $\epsilon=10^{-3}$ when the prescribed values are mitigated or from the tensor network at $U>0$, and $10^{-4}$ otherwise. The final samples contain $2\times10^5$ configurations, and $8\times10^5$ on the open $5\times4$ lattice. The constraints have an rms residual of 0.0026, close to the statistical error, and for the exact states of 20 sites none is missed by more than 0.012. Because the published densities at $U>0$ do not sum to the particle number obeyed by every sample, we shift them uniformly. At $U=8$, we also raise the on-site correlation where the published doublon density is below 0.004.
+
+\subsection{Reweighting of the measured samples}
+We find the weights in equation~(\ref{eq:mesr}) using the same minimization and penalties on the samples with the correct particle numbers. Because the 200\,000 shots at each time come from 20 compiled circuits of 10\,000 shots each\cite{Data}, and shots from one circuit share its errors, we estimate statistical errors with a jackknife that omits one circuit at a time and solves for the weights again. To test whether the samples contribute, we compare the reweighted line, summed over all distances, with that of the random model at the 14 late times.
+
+\subsection{Exact lines at $U=0$}
+The initial state of the 72-qubit experiment has two holes, one or two unpaired spins and singlets of neighbouring sites everywhere else. It evolves into a superposition of $2^{11}$ ($5\times5$ sites) or $2^{16}$ ($6\times6$) products of Slater determinants. For given positions of all particles, its amplitude is a sum over singlet assignments, each a product of one determinant per spin. Because the determinants of one spin share most of their columns, we obtain all of them from one Gaussian elimination that branches once per singlet. Using the Metropolis algorithm, we draw 51\,200 correlated snapshots per time from 128 independent chains on $5\times5$ sites and 57\,600 from 144 chains on $6\times6$. Statistical errors from the scatter between chains are about 2.5\% of the line for one time and distance. We sample both continuous time and the circuit of the experiment, which approximates the evolution by at most three Trotter steps. To judge each against its own target, we compare the published data with the exact circuit and the tensor network with continuous time. Earlier work described exact sampling of such states and applied it to the trapped-ion experiment\cite{Heo2026}, and another study estimated products of many densities to additive error in polynomial time\cite{Oh2026}. Neither work computes the open line or treats the 72-qubit circuit.
+
+\subsection{Interacting states}
+On the open $5\times4$ lattice with nine up and nine down electrons, we evolve the state vector of $2.8\times10^{10}$ amplitudes in continuous time at $U=4$ and 8 with time step 0.05, and draw $4\times10^5$ samples at each of ten times from 0.3 to 1.2. At $U=0$ we sample this lattice in the same way as the full system. On $4\times3$ sites, we sum over all configurations in QuSpin\cite{Weinberg2017} without sampling. For the trapped-ion state, we evolve 20-site clusters matching the experiment's lattice, boundary type and initial pairs with time step 0.1, and draw $4\times10^5$ samples per time. To obtain one pair per 28 sites as in the experiment, we mix runs that include or omit the initial holon--doublon pair with weights 20/28 and 8/28. At each time, we draw random configurations with the densities, on-site correlations and all neighbour correlations of these samples.
+
+\subsection{String contrast}
+Let $\mu_m=\epsilon_m(n_{m\uparrow}-n_{m\downarrow})$ be the spin at site $m$ relative to the initial N\'eel pattern, and define
+\begin{equation}
+C(m;i,j)=\langle\mu_m\rangle_{h_id_j}-\langle\mu_m\rangle_{h_i}-\langle\mu_m\rangle_{d_j}+\langle\mu_m\rangle,
+\label{eq:conn}
+\end{equation}
+where the subscripts denote averages over samples with a holon at $i$, a doublon at $j$, or both. To form the string contrast, we average $C$ over the sites on the shortest paths, weighting each by the fraction of the paths that pass through it, and subtract its average over the sites next to them, defined as those whose distances to the two charges sum to $M+2$. We weight pairs and times by the number of samples that contain the pair. A charge that has moved along a path shifts the spins on it by one site and makes the contrast negative. The subtraction also reduces the uniform background that can arise when samples with different error rates are mixed. For the exact contrast at $U=0$, the averages in equation~(\ref{eq:conn}) are third-order density moments of Slater determinants. We estimate errors of the measured contrast with a jackknife that omits one circuit at one time in turn.
+
+\subsection{Shuffled samples}
+In every released bitstring of ref.~\citenum{Alam56}, we randomly permute the 28 sites and move both spins of a site together. We test the difference between measured and shuffled lines at the three distances using its covariance, estimated from the scatter between bitstrings. For a closed loop $\mathcal{C}$ of $\ell$ sites, with $W(\mathcal{C})=\langle\prod_{j\in\mathcal{C}}(1-n_{j\uparrow}n_{j\downarrow})\rangle$, a bitstring with $D$ doublons at random positions gives $\binom{28-D}{\ell}/\binom{28}{\ell}$.
+
+\subsection{Published curves}
+We read the published lines and 68\% bands of ref.~\citenum{Alam72} from its vector graphics. Because the authors smoothed these curves in time with a kernel of length scale 0.4, a band is not the statistical error of a single time. We compute the raw lines of both papers from the released samples (Supplementary Note~8).
+
+\subsection{Use of AI systems}
+An AI system (Claude, Anthropic) proposed the analysis, wrote the code, ran the calculations and drafted the text. A second one (Gemini, Google) edited sentences and paragraphs. The author has not yet checked this work.
+
+\section{Data availability}
+The measured samples and published local values are available from Zenodo\cite{Data}. The tables behind all figures and tables of this paper are part of its package, in the folder \texttt{data}.
+
+\section{Code availability}
+The code that regenerates the tables, figures and numbers of this paper is part of its package, in the folder \texttt{code}.
+
+\begin{thebibliography}{99}
+\bibitem{Grusdt2018} Grusdt, F. et al. Parton theory of magnetic polarons: mesonic resonances and signatures in dynamics. \href{https://doi.org/10.1103/PhysRevX.8.011046}{\emph{Phys. Rev. X} \textbf{8}, 011046 (2018)}.
+\bibitem{Chiu2019} Chiu, C. S. et al. String patterns in the doped Hubbard model. \href{https://doi.org/10.1126/science.aav3587}{\emph{Science} \textbf{365}, 251--256 (2019)}.
+\bibitem{Gross2021} Gross, C. \& Bakr, W. S. Quantum gas microscopy for single atom and spin detection. \href{https://doi.org/10.1038/s41567-021-01370-5}{\emph{Nat. Phys.} \textbf{17}, 1316--1323 (2021)}.
+\bibitem{Alam72} Alam, F. et al. Programmable digital quantum simulation of 2D Fermi--Hubbard dynamics using 72 superconducting qubits. Preprint at \url{https://arxiv.org/abs/2510.26845v3} (2025).
+\bibitem{Alam56} Alam, F. et al. Fermionic dynamics on a trapped-ion quantum computer beyond exact classical simulation. Preprint at \url{https://arxiv.org/abs/2510.26300v2} (2025).
+\bibitem{Cai2023} Cai, Z. et al. Quantum error mitigation. \href{https://doi.org/10.1103/RevModPhys.95.045005}{\emph{Rev. Mod. Phys.} \textbf{95}, 045005 (2023)}.
+\bibitem{Hilker2017} Hilker, T. A. et al. Revealing hidden antiferromagnetic correlations in doped Hubbard chains via string correlators. \href{https://doi.org/10.1126/science.aam8990}{\emph{Science} \textbf{357}, 484--487 (2017)}.
+\bibitem{Koepsell2019} Koepsell, J. et al. Imaging magnetic polarons in the doped Fermi--Hubbard model. \href{https://doi.org/10.1038/s41586-019-1463-1}{\emph{Nature} \textbf{572}, 358--362 (2019)}.
+\bibitem{Koepsell2021} Koepsell, J. et al. Microscopic evolution of doped Mott insulators from polaronic metal to Fermi liquid. \href{https://doi.org/10.1126/science.abe7165}{\emph{Science} \textbf{374}, 82--86 (2021)}.
+\bibitem{Bohrdt2021} Bohrdt, A. et al. Dominant fifth-order correlations in doped quantum antiferromagnets. \href{https://doi.org/10.1103/PhysRevLett.126.026401}{\emph{Phys. Rev. Lett.} \textbf{126}, 026401 (2021)}.
+\bibitem{Chalopin2025} Chalopin, T. et al. Connected correlations in cold atom experiments. Preprint at \url{https://arxiv.org/abs/2511.00448} (2025).
+\bibitem{Oh2026} Oh, C., Oszmaniec, M., Reardon-Smith, O. \& Zimbor\'as, Z. Classical simulation of free-fermionic dynamics and quantum chemistry with magic input. Preprint at \url{https://arxiv.org/abs/2604.26813v2} (2026).
+\bibitem{Heo2026} Heo, J., Reardon-Smith, O., Oszmaniec, M., Zimbor\'as, Z. \& Oh, C. Fast classical simulation algorithms for free-fermion dynamics with magic input states. Preprint at \url{https://arxiv.org/abs/2609.40187v1} (2026).
+\bibitem{Data} Data for ref.~\citenum{Alam72}, \emph{Zenodo} \url{https://zenodo.org/records/17881822} (2025), and for ref.~\citenum{Alam56}, \emph{Zenodo} \url{https://doi.org/10.5281/zenodo.17881394} (2025).
+\bibitem{Weinberg2017} Weinberg, P. \& Bukov, M. QuSpin: a Python package for dynamics and exact diagonalisation of quantum many body systems. \href{https://doi.org/10.21468/SciPostPhys.2.1.003}{\emph{SciPost Phys.} \textbf{2}, 003 (2017)}; \href{https://doi.org/10.21468/SciPostPhys.7.2.020}{\textbf{7}, 020 (2019)}.
+\end{thebibliography}
+
+\section{Acknowledgements}
+We used the data that the authors of refs.~\citenum{Alam72} and \citenum{Alam56} made public, without which this analysis would not have been possible.
+
+\section{Additional information}
+Supplementary Information accompanies this paper as a separate file.
+\end{document}

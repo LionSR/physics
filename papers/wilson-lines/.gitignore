@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Compiled programs and generated output
+code/cpp/build/
+code/figure-reproduction/generated/
+code/regenerate/generated/
+
+# Downloaded data, see data/README.md
+data/raw/
+
+# LaTeX. The two PDFs belong to the package, also where a global rule ignores them.
+!paper/main.pdf
+!paper/supplement.pdf
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*Notes.bib
+paper/*.synctex.gz
