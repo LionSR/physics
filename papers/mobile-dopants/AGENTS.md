@@ -2,6 +2,7 @@
 protocol: agentic-publication-protocol
 protocol_version: "1.1.0"
 title: "Local description of the spins around a moving dopant"
+short_title: "Spins around a moving dopant"
 authors:
   - name: "Sirui Lu"
     affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"

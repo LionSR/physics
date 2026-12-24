@@ -2,6 +2,7 @@
 protocol: agentic-publication-protocol
 protocol_version: "1.1.0"
 title: "Random bitstrings reproduce the Wilson-line signals of two Fermi-Hubbard quantum simulations"
+short_title: "Wilson lines and random bitstrings"
 authors:
   - name: "Sirui Lu"
     affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
