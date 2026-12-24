@@ -20,9 +20,8 @@ W, P = D1 - D0, 1 - np.exp(-C)
 def momenta(N):
     """Momenta 0..pi, their energies and multiplicities. Above N = 400, the momenta of N = 320 stand for all of them."""
     m = N if N <= 400 else 320
-    k = np.arange(m // 2 + 1)
-    q = jnp.asarray(2 * np.pi * k / m)
-    return q, np.asarray(gc.dispersion(THETA, q)), np.where((k == 0) | (k == m // 2), 1.0, 2.0) * N / m
+    q, count = gc.half_momenta(m)
+    return jnp.asarray(q), np.asarray(gc.dispersion(THETA, q)), count * N / m
 
 
 def occupation(q, Gamma):
