@@ -1,0 +1,6 @@
+-r requirements.txt
+jax==0.12.1
+jaxlib==0.12.1
+fermix==0.3.0
+quimb==1.16.0
+gaussianx[benchmarks,tn] @ git+https://github.com/LionSR/gaussianx@a097f8b82543826748cbfefbbfd6ff4d87f18d6e
