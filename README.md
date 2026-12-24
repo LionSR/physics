@@ -11,6 +11,7 @@ The papers are at different stages. The status column says how far each has been
 |---|---|---|---|---|
 | [Interaction-induced echo in a Hubbard quantum circuit](papers/hubbard-echo/) ([PDF](papers/hubbard-echo/paper/main.pdf)) | Sirui Lu | quantum-physics | 0.1.0 | Draft |
 | [Symmetry and classical simulation of a 120-qubit Hubbard circuit](papers/majorana-moments/) ([PDF](papers/majorana-moments/paper/main.pdf)) | Sirui Lu | quantum-physics | 0.1.0 | Draft |
+| [Local description of the spins around a moving dopant](papers/mobile-dopants/) ([PDF](papers/mobile-dopants/paper/main.pdf)) | Sirui Lu | condensed-matter | 0.1.0 | Draft |
 | [Cooling free fermions in the presence of noise: exact results](papers/noisy-cooling/) ([PDF](papers/noisy-cooling/paper/main.pdf)) | Sirui Lu | quantum-physics | 0.1.0 | Draft |
 <!-- papers:end -->
 

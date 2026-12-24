@@ -1,0 +1,104 @@
+\documentclass[aps,prl,twocolumn,superscriptaddress,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doilink}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\head}[1]{\par\addvspace{5pt}{\centering\bfseries #1\par}\nobreak\vspace{2pt}}
+\begin{document}
+\title{Local description of the spins around a moving dopant}
+\author{Sirui Lu}
+\affiliation{Max-Planck-Institut f\"ur Quantenoptik and Munich Center for Quantum Science and Technology}
+\date{24 December 2026}
+\begin{abstract}
+Copper-oxide superconductors arise when mobile charge carriers, called dopants, are added to an antiferromagnet, a material in which neighboring spins point in opposite directions. In a recent experiment with cold atoms, two spins on opposite sides of a dopant tend to be antiparallel, whereas around a dopant at rest they would be parallel. We show that for one hole this effect can be calculated from small pieces of the lattice. A snapshot of all spins is likely if each small window of it is likely, and next to the hole the weight includes its motion over a few sites. All weights are positive, and the cost grows linearly with the lattice. Gaussian states, in which every particle moves independently in a common background, miss the effect, even in the frame that moves with the hole. The test uses exact results on small lattices, in a model for strong interaction.
+\end{abstract}
+\maketitle
+
+In the Hubbard model, particles with spin up or down hop between the sites of a lattice and repel each other when two of them share a site. With one particle per site, neighboring spins tend to be antiparallel. Dopants are empty sites, called holes, or doubly occupied sites. They can move, and every hop displaces a spin.
+
+A recent experiment with cold atoms \cite{qiu} took snapshots with the position and spin of every particle. Two spins on opposite sides of a dopant tend to be antiparallel [Fig.~\ref{res}(a)]. This is an effect of motion. The two spins belong to the same sublattice of the antiferromagnet, so around a dopant at rest they tend to be parallel. If the dopant hops onto one of the two sites, the spins become neighbors [Fig.~\ref{pic}(a)], and neighbors prefer to be antiparallel \cite{white}. We look for a simple state with this effect.
+
+\begin{figure}[b]
+\includegraphics[width=\columnwidth]{fig_picture.pdf}
+\caption{(a) A hop turns the two spins on opposite sides of the hole (shaded) into neighbors. (b) Seen from the hole, the same hop shifts all spins and reverses most of them. Changed spins are red. (c) Local weights, Eq.~(\ref{local}): one window (blue) and the cluster in which the hole moves (shaded).}
+\label{pic}
+\end{figure}
+
+In thermal equilibrium, every measured quantity is an average over snapshots $x$ with weights $w(x)$,
+\begin{equation}
+\avg{O}=\frac{\sum_xO(x)\,w(x)}{\sum_xw(x)},\quad w(x)=\langle x|e^{-H/T}|x\rangle>0.
+\label{w}
+\end{equation}
+The weight contains everything that the particles can do in the imaginary time $1/T$ before they return to $x$: neighboring spins are exchanged, and a hole moves away and comes back.
+
+\head{Results}
+\emph{Local weights.---}Both processes involve only a few neighboring sites. For one hole we therefore write the weight as a product of local factors,
+\begin{equation}
+w(x)\;\simeq\;\underbrace{\prod_Ww_W(x)^{c_W}}_{\text{hole at rest}}\;\times\;\underbrace{\frac{w_K(x)}{w_K^0(x)}}_{\text{its motion}}.
+\label{local}
+\end{equation}
+The first factor says that a snapshot is likely if each small window $W$ of it is likely. The second factor adds the motion of the hole in a cluster $K$ of sites around it [Fig.~\ref{pic}(c)]. All factors are positive and local, so snapshots can be drawn as for a classical magnet.
+
+\emph{Accuracy.---}With its motion included, the pair across the hole turns from parallel to antiparallel, as in the exact result [Fig.~\ref{res}(d)]. A few sites are enough, because the hole has to be back at its site after the imaginary time $1/T$ and cannot go far. With room for one hop about half of the error is left, and with room for two hops in every direction most of it is gone [Fig.~\ref{res}(c)]. The error grows as the temperature falls, because the hole then has more time to go beyond the cluster (Table~\ref{errors}).
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{fig2.pdf}
+\caption{(a) Correlation of two spins on opposite sides of a dopant, for holes ($\delta<0$) and doubly occupied sites ($\delta>0$): experiment \cite{qiu} ($U=11.2t$, $t'=0.14t$, $T/t=0.22$ to 0.46), sum with signs (Methods), and positive mixture of Gaussian states \cite{cruz}. (b) Correlation $C(1)$ of neighbors without dopants at $T=t/4$ over the reference (exact on 12 sites, sum with signs beyond). Windows: corrected for doubly occupied sites (factor 1.099, from 12 sites). (c) Mean error of the correlations in (d) over their mean size, for motion in a cluster, with all other spins exact (20 sites, $T=t/3$). (d) Correlations of two spins (dots) next to the hole (circle) at $T=t/3$, minus the mean over the lattice in the first two pairs. Hole at rest: first factor of Eq.~(\ref{local}).}
+\label{res}
+\end{figure*}
+\begin{table}[b]
+\caption{Error (\%) of the correlations next to one hole, defined as in Fig.~\ref{res}(c), for $t'=0.14t$ / $-0.14t$. Last row: second-order model against the Hubbard model at $U=11.2t$.}
+\label{errors}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+ & $T=t/2$ & $T=t/3$ & $T=t/4$\\ \hline
+Eq.~(\ref{local}), 20 sites & 7 / 6 & 11 / 11 & 13 / 20\\
+\quad periodic reference & 9 / 10 & 13 / 16 & 17 / 21\\
+Eq.~(\ref{local}), 16 sites & 7 / 8 & 17 / 20 & 23 / 37\\
+\quad periodic reference & 43 / 82 & 44 / 84 & 48 / 96\\
+Model vs.\ Hubbard, 12 sites & 92 / 34 & 101 / 37 & 105 / 37
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\emph{Why Gaussian states fail.---}In a Gaussian state every particle moves independently in a common background. But the path of a hole is tied to the spins that it displaces \cite{grusdt}. A mixture of Gaussian states with positive weights \cite{cruz} shows no antiparallel pair [Fig.~\ref{res}(a)]. Near half filling, the Pauli principle also limits its antiferromagnetism \cite{supplement}.
+
+For other mobile impurities the state is often close to Gaussian in the frame that moves with the impurity \cite{shi}. Here every hop shifts all spins past the hole and reverses most of them [Fig.~\ref{pic}(b)], and a Gaussian state, which changes in small steps, cannot follow (Methods). Equation~(\ref{local}) does not use this frame. Its snapshots are Gaussian, and only their weights go beyond Gaussian states.
+
+\emph{Superpositions.---}One can also add to every snapshot the states with one pair of neighboring spins exchanged \cite{cruz}. This gets worse as the lattice grows [Fig.~\ref{res}(b)], because the number of exchanges grows with the area. In Eq.~(\ref{local}) every region has its own factor.
+
+\head{Discussion}
+Exact calculations for a few sites thus describe the spins around one moving hole. Equation~(\ref{local}) gives only one spin component. At the interaction of the experiment our model is too antiferromagnetic, and next to the hole it is far from the Hubbard model (Table~\ref{errors}). We therefore compare only signs with the experiment. On 20 and more sites the pair across the hole is antiparallel, and more so for $t'<0$, which corresponds to doping with particles, where the measured pair is stronger as well. Local weights of the full Hubbard model with dopants, and Gaussian states of spin waves in the frame of the hole, are not yet tested.
+
+\head{Methods}
+\emph{Model.---}The Hubbard model has hopping $t$ between neighbors and $t'$ along the diagonals, and the interaction $U$ on every site: $H=-\sum_{ij\sigma}t_{ij}c^\dagger_{i\sigma}c_{j\sigma}+U\sum_in_{i\uparrow}n_{i\downarrow}$. With a hole we use it to second order in the hopping, without doubly occupied sites.
+
+\emph{Local weights.---}$w_W$ is the exact weight of an open window with the hole at rest. The windows have up to $3\times3$ sites and lie in all positions, and $c_W=\pm1$ remove what overlapping windows count twice \cite{windows}. $w_K$ and $w_K^0$ are those of the cluster with the hole moving and at rest.
+
+\emph{References.---}Exact averages \cite{quspin} are means over periodic and antiperiodic boundaries \cite{poilblanc}. This removes paths that wind once around the lattice, which no cluster contains. Against the periodic lattice the errors are larger (Table~\ref{errors}). The sum with signs in Fig.~\ref{res} has Gaussian terms of both signs and is exact for small time steps \cite{signs}.
+
+\emph{Frame of the hole.---}For a hole at $\hat{\mathbf R}$ and spins with total momentum $\hat{\mathbf P}$, the transformation of Lee, Low, and Pines \cite{llp} and its effect on a hop $h_{\mathbf d}$ by $\mathbf d$ are
+\begin{equation}
+S=e^{-i\hat{\mathbf R}\cdot\hat{\mathbf P}},\qquad S^\dagger h_{\mathbf d}S=e^{-i\mathbf k\cdot\mathbf d}\,T_{\mathbf d}.
+\label{llp}
+\end{equation}
+The hole now rests at the origin, $\mathbf k$ is the conserved total momentum, and $T_{\mathbf d}$ shifts all spins past the hole, by $-\mathbf d$. The flow of Gaussian states in imaginary time acts with two fermion operators at a time, but a hop or an exchange that changes $x$ needs at least four. If it starts from fixed spins, it therefore never moves the hole, except by hops that leave $x$ unchanged.
+
+\emph{Data and code} accompany this paper \cite{supplement}. AI assistants wrote code and text and ran the calculations.
+
+\begin{thebibliography}{99}
+\bibitem{qiu} L. Qiu \emph{et al.}, \arxiv{2612.33146}.
+\bibitem{white} S. White and D. Scalapino, \doilink{10.1103/PhysRevB.55.6504}{Phys. Rev. B \textbf{55}, 6504} (1997).
+\bibitem{cruz} E. Cruz, J. I. Cirac, and D. S. Wild, \arxiv{2611.19313}.
+\bibitem{grusdt} F. Grusdt \emph{et al.}, \doilink{10.1103/PhysRevX.8.011046}{Phys. Rev. X \textbf{8}, 011046} (2018).
+\bibitem{supplement} Proof, code, and data: \href{https://github.com/LionSR/physics/tree/main/papers/mobile-dopants}{\nolinkurl{github.com/LionSR/physics}, folder \nolinkurl{papers/mobile-dopants}}.
+\bibitem{shi} T. Shi \emph{et al.}, \doilink{10.1016/j.aop.2017.11.014}{Ann. Phys. \textbf{390}, 245} (2018).
+\bibitem{windows} R. Kikuchi, \doilink{10.1103/PhysRev.81.988}{Phys. Rev. \textbf{81}, 988} (1951); M. Rigol \emph{et al.}, \doilink{10.1103/PhysRevLett.97.187202}{Phys. Rev. Lett. \textbf{97}, 187202} (2006).
+\bibitem{quspin} P. Weinberg and M. Bukov, \doilink{10.21468/SciPostPhys.7.2.020}{SciPost Phys. \textbf{7}, 020} (2019).
+\bibitem{poilblanc} D. Poilblanc, \doilink{10.1103/PhysRevB.44.9562}{Phys. Rev. B \textbf{44}, 9562} (1991).
+\bibitem{signs} R. Blankenbecler \emph{et al.}, \doilink{10.1103/PhysRevD.24.2278}{Phys. Rev. D \textbf{24}, 2278} (1981); J. E. Hirsch, \doilink{10.1103/PhysRevB.28.4059}{Phys. Rev. B \textbf{28}, 4059} (1983).
+\bibitem{llp} T. D. Lee \emph{et al.}, \doilink{10.1103/PhysRev.90.297}{Phys. Rev. \textbf{90}, 297} (1953).
+\end{thebibliography}
+\end{document}
