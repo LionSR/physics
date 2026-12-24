@@ -1,0 +1,5 @@
+-r requirements.txt
+jax==0.12.1
+jaxlib==0.12.1
+fermix==0.3.0
+gaussianx @ git+https://github.com/LionSR/gaussianx@3f20e315644b76e433cb6789a8bdeb0db4899c8e

@@ -1,0 +1,57 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{flip}{HTML}{C0392B}\definecolor{win}{HTML}{257DE0}\definecolor{path}{HTML}{F6D9B8}\definecolor{pair}{HTML}{BBD8F7}
+\tikzset{sp/.style={-{Stealth[length=1.15mm]},line width=.6pt},hp/.style={-{Stealth[length=1.5mm]},line width=.5pt},w/.style={line width=.3pt,black!30}}
+\newcommand{\up}[3][black]{\draw[sp,#1] (#2,#3-.115)--(#2,#3+.115);}
+\newcommand{\dn}[3][black]{\draw[sp,#1] (#2,#3+.115)--(#2,#3-.115);}
+\newcommand{\hole}[2]{\draw[line width=.5pt,fill=white] (#1,#2) circle (.1);}
+\newcommand{\lat}[4]{\foreach \y in {#3,...,#4} \draw[w] (#1*.38-.14,\y*.38)--(#2*.38+.14,\y*.38);\foreach \x in {#1,...,#2} \draw[w] (\x*.38,#3*.38-.14)--(\x*.38,#4*.38+.14);}
+% spin at column #2, row #3 of a Neel pattern, reversed if #4 = 1
+\newcommand{\neel}[4][black]{\pgfmathparse{int(mod(#2+#3+#4+20,2))}\ifnum\pgfmathresult=0\up[#1]{#2*.38}{#3*.38}\else\dn[#1]{#2*.38}{#3*.38}\fi}
+% marks the sites from column #1 to column #2 of the middle row
+\newcommand{\pair}[2]{\fill[pair,rounded corners=3pt] (#1*.38-.17,-.17) rectangle (#2*.38+.17,.17);}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\useasboundingbox (-1.15,.92) rectangle (7.15,-2.4);
+% (a) hop in the lattice
+\begin{scope}
+\node[anchor=west,font=\scriptsize] at (-1.15,.78) {(a) a hop, seen from the lattice};
+\pair{-1}{1}
+\lat{-2}{2}{-1}{1}
+\foreach \x in {-2,...,2} \foreach \y in {-1,0,1} {\ifnum\x=0\ifnum\y=0\else\neel{\x}{\y}{0}\fi\else\neel{\x}{\y}{0}\fi}
+\hole{0}{0}
+\draw[hp] (1.02,0)--(1.47,0);
+\begin{scope}[xshift=2.5cm]
+\pair{-1}{0}
+\lat{-2}{2}{-1}{1}
+\foreach \x in {-2,-1,2} \foreach \y in {-1,0,1} {\neel{\x}{\y}{0}}
+\foreach \x in {0,1} \foreach \y in {-1,1} {\neel{\x}{\y}{0}}
+\dn[flip]{0}{0}\hole{.38}{0}
+\end{scope}
+\end{scope}
+% (b) hop in the frame of the dopant
+\begin{scope}[yshift=-1.8cm]
+\node[anchor=west,font=\scriptsize] at (-1.15,.78) {(b) the same hop, seen from the hole};
+\lat{-2}{2}{-1}{1}
+\foreach \x in {-2,...,2} \foreach \y in {-1,0,1} {\ifnum\x=0\ifnum\y=0\else\neel{\x}{\y}{0}\fi\else\neel{\x}{\y}{0}\fi}
+\hole{0}{0}
+\draw[hp] (1.02,0)--(1.47,0);
+\begin{scope}[xshift=2.5cm]
+\lat{-2}{2}{-1}{1}
+\foreach \x in {-2,1,2} \foreach \y in {-1,0,1} {\neel[flip]{\x}{\y}{1}}
+\foreach \x in {-1,0} \foreach \y in {-1,1} {\neel[flip]{\x}{\y}{1}}
+\neel{-1}{0}{0}\hole{0}{0}
+\end{scope}
+\end{scope}
+% (c) local weights
+\begin{scope}[xshift=5.7cm,yshift=-1.0cm]
+\node[anchor=west,font=\scriptsize] at (-1.35,1.83) {(c) local weights};
+\foreach \x/\y in {0/0,1/0,-1/0,0/1,0/-1,2/0,-2/0,0/2,0/-2,1/1,1/-1,-1/1,-1/-1} \fill[path] (\x*.38-.19,\y*.38-.19) rectangle (\x*.38+.19,\y*.38+.19);
+\lat{-3}{3}{-3}{3}
+\foreach \x in {-3,...,3} \foreach \y in {-3,...,3} \fill[black!65] (\x*.38,\y*.38) circle (.028);
+\hole{0}{0}
+\draw[win,line width=.8pt,rounded corners=1pt] (-3*.38-.17,1*.38-.17) rectangle (-1*.38+.17,3*.38+.17);
+\end{scope}
+\end{tikzpicture}
+\end{document}

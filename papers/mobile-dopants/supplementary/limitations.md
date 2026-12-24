@@ -1,0 +1,35 @@
+# Limits and weak points
+
+**The model.** The calculations for a mobile hole use the Hubbard model to second order in the hopping, without doublons. All "exact values" for a mobile hole belong to this model, which is not accurate at U = 11.2t. With one hole on 12 sites at T = t/4, C(1) is -0.245, against -0.178 in the Hubbard model and -0.195 in its states without doublons. The three correlations next to the hole deviate from the Hubbard model on average by 92, 101 and 105% for t' > 0 and by 34, 37 and 37% for t' < 0, at T/t = 1/2, 1/3 and 1/4. From its states without doublons they deviate by 32, 42 and 49%, and by 17, 15 and 13%. On 8 sites the largest difference between both models falls from 0.081 at U = 11.2t to 0.011, 0.002 and 0.0001 at 22.4t, 44.8t and 179t, so it belongs to the expansion and not to the program. No result for one hole is therefore compared with the experiment, except for the sign and the order of the pairs across holes and doublons.
+
+**Two models.** The windows in Fig. 2(b), without dopants, belong to the Hubbard model. The windows and the cluster with a hole, in Eq. (2), Fig. 2(c), Fig. 2(d) and Table I, belong to the second-order model.
+
+**The size and the temperature.** 20 sites are the largest exact reference, and T = t/4 is the lowest temperature. The experiment reaches T = 0.22t. On a small torus the hole can also return to its start around the torus, which no open cluster contains. The mean over periodic and antiperiodic boundaries removes the paths that cross a border an odd number of times. We introduced it after the comparison with the periodic torus had failed on 16 sites. Deviations of Eq. (2) next to the hole, for t' > 0 / t' < 0 (Table I):
+
+| Sites | Reference | T = t/2 | T = t/3 | T = t/4 |
+|---|---|---|---|---|
+| 20 | mean over boundaries | 7 / 6% | 11 / 11% | 13 / 20% |
+| 20 | periodic | 9 / 10% | 13 / 16% | 17 / 21% |
+| 16 | mean over boundaries | 7 / 8% | 17 / 20% | 23 / 37% |
+| 16 | periodic | 43 / 82% | 44 / 84% | 48 / 96% |
+
+- These numbers are averages: the summed error of three correlations over their summed size. On 20 sites the pair across the hole is within about 5% of the exact value and the diamond bond within 13%. The square bond is off by 14, 33 and 56% for t' < 0. For t' > 0 it is close to zero: it has the wrong sign at T = t/3 (0.007 instead of -0.001) and is 0.021 instead of 0.004 at t/4.
+- The sign of the pair across the hole depends on the lattice. On 16 sites at T = t/4 and t' > 0 it is positive, in the exact reference (0.022) and in Eq. (2) (0.010).
+- The error comes mostly from the cluster and not from the windows. With the exact weight of all other spins, as in Fig. 2(c), the cluster of 13 sites deviates from the mean by 6 to 18% on 20 sites, 7 to 35% on 16 and 9 to 46% on 12. From the periodic torus it deviates by 9 to 21%, 42 to 93% and 13 to 51%. On 12 and 16 sites the cluster overlaps with itself and covers only 10 and 11 different sites.
+- The error does not always fall with the size of the cluster. From 9 to 13 sites, the deviation of Eq. (2) on 20 sites goes from 9 to 11% (t' > 0) and from 23 to 11% (t' < 0) at T = t/3, and from 19 to 13% and from 41 to 20% at t/4. Larger clusters were not computed.
+- On 12 sites some pairs of sites have two bonds, one of them across a border. Their exchange changes with the boundary, so the mean over boundaries changes more than the paths of the hole.
+- For 64 and 144 sites there is no exact value to compare with. All three correlations are larger on 144 than on 20 sites. For the first two this is mostly because the hole and the bonds next to it have a smaller share in the subtracted mean. At T = t/3 this explains 0.032 of 0.036 (t' > 0) and 0.044 of 0.047 (t' < 0) for the square bond, and 0.022 of 0.033 and 0.021 of 0.027 for the diamond bond.
+
+**One hole.** The formula was not tested with several dopants. In a separate test that is not part of this folder, exact 3 x 3 windows of the Hubbard model alone, without a cluster for the motion, failed at T = t/4 and more than 20% holes.
+
+**What is and is not a quantum state.** Eq. (2) gives the probabilities of snapshots of one spin component. As a density matrix it is a mixture of the occupation states |x><x|, which are themselves simple Gaussian states. Such a mixture has no correlations of the other spin components, which need a separate calculation, and it is not symmetric under spin rotations. This is why the bound for symmetric mixtures does not apply. The mixture in Fig. 2(a) is averaged over all directions of the spin axis and is symmetric.
+
+**The argument against one Gaussian state.** It holds for Gaussian states of the fermions in the frame of the hole, for the second-order model, and for flows that start from a state with fixed occupations, as in Eq. (1). Such a state is a stationary point and not a minimum, so a flow that starts from another state can leave it. For example, a Gaussian state with all spins along x does not change when the hole moves. The argument does not cover bosonic Gaussian states of spin waves, nor hops that leave the pattern of spins unchanged, such as a diagonal hop in a perfect Neel state.
+
+**Limited numbers of exchanges.** Instead of confining the hole to a cluster, one can limit the hops and exchanges of every initial state. Two hops and one exchange at T = t/4 and t' > 0 deviate by 30% on 12 and 19% on 16 sites, two hops and two exchanges by 5% and 7%. A fixed number of exchanges cannot stay accurate on larger lattices, as for the superposition in Fig. 2(b).
+
+**Superpositions in windows.** Superpositions with up to two exchanges as weights of 3 x 3 windows give a C(1) that is 9, 5 and 4% too large on 16, 36 and 64 sites at T = t/4, and 35, 27 and 24% too large in 4 x 4 windows. The agreement of small windows is therefore partly a cancellation of errors.
+
+**The comparison with the experiment.** The temperature of every setting is fixed by the measured C(1). The sum with signs has open differences: the pair across a hole is about half as large as measured, and the diagonal correlation is 0.009 too high beyond 15% doping. The error bars are those of the published figures, from which the values were read.
+
+**Checks.** AI assistants wrote the programs, ran the calculations and drafted the text. A separate session of the assistant that wrote the note audited it. With its own programs it confirmed Eq. (2) with one hole on 16 and 20 sites, the averages over boundaries, the bound and the argument on Gaussian states. It did not check the superpositions, the sampling of the windows without dopants, the sum with signs, the positive mixture and the raw outputs of the long runs. We corrected the text where it was wrong or too strong. The text was rewritten after this audit, without new results. The transformation in Eq. (3) was written out then and is checked by `code/src/frame.py`. The reproduction record behind Fig. 2(a) had a separate audit of the same kind. `check_claims.py` recomputes the numbers from the tables. No human has checked the results.

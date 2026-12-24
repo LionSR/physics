@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+code/figure-reproduction/generated/
+raw/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*Notes.bib
+!paper/*.pdf

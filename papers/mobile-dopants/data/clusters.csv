@@ -1,0 +1,421 @@
+sites,tprime,T,weights,observable,value
+12,0.14,0.5,pinned,C2(1),-0.1666
+12,0.14,0.5,pinned,C2(sqrt2),0.06318
+12,0.14,0.5,pinned,square bond,-0.03104
+12,0.14,0.5,pinned,diamond bond,-0.00631
+12,0.14,0.5,pinned,across,0.03833
+12,0.14,0.3333,pinned,C2(1),-0.24965
+12,0.14,0.3333,pinned,C2(sqrt2),0.1283
+12,0.14,0.3333,pinned,square bond,-0.04582
+12,0.14,0.3333,pinned,diamond bond,-0.00452
+12,0.14,0.3333,pinned,across,0.09176
+12,0.14,0.25,pinned,C2(1),-0.31351
+12,0.14,0.25,pinned,C2(sqrt2),0.18489
+12,0.14,0.25,pinned,square bond,-0.05977
+12,0.14,0.25,pinned,diamond bond,0.00542
+12,0.14,0.25,pinned,across,0.15292
+12,0.14,0.5,cross,C2(1),-0.15037
+12,0.14,0.5,cross,C2(sqrt2),0.02939
+12,0.14,0.5,cross,square bond,-0.01417
+12,0.14,0.5,cross,diamond bond,-0.08123
+12,0.14,0.5,cross,across,-0.01736
+12,0.14,0.3333,cross,C2(1),-0.20672
+12,0.14,0.3333,cross,C2(sqrt2),0.05618
+12,0.14,0.3333,cross,square bond,-0.00953
+12,0.14,0.3333,cross,diamond bond,-0.12638
+12,0.14,0.3333,cross,across,-0.01865
+12,0.14,0.25,cross,C2(1),-0.2357
+12,0.14,0.25,cross,C2(sqrt2),0.06429
+12,0.14,0.25,cross,square bond,-0.00358
+12,0.14,0.25,cross,diamond bond,-0.15936
+12,0.14,0.25,cross,across,-0.0185
+12,0.14,0.5,square,C2(1),-0.15829
+12,0.14,0.5,square,C2(sqrt2),0.04683
+12,0.14,0.5,square,square bond,-0.02216
+12,0.14,0.5,square,diamond bond,-0.04096
+12,0.14,0.5,square,across,-0.01078
+12,0.14,0.3333,square,C2(1),-0.22403
+12,0.14,0.3333,square,C2(sqrt2),0.09165
+12,0.14,0.3333,square,square bond,-0.02011
+12,0.14,0.3333,square,diamond bond,-0.05599
+12,0.14,0.3333,square,across,0.00103
+12,0.14,0.25,square,C2(1),-0.26828
+12,0.14,0.25,square,C2(sqrt2),0.12389
+12,0.14,0.25,square,square bond,-0.01934
+12,0.14,0.25,square,diamond bond,-0.05993
+12,0.14,0.25,square,across,0.01963
+12,0.14,0.5,diamond,C2(1),-0.15066
+12,0.14,0.5,diamond,C2(sqrt2),0.03674
+12,0.14,0.5,diamond,square bond,-0.01875
+12,0.14,0.5,diamond,diamond bond,-0.04173
+12,0.14,0.5,diamond,across,-0.01522
+12,0.14,0.3333,diamond,C2(1),-0.20761
+12,0.14,0.3333,diamond,C2(sqrt2),0.07082
+12,0.14,0.3333,diamond,square bond,-0.01384
+12,0.14,0.3333,diamond,diamond bond,-0.06028
+12,0.14,0.3333,diamond,across,-0.0105
+12,0.14,0.25,diamond,C2(1),-0.24372
+12,0.14,0.25,diamond,C2(sqrt2),0.09385
+12,0.14,0.25,diamond,square bond,-0.00969
+12,0.14,0.25,diamond,diamond bond,-0.07061
+12,0.14,0.25,diamond,across,-0.00209
+12,0.14,0.5,exact,C2(1),-0.14591
+12,0.14,0.5,exact,C2(sqrt2),0.04266
+12,0.14,0.5,exact,square bond,-0.02112
+12,0.14,0.5,exact,diamond bond,-0.03419
+12,0.14,0.5,exact,across,0.00663
+12,0.14,0.3333,exact,C2(1),-0.20314
+12,0.14,0.3333,exact,C2(sqrt2),0.08173
+12,0.14,0.3333,exact,square bond,-0.02094
+12,0.14,0.3333,exact,diamond bond,-0.05376
+12,0.14,0.3333,exact,across,0.00757
+12,0.14,0.25,exact,C2(1),-0.24516
+12,0.14,0.25,exact,C2(sqrt2),0.11208
+12,0.14,0.25,exact,square bond,-0.02545
+12,0.14,0.25,exact,diamond bond,-0.06673
+12,0.14,0.25,exact,across,0.01614
+12,-0.14,0.5,pinned,C2(1),-0.1666
+12,-0.14,0.5,pinned,C2(sqrt2),0.06318
+12,-0.14,0.5,pinned,square bond,-0.03104
+12,-0.14,0.5,pinned,diamond bond,-0.00631
+12,-0.14,0.5,pinned,across,0.03833
+12,-0.14,0.3333,pinned,C2(1),-0.24965
+12,-0.14,0.3333,pinned,C2(sqrt2),0.1283
+12,-0.14,0.3333,pinned,square bond,-0.04582
+12,-0.14,0.3333,pinned,diamond bond,-0.00452
+12,-0.14,0.3333,pinned,across,0.09176
+12,-0.14,0.25,pinned,C2(1),-0.31351
+12,-0.14,0.25,pinned,C2(sqrt2),0.18489
+12,-0.14,0.25,pinned,square bond,-0.05977
+12,-0.14,0.25,pinned,diamond bond,0.00542
+12,-0.14,0.25,pinned,across,0.15292
+12,-0.14,0.5,cross,C2(1),-0.16165
+12,-0.14,0.5,cross,C2(sqrt2),0.05605
+12,-0.14,0.5,cross,square bond,-0.02531
+12,-0.14,0.5,cross,diamond bond,-0.01852
+12,-0.14,0.5,cross,across,-0.02832
+12,-0.14,0.3333,cross,C2(1),-0.23381
+12,-0.14,0.3333,cross,C2(sqrt2),0.10686
+12,-0.14,0.3333,cross,square bond,-0.0319
+12,-0.14,0.3333,cross,diamond bond,-0.03067
+12,-0.14,0.3333,cross,across,-0.03019
+12,-0.14,0.25,cross,C2(1),-0.28104
+12,-0.14,0.25,cross,C2(sqrt2),0.14172
+12,-0.14,0.25,cross,square bond,-0.03612
+12,-0.14,0.25,cross,diamond bond,-0.03592
+12,-0.14,0.25,cross,across,-0.03201
+12,-0.14,0.5,square,C2(1),-0.13302
+12,-0.14,0.5,square,C2(sqrt2),0.04217
+12,-0.14,0.5,square,square bond,0.02438
+12,-0.14,0.5,square,diamond bond,-0.01181
+12,-0.14,0.5,square,across,-0.06953
+12,-0.14,0.3333,square,C2(1),-0.18128
+12,-0.14,0.3333,square,C2(sqrt2),0.06887
+12,-0.14,0.3333,square,square bond,0.0466
+12,-0.14,0.3333,square,diamond bond,-0.02408
+12,-0.14,0.3333,square,across,-0.12052
+12,-0.14,0.25,square,C2(1),-0.20499
+12,-0.14,0.25,square,C2(sqrt2),0.07733
+12,-0.14,0.25,square,square bond,0.06547
+12,-0.14,0.25,square,diamond bond,-0.0268
+12,-0.14,0.25,square,across,-0.17392
+12,-0.14,0.5,diamond,C2(1),-0.1336
+12,-0.14,0.5,diamond,C2(sqrt2),0.04325
+12,-0.14,0.5,diamond,square bond,0.02301
+12,-0.14,0.5,diamond,diamond bond,-0.01662
+12,-0.14,0.5,diamond,across,-0.06736
+12,-0.14,0.3333,diamond,C2(1),-0.18618
+12,-0.14,0.3333,diamond,C2(sqrt2),0.076
+12,-0.14,0.3333,diamond,square bond,0.04134
+12,-0.14,0.3333,diamond,diamond bond,-0.03541
+12,-0.14,0.3333,diamond,across,-0.10742
+12,-0.14,0.25,diamond,C2(1),-0.21921
+12,-0.14,0.25,diamond,C2(sqrt2),0.0975
+12,-0.14,0.25,diamond,square bond,0.05485
+12,-0.14,0.25,diamond,diamond bond,-0.04703
+12,-0.14,0.25,diamond,across,-0.14038
+12,-0.14,0.5,exact,C2(1),-0.1152
+12,-0.14,0.5,exact,C2(sqrt2),0.05393
+12,-0.14,0.5,exact,square bond,0.0409
+12,-0.14,0.5,exact,diamond bond,-0.00557
+12,-0.14,0.5,exact,across,-0.06687
+12,-0.14,0.3333,exact,C2(1),-0.16528
+12,-0.14,0.3333,exact,C2(sqrt2),0.08713
+12,-0.14,0.3333,exact,square bond,0.0575
+12,-0.14,0.3333,exact,diamond bond,-0.02843
+12,-0.14,0.3333,exact,across,-0.1224
+12,-0.14,0.25,exact,C2(1),-0.20111
+12,-0.14,0.25,exact,C2(sqrt2),0.10807
+12,-0.14,0.25,exact,square bond,0.06435
+12,-0.14,0.25,exact,diamond bond,-0.04659
+12,-0.14,0.25,exact,across,-0.1672
+16,0.14,0.5,pinned,C2(1),-0.1708
+16,0.14,0.5,pinned,C2(sqrt2),0.05003
+16,0.14,0.5,pinned,square bond,-0.02385
+16,0.14,0.5,pinned,diamond bond,-0.01673
+16,0.14,0.5,pinned,across,0.0358
+16,0.14,0.3333,pinned,C2(1),-0.25255
+16,0.14,0.3333,pinned,C2(sqrt2),0.10686
+16,0.14,0.3333,pinned,square bond,-0.03486
+16,0.14,0.3333,pinned,diamond bond,-0.02467
+16,0.14,0.3333,pinned,across,0.08466
+16,0.14,0.25,pinned,C2(1),-0.31778
+16,0.14,0.25,pinned,C2(sqrt2),0.16378
+16,0.14,0.25,pinned,square bond,-0.0454
+16,0.14,0.25,pinned,diamond bond,-0.02111
+16,0.14,0.25,pinned,across,0.14459
+16,0.14,0.5,cross,C2(1),-0.16293
+16,0.14,0.5,cross,C2(sqrt2),0.03132
+16,0.14,0.5,cross,square bond,-0.01043
+16,0.14,0.5,cross,diamond bond,-0.10434
+16,0.14,0.5,cross,across,-0.01048
+16,0.14,0.3333,cross,C2(1),-0.22848
+16,0.14,0.3333,cross,C2(sqrt2),0.06234
+16,0.14,0.3333,cross,square bond,-0.00362
+16,0.14,0.3333,cross,diamond bond,-0.16825
+16,0.14,0.3333,cross,across,0.00117
+16,0.14,0.25,cross,C2(1),-0.26874
+16,0.14,0.25,cross,C2(sqrt2),0.08192
+16,0.14,0.25,cross,square bond,0.0056
+16,0.14,0.25,cross,diamond bond,-0.21823
+16,0.14,0.25,cross,across,0.01576
+16,0.14,0.5,square,C2(1),-0.1662
+16,0.14,0.5,square,C2(sqrt2),0.04081
+16,0.14,0.5,square,square bond,-0.01807
+16,0.14,0.5,square,diamond bond,-0.05766
+16,0.14,0.5,square,across,-0.00841
+16,0.14,0.3333,square,C2(1),-0.23593
+16,0.14,0.3333,square,C2(sqrt2),0.08436
+16,0.14,0.3333,square,square bond,-0.01276
+16,0.14,0.3333,square,diamond bond,-0.08525
+16,0.14,0.3333,square,across,0.01426
+16,0.14,0.25,square,C2(1),-0.28617
+16,0.14,0.25,square,C2(sqrt2),0.12349
+16,0.14,0.25,square,square bond,-0.0078
+16,0.14,0.25,square,diamond bond,-0.09909
+16,0.14,0.25,square,across,0.04683
+16,0.14,0.5,diamond,C2(1),-0.16112
+16,0.14,0.5,diamond,C2(sqrt2),0.03558
+16,0.14,0.5,diamond,square bond,-0.01493
+16,0.14,0.5,diamond,diamond bond,-0.05787
+16,0.14,0.5,diamond,across,-0.01641
+16,0.14,0.3333,diamond,C2(1),-0.2247
+16,0.14,0.3333,diamond,C2(sqrt2),0.07256
+16,0.14,0.3333,diamond,square bond,-0.00871
+16,0.14,0.3333,diamond,diamond bond,-0.08381
+16,0.14,0.3333,diamond,across,-0.00843
+16,0.14,0.25,diamond,C2(1),-0.26818
+16,0.14,0.25,diamond,C2(sqrt2),0.10441
+16,0.14,0.25,diamond,square bond,-0.00328
+16,0.14,0.25,diamond,diamond bond,-0.09667
+16,0.14,0.25,diamond,across,0.0051
+16,0.14,0.5,exact,C2(1),-0.1593
+16,0.14,0.5,exact,C2(sqrt2),0.03392
+16,0.14,0.5,exact,square bond,-0.02685
+16,0.14,0.5,exact,diamond bond,-0.05751
+16,0.14,0.5,exact,across,0.01174
+16,0.14,0.3333,exact,C2(1),-0.22268
+16,0.14,0.3333,exact,C2(sqrt2),0.07017
+16,0.14,0.3333,exact,square bond,-0.03231
+16,0.14,0.3333,exact,diamond bond,-0.08568
+16,0.14,0.3333,exact,across,0.03359
+16,0.14,0.25,exact,C2(1),-0.27163
+16,0.14,0.25,exact,C2(sqrt2),0.10744
+16,0.14,0.25,exact,square bond,-0.03822
+16,0.14,0.25,exact,diamond bond,-0.10676
+16,0.14,0.25,exact,across,0.06434
+16,-0.14,0.5,pinned,C2(1),-0.1708
+16,-0.14,0.5,pinned,C2(sqrt2),0.05003
+16,-0.14,0.5,pinned,square bond,-0.02385
+16,-0.14,0.5,pinned,diamond bond,-0.01673
+16,-0.14,0.5,pinned,across,0.0358
+16,-0.14,0.3333,pinned,C2(1),-0.25255
+16,-0.14,0.3333,pinned,C2(sqrt2),0.10686
+16,-0.14,0.3333,pinned,square bond,-0.03486
+16,-0.14,0.3333,pinned,diamond bond,-0.02467
+16,-0.14,0.3333,pinned,across,0.08466
+16,-0.14,0.25,pinned,C2(1),-0.31778
+16,-0.14,0.25,pinned,C2(sqrt2),0.16378
+16,-0.14,0.25,pinned,square bond,-0.0454
+16,-0.14,0.25,pinned,diamond bond,-0.02111
+16,-0.14,0.25,pinned,across,0.14459
+16,-0.14,0.5,cross,C2(1),-0.16782
+16,-0.14,0.5,cross,C2(sqrt2),0.04565
+16,-0.14,0.5,cross,square bond,-0.02303
+16,-0.14,0.5,cross,diamond bond,-0.0288
+16,-0.14,0.5,cross,across,-0.02952
+16,-0.14,0.3333,cross,C2(1),-0.2423
+16,-0.14,0.3333,cross,C2(sqrt2),0.09221
+16,-0.14,0.3333,cross,square bond,-0.03127
+16,-0.14,0.3333,cross,diamond bond,-0.04949
+16,-0.14,0.3333,cross,across,-0.03251
+16,-0.14,0.25,cross,C2(1),-0.29491
+16,-0.14,0.25,cross,C2(sqrt2),0.13157
+16,-0.14,0.25,cross,square bond,-0.0374
+16,-0.14,0.25,cross,diamond bond,-0.06117
+16,-0.14,0.25,cross,across,-0.03156
+16,-0.14,0.5,square,C2(1),-0.14463
+16,-0.14,0.5,square,C2(sqrt2),0.0381
+16,-0.14,0.5,square,square bond,0.03469
+16,-0.14,0.5,square,diamond bond,-0.01586
+16,-0.14,0.5,square,across,-0.04367
+16,-0.14,0.3333,square,C2(1),-0.19933
+16,-0.14,0.3333,square,C2(sqrt2),0.06973
+16,-0.14,0.3333,square,square bond,0.05917
+16,-0.14,0.3333,square,diamond bond,-0.03177
+16,-0.14,0.3333,square,across,-0.06495
+16,-0.14,0.25,square,C2(1),-0.23078
+16,-0.14,0.25,square,C2(sqrt2),0.09024
+16,-0.14,0.25,square,square bond,0.07974
+16,-0.14,0.25,square,diamond bond,-0.03583
+16,-0.14,0.25,square,across,-0.08824
+16,-0.14,0.5,diamond,C2(1),-0.14533
+16,-0.14,0.5,diamond,C2(sqrt2),0.03869
+16,-0.14,0.5,diamond,square bond,0.03399
+16,-0.14,0.5,diamond,diamond bond,-0.02059
+16,-0.14,0.5,diamond,across,-0.04307
+16,-0.14,0.3333,diamond,C2(1),-0.20371
+16,-0.14,0.3333,diamond,C2(sqrt2),0.07393
+16,-0.14,0.3333,diamond,square bond,0.05584
+16,-0.14,0.3333,diamond,diamond bond,-0.04349
+16,-0.14,0.3333,diamond,across,-0.05795
+16,-0.14,0.25,diamond,C2(1),-0.24316
+16,-0.14,0.25,diamond,C2(sqrt2),0.10302
+16,-0.14,0.25,diamond,square bond,0.07272
+16,-0.14,0.25,diamond,diamond bond,-0.05864
+16,-0.14,0.25,diamond,across,-0.06498
+16,-0.14,0.5,exact,C2(1),-0.13823
+16,-0.14,0.5,exact,C2(sqrt2),0.03546
+16,-0.14,0.5,exact,square bond,0.02097
+16,-0.14,0.5,exact,diamond bond,-0.02175
+16,-0.14,0.5,exact,across,-0.0125
+16,-0.14,0.3333,exact,C2(1),-0.19671
+16,-0.14,0.3333,exact,C2(sqrt2),0.06779
+16,-0.14,0.3333,exact,square bond,0.02731
+16,-0.14,0.3333,exact,diamond bond,-0.04848
+16,-0.14,0.3333,exact,across,-0.01611
+16,-0.14,0.25,exact,C2(1),-0.24469
+16,-0.14,0.25,exact,C2(sqrt2),0.10052
+16,-0.14,0.25,exact,square bond,0.02892
+16,-0.14,0.25,exact,diamond bond,-0.07096
+16,-0.14,0.25,exact,across,-0.01379
+20,0.14,0.5,pinned,C2(1),-0.17196
+20,0.14,0.5,pinned,C2(sqrt2),0.05045
+20,0.14,0.5,pinned,square bond,-0.01785
+20,0.14,0.5,pinned,diamond bond,-0.01872
+20,0.14,0.5,pinned,across,0.00833
+20,0.14,0.3333,pinned,C2(1),-0.25181
+20,0.14,0.3333,pinned,C2(sqrt2),0.10636
+20,0.14,0.3333,pinned,square bond,-0.02483
+20,0.14,0.3333,pinned,diamond bond,-0.02964
+20,0.14,0.3333,pinned,across,0.03778
+20,0.14,0.25,pinned,C2(1),-0.31755
+20,0.14,0.25,pinned,C2(sqrt2),0.16461
+20,0.14,0.25,pinned,square bond,-0.03217
+20,0.14,0.25,pinned,diamond bond,-0.02983
+20,0.14,0.25,pinned,across,0.09025
+20,0.14,0.5,cross,C2(1),-0.16664
+20,0.14,0.5,cross,C2(sqrt2),0.03689
+20,0.14,0.5,cross,square bond,-0.00336
+20,0.14,0.5,cross,diamond bond,-0.10577
+20,0.14,0.5,cross,across,-0.03782
+20,0.14,0.3333,cross,C2(1),-0.23473
+20,0.14,0.3333,cross,C2(sqrt2),0.07466
+20,0.14,0.3333,cross,square bond,0.00773
+20,0.14,0.3333,cross,diamond bond,-0.16969
+20,0.14,0.3333,cross,across,-0.04572
+20,0.14,0.25,cross,C2(1),-0.28028
+20,0.14,0.25,cross,C2(sqrt2),0.10395
+20,0.14,0.25,cross,square bond,0.02051
+20,0.14,0.25,cross,diamond bond,-0.22154
+20,0.14,0.25,cross,across,-0.04152
+20,0.14,0.5,square,C2(1),-0.16923
+20,0.14,0.5,square,C2(sqrt2),0.0438
+20,0.14,0.5,square,square bond,-0.01056
+20,0.14,0.5,square,diamond bond,-0.05962
+20,0.14,0.5,square,across,-0.03593
+20,0.14,0.3333,square,C2(1),-0.24041
+20,0.14,0.3333,square,C2(sqrt2),0.08987
+20,0.14,0.3333,square,square bond,0.00093
+20,0.14,0.3333,square,diamond bond,-0.08943
+20,0.14,0.3333,square,across,-0.033
+20,0.14,0.25,square,C2(1),-0.29403
+20,0.14,0.25,square,C2(sqrt2),0.13336
+20,0.14,0.25,square,square bond,0.01107
+20,0.14,0.25,square,diamond bond,-0.10675
+20,0.14,0.25,square,across,-0.00925
+20,0.14,0.5,diamond,C2(1),-0.16508
+20,0.14,0.5,diamond,C2(sqrt2),0.03961
+20,0.14,0.5,diamond,square bond,-0.00659
+20,0.14,0.5,diamond,diamond bond,-0.06178
+20,0.14,0.5,diamond,across,-0.03826
+20,0.14,0.3333,diamond,C2(1),-0.23145
+20,0.14,0.3333,diamond,C2(sqrt2),0.08057
+20,0.14,0.3333,diamond,square bond,0.00654
+20,0.14,0.3333,diamond,diamond bond,-0.09301
+20,0.14,0.3333,diamond,across,-0.03976
+20,0.14,0.25,diamond,C2(1),-0.27974
+20,0.14,0.25,diamond,C2(sqrt2),0.11826
+20,0.14,0.25,diamond,square bond,0.0176
+20,0.14,0.25,diamond,diamond bond,-0.11288
+20,0.14,0.25,diamond,across,-0.02418
+20,-0.14,0.5,pinned,C2(1),-0.17196
+20,-0.14,0.5,pinned,C2(sqrt2),0.05045
+20,-0.14,0.5,pinned,square bond,-0.01785
+20,-0.14,0.5,pinned,diamond bond,-0.01872
+20,-0.14,0.5,pinned,across,0.00833
+20,-0.14,0.3333,pinned,C2(1),-0.25181
+20,-0.14,0.3333,pinned,C2(sqrt2),0.10636
+20,-0.14,0.3333,pinned,square bond,-0.02483
+20,-0.14,0.3333,pinned,diamond bond,-0.02964
+20,-0.14,0.3333,pinned,across,0.03778
+20,-0.14,0.25,pinned,C2(1),-0.31755
+20,-0.14,0.25,pinned,C2(sqrt2),0.16461
+20,-0.14,0.25,pinned,square bond,-0.03217
+20,-0.14,0.25,pinned,diamond bond,-0.02983
+20,-0.14,0.25,pinned,across,0.09025
+20,-0.14,0.5,cross,C2(1),-0.17068
+20,-0.14,0.5,cross,C2(sqrt2),0.04759
+20,-0.14,0.5,cross,square bond,-0.01552
+20,-0.14,0.5,cross,diamond bond,-0.03154
+20,-0.14,0.5,cross,across,-0.05685
+20,-0.14,0.3333,cross,C2(1),-0.24592
+20,-0.14,0.3333,cross,C2(sqrt2),0.09638
+20,-0.14,0.3333,cross,square bond,-0.01773
+20,-0.14,0.3333,cross,diamond bond,-0.05653
+20,-0.14,0.3333,cross,across,-0.07904
+20,-0.14,0.25,cross,C2(1),-0.30199
+20,-0.14,0.25,cross,C2(sqrt2),0.14072
+20,-0.14,0.25,cross,square bond,-0.01812
+20,-0.14,0.25,cross,diamond bond,-0.07422
+20,-0.14,0.25,cross,across,-0.08613
+20,-0.14,0.5,square,C2(1),-0.15346
+20,-0.14,0.5,square,C2(sqrt2),0.04152
+20,-0.14,0.5,square,square bond,0.04666
+20,-0.14,0.5,square,diamond bond,-0.02011
+20,-0.14,0.5,square,across,-0.07121
+20,-0.14,0.3333,square,C2(1),-0.21441
+20,-0.14,0.3333,square,C2(sqrt2),0.07807
+20,-0.14,0.3333,square,square bond,0.08079
+20,-0.14,0.3333,square,diamond bond,-0.042
+20,-0.14,0.3333,square,across,-0.11185
+20,-0.14,0.25,square,C2(1),-0.25379
+20,-0.14,0.25,square,C2(sqrt2),0.10548
+20,-0.14,0.25,square,square bond,0.11062
+20,-0.14,0.25,square,diamond bond,-0.05353
+20,-0.14,0.25,square,across,-0.1439
+20,-0.14,0.5,diamond,C2(1),-0.15372
+20,-0.14,0.5,diamond,C2(sqrt2),0.04198
+20,-0.14,0.5,diamond,square bond,0.04538
+20,-0.14,0.5,diamond,diamond bond,-0.02449
+20,-0.14,0.5,diamond,across,-0.06944
+20,-0.14,0.3333,diamond,C2(1),-0.21717
+20,-0.14,0.3333,diamond,C2(sqrt2),0.08156
+20,-0.14,0.3333,diamond,square bond,0.07527
+20,-0.14,0.3333,diamond,diamond bond,-0.05196
+20,-0.14,0.3333,diamond,across,-0.10178
+20,-0.14,0.25,diamond,C2(1),-0.26281
+20,-0.14,0.25,diamond,C2(sqrt2),0.11665
+20,-0.14,0.25,diamond,square bond,0.09902
+20,-0.14,0.25,diamond,diamond bond,-0.07194
+20,-0.14,0.25,diamond,across,-0.11809
