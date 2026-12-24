@@ -1,0 +1,4 @@
+gaussianx @ git+https://github.com/LionSR/gaussianx@73805f599f4b45a11a7acc83bf4917b770b25138
+numpy
+scipy
+matplotlib

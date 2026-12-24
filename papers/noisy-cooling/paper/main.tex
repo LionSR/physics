@@ -1,0 +1,309 @@
+\documentclass[aps,pra,twocolumn,superscriptaddress,nofootinbib,nolongbibliography,10pt,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,amsthm,graphicx,bm,braket,microtype}
+\usepackage[colorlinks,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage[capitalize]{cleveref}
+\newtheorem{lemma}{Lemma}
+\newtheorem{prop}{Proposition}
+\crefname{appendix}{Appendix}{Appendices}
+\newcommand{\eps}{\epsilon}
+\newcommand{\Tc}{T_{\rm c}}
+\newcommand{\order}{\mathcal{O}}
+\newcommand{\dd}{\mathrm{d}}
+\raggedbottom
+\begin{document}
+\title{Cooling free fermions in the presence of noise: exact results}
+\author{Sirui Lu}
+\affiliation{Max-Planck-Institut f\"ur Quantenoptik and Munich Center for Quantum Science and Technology}
+\date{\today}
+\begin{abstract}
+We study cooling algorithms, in which a system is repeatedly coupled to a bath that is reset after each cycle, in the presence of depolarizing noise of rate $\kappa$. For free fermions, each mode is equivalent to two independent two-level systems, which describe cooling and heating. We use this equivalence to obtain the stationary state in closed form for any coupling strength and noise rate when the cycle times and the bath frequencies are chosen randomly. In this case, the achievable relative energy scales as $\kappa^{1/3}$, and we determine the optimal coupling. The same algorithm prepares thermal states if the bath modes are initially occupied with the thermal probability at the bath frequency. If the bath frequency is instead lowered once through the spectrum in each cycle, the energy scales as $\kappa^{1/2}$ for a gapped system. If, in addition, the coupling is switched on and off smoothly, as in recently proposed protocols that require only a single cycle, the scaling is linear in $\kappa$ up to logarithmic corrections. A single cycle can also prepare thermal states, and its length is then proportional to the inverse temperature and to $\log N$, where $N$ is the number of modes. We support these results with exact numerical calculations.
+\end{abstract}
+\maketitle
+
+\section{Introduction and results}\label{sec:summary}
+
+Cooling algorithms prepare the ground state of a many-body Hamiltonian by repeatedly coupling the system to a bath, letting both evolve, and resetting the bath. The desired state is the stationary state of this process and does not depend on the initial state. In Refs.~\cite{Molpeceres2025Quantum,Molpeceres2026Benchmark}, we studied such an algorithm for free fermions, in which the coupling is constant during each cycle, and the cycle time and the bath frequency are chosen randomly. In the presence of noise of rate $\kappa$, the lowest relative energy that can be reached scales as $\kappa^{1/3}$~\cite{Molpeceres2026Benchmark}. Here, we show that this exponent can be improved by changing the cycle.
+
+The scaling of the random protocol has two causes. First, the coupling, of strength $g$, is switched on and off suddenly, which creates excitations with a probability of order $g^2$ in each cycle, regardless of its length. Second, a given mode is resonant with the bath only in a small fraction of the cycles, whereas it is heated in all of them. We compare it with two other protocols. In the \emph{sweep}, the bath frequency is lowered through the whole spectrum while the coupling is kept constant, so that every mode is cooled in every cycle. In the \emph{single-cycle protocol}, the coupling is also switched on and off smoothly, and one cycle is sufficient.
+
+\begin{table}[b]
+\caption{Total time $T_F$ required to reach an infidelity $\delta_F$ in the absence of noise, and scaling of the optimal relative energy $e_{\rm opt}$ with the noise rate $\kappa$, for a gapped system of $N$ modes.}
+\label{tab:summary}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Protocol & $T_F$ & $e_{\rm opt}$\\
+\hline
+Random~\cite{Molpeceres2026Benchmark} & $\order\big((N/\delta_F)^2\log(N/\delta_F)\big)$ & $\propto\kappa^{1/3}$\\
+Sweep & $\order\big((N/\delta_F)\log(N/\delta_F)\big)$ & $\propto\kappa^{1/2}$\\
+Single cycle~\cite{Mo2026Single} & $\order\big(\log^2(N/\delta_F)\big)$ & $\order(\kappa\log^2\kappa^{-1})$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\Cref{tab:summary} summarizes the results for a system whose single-particle energies lie in an interval $[\eps_m,\eps_M]$ with $\eps_m>0$ independent of $N$. These results follow from an exact mapping of each mode to two independent two-level systems. For the random protocol, this mapping gives the stationary state in closed form for any coupling strength and noise rate. We find that the coupling used in Ref.~\cite{Molpeceres2026Benchmark} is close to the optimal one, for which the total time is $20\%$ shorter. We also extend the protocol to thermal states. This only requires that each bath mode is initially occupied with a probability that depends on the bath frequency.
+
+\begin{table*}[t]
+\caption{Comparison with related protocols, which prepare ground states (G) or thermal states (T). The last column states how the effect of noise on the prepared state was determined. The bath modes are initially empty, filled, or occupied with a probability that depends on their frequency (thermal).}
+\label{tab:related}
+\begin{ruledtabular}
+\begin{tabular}{llllll}
+Reference & Coupling in a cycle & Bath frequency & Initial bath & State & Noise\\
+\hline
+Molpeceres {\em et al.}~\cite{Molpeceres2026Benchmark} & constant, random time & random & empty & G & weak coupling, $\kappa^{1/3}$\\
+Lloyd {\em et al.}~\cite{Lloyd2025Quasiparticle} & modulated, weak & fixed & empty & G & kinetic equation\\
+Lloyd and Abanin~\cite{Lloyd2025Thermal} & modulated, weak & fixed & empty & T & estimate\\
+Matthies {\em et al.}~\cite{Matthies2024Programmable} & linear ramps & swept & empty & G & numerical, fixed cycle\\
+Ding {\em et al.}~\cite{Ding2026Simple} & smooth, weak & random & thermal & G, T & --\\
+Ding {\em et al.}~\cite{Ding2026Sublinear} & smooth & zero or random & empty or thermal & G, T & --\\
+Mo {\em et al.}~\cite{Mo2026Single} & smooth, strong & swept & empty & G, T & qualitative discussion\\
+Zhou {\em et al.}~\cite{Zhou2026Polylogarithmic} & smooth & two sweeps & empty, then filled & G & --\\
+\hline
+This work, random & constant, random time & random & empty or thermal & G, T & exact for any $g$ and $\kappa$\\
+This work, sweep & constant & swept & empty & G & optimized, $\kappa^{1/2}$\\
+This work, single cycle & as in Ref.~\cite{Mo2026Single} & swept & empty & G, T & optimized, $\kappa\log^2\kappa^{-1}$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\Cref{tab:related} compares the protocols with related work. The following results were known before. Mo {\em et al.}~\cite{Mo2026Single} used the mapping to two-level systems to design sweeps with smooth coupling, and showed that a single cycle prepares ground states and thermal states. The single-cycle protocol considered here is one of theirs. The ground state of gapped free fermions can be prepared in a time that is polylogarithmic in $N$~\cite{Ding2026Sublinear,Zhou2026Polylogarithmic}, also without resets~\cite{Yu2026Bath}. Thermal states can be prepared with random bath frequencies if the bath is initially in a thermal state and the coupling is weak and smooth~\cite{Ding2026Simple}, or with a modulated coupling and a fixed bath frequency~\cite{Lloyd2025Thermal}.
+
+The present work differs from these references as follows. For the random protocol, we determine the stationary state exactly, whereas previous results hold for weak coupling. This includes the saturation of the cooling at strong coupling, and it gives the optimal coupling. We show that a thermal bath leads to thermal states even if the coupling is constant and switched suddenly. In this case, the error decreases only as the inverse of the cycle time, but no pulse shaping is required. Finally, we determine the lowest energy that can be reached at a given noise rate if the cycle is optimized, which gives the exponents in \cref{tab:summary}. For a fixed cycle, the energy is linear in the noise rate~\cite{Matthies2024Programmable}.
+
+\section{Model and protocols}\label{sec:model}
+
+We consider a ring of $N$ fermionic modes, with $N$ even, and the Hamiltonian~\cite{Molpeceres2025Quantum}
+\begin{align}
+H_S&=\frac{\sin\theta}{2}\sum_{n=1}^N(a_n^\dagger a_n-a_na_n^\dagger)\nonumber\\
+&\quad+\frac{\cos\theta}{2}\sum_{n=1}^N\left[a_n^\dagger(a_{n+1}+ia_{n+1}^\dagger)+{\rm h.c.}\right],
+\end{align}
+where $\theta\in[0,\pi/2]$. A Fourier and a Bogoliubov transformation lead to modes $\hat a_k$ with energies $\eps_k=\sqrt{1+\sin2\theta\cos(2\pi k/N)}$, which lie between $\eps_m=\sqrt{1-\sin2\theta}$ and $\eps_M=\sqrt{1+\sin2\theta}$. The gap closes at $\theta=\pi/4$, and in the following we take $\theta\neq\pi/4$. The bath consists of $N$ fermionic modes $b_n$ with Hamiltonian $H_B=(\Delta/2)\sum_n(b_n^\dagger b_n-b_nb_n^\dagger)$, and is coupled locally to the system by
+\begin{equation}
+V_{SB}=g\sum_{n=1}^N\left(a_n^\dagger b_n+ia_nb_n+{\rm h.c.}\right).
+\end{equation}
+At the beginning of each cycle, the bath is in its vacuum, unless stated otherwise. The system and the bath then evolve under $H_S+H_B+V_{SB}$ for a time $\Tc$, after which the bath is discarded. The frequency $\Delta(\tau)$ and the coupling $g(\tau)$ may depend on the time $\tau\in[0,\Tc]$ within the cycle. Noise is described by loss and gain of fermions with rate $\kappa$ in every mode $f\in\{a_n,b_n\}$, i.e., by $\kappa\sum_f(f\rho f^\dagger+f^\dagger\rho f-\rho)$ in the master equation.
+
+As a figure of merit, we use the relative energy $e=|(E-E_{\rm GS})/E_{\rm GS}|$. For a single mode, it is given by $e_k=2n_k$, where $n_k=\langle\hat a_k^\dagger\hat a_k\rangle$, and $e$ is the average of $e_k$ with weights $\eps_k$. In addition, we use the infidelity with the ground state, which is bounded from above by the total number of excitations, $\sum_kn_k$, where the sum runs over all $N$ modes.
+
+For the random protocol and the sweep, the bath frequencies lie in $[\Delta_m,\Delta_M]$ with $\Delta_m=\eps_m/2$ and $\Delta_M=\eps_M+\eps_m/2$~\cite{Molpeceres2026Benchmark}. This interval contains the whole spectrum, and we denote its width by $W$.
+
+\emph{Random protocol.} In each cycle, $\Delta$ and $g$ are constant. The cycle time and $\Delta$ are chosen randomly from uniform distributions in $[0,2t]$ and $[\Delta_m,\Delta_M]$, respectively~\cite{Molpeceres2026Benchmark}. The product $\eta=gt$ is kept fixed.
+
+\emph{Sweep.} The coupling is switched on suddenly at $\tau=0$, is constant during the cycle, and is switched off suddenly at $\tau=\Tc$. Meanwhile, the bath frequency is lowered as $\Delta(\tau)=\Delta_M-v\tau$ with $v=W/\Tc$. We keep the ratio $c=2\pi g^2/v$ fixed when $g$ is changed, so that the length of the cycle is
+\begin{equation}
+\Tc=\frac{cW}{2\pi g^2}.
+\label{eq:Tc}
+\end{equation}
+
+\emph{Single cycle.} The bath frequency and the coupling are~\cite{Mo2026Single}
+\begin{equation}
+\Delta(\tau)=B\left(1-\tanh\frac\tau{\tau_0}\right),\quad g(\tau)=g_0\,\mathrm{sech}\frac\tau{\tau_0},
+\label{eq:dk}
+\end{equation}
+where $4g_0^2=B^2+(2\tau_0)^{-2}$, and the cycle lasts from $-K\tau_0$ to $K\tau_0$. For $2B>\eps_M$, the bath frequency passes through the whole spectrum. See \cref{fig:modes}(a) for the last two protocols.
+
+\begin{figure*}[t]
+\includegraphics[width=\linewidth]{fig_modes.pdf}
+\caption{Sweep of the bath frequency. (a)~Within one cycle, $\Delta$ is lowered through the spectrum (shaded). The coupling is constant (blue). In the single-cycle protocol (green), both $\Delta$ and $g$ vary smoothly. (b)~Fraction $1-p+q$ by which the deviation from the stationary occupation decreases in each cycle of the sweep, for $2\pi g^2/v=1.2564$. The dashed line shows $1-e^{-c}$ from \cref{eq:survival}. (c)~Relative energy of the stationary state divided by $g^2$, with the same colors. The dashed line shows \cref{eq:esweep}, and the dotted line shows the upper bound that follows from \cref{eq:lemma,eq:heatbound}. The parameters are $\theta=\pi/3$ and $N=400$.}
+\label{fig:modes}
+\end{figure*}
+
+\section{Analytical treatment}\label{sec:analysis}
+
+We first show that each mode is equivalent to two independent two-level systems. This result is exact. The results for the sweep hold for $g\ll\eps_m$ at fixed $c$, i.e., for long cycles. The proofs of \cref{lem:steady,prop:sweep} are given in \cref{app:proofs}.
+
+\subsection{Two-level systems and stationary state}
+
+Due to translational invariance, the modes with momenta $\pm k$ decouple from the rest, and it suffices to consider the single-particle Hamiltonian in the basis $(\hat a_k,\hat a_{-k}^\dagger,\hat b_k,\hat b_{-k}^\dagger)$. For the local coupling used here, the coupling matrix has rank one, and its phases can be absorbed into the definition of the modes. We obtain
+\begin{equation}
+h(\tau)=\begin{pmatrix}\eps_k Z & gJ\\ gJ & \Delta Z\end{pmatrix},\quad
+Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad J=\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+\label{eq:h}
+\end{equation}
+The mode thus enters only through its energy, and we omit the index $k$. We denote the basis states by $s_\pm$, with energies $\pm\eps$, and $b_\pm$, with energies $\pm\Delta$. The transition from $s_+$ to $b_+$ transfers an excitation to the bath and is resonant for $\Delta=\eps$. The transitions between states with index $+$ and states with index $-$ create or annihilate pairs of excitations and are never resonant.
+
+The two types of transitions are independent. With $s_+=\uparrow\uparrow$, $b_+=\downarrow\uparrow$, $b_-=\uparrow\downarrow$, and $s_-=\downarrow\downarrow$, \cref{eq:h} reads
+\begin{equation}
+h=H(\eps-\Delta)\otimes1+1\otimes H(\eps+\Delta),\quad H(z)=\begin{pmatrix}z/2&g\\g&-z/2\end{pmatrix}.
+\label{eq:split}
+\end{equation}
+This factorization has also been found in Ref.~\cite{Mo2026Single}. The two systems describe the exchange of excitations with the bath and the creation of pairs, respectively. Let $p$ be the probability that the first system is in its initial state $\uparrow$ after one cycle, and $q$ the probability that the second system has left it.
+
+\begin{lemma}\label{lem:steady}
+Let $n=\langle\hat a_k^\dagger\hat a_k\rangle=\langle\hat a_{-k}^\dagger\hat a_{-k}\rangle$ and $\langle\hat a_{-k}\hat a_k\rangle=0$ at the beginning of a cycle. The same relations hold at its end with $n$ replaced by
+\begin{equation}
+n'=(p-q)n+q.
+\label{eq:rate}
+\end{equation}
+If $1-p\neq q$, repeated cycles converge from any initial state to a unique stationary state with
+\begin{equation}
+n=\frac{q}{1-p+q}.
+\label{eq:lemma}
+\end{equation}
+\end{lemma}
+
+Thus, $p$ is the probability that an excitation survives, $q$ describes the heating, and the occupation follows a rate equation for any $\Delta(\tau)$ and $g(\tau)$. For random cycles, the mean occupation follows \cref{eq:rate} with $p$ and $q$ replaced by their averages, since the equation is linear.
+
+The noise commutes with the evolution~\cite{Molpeceres2026Benchmark} and reduces $n-1/2$ by the factor $\lambda=e^{-2\kappa\Tc}$ during a cycle of length $\Tc$. Thus, \cref{eq:rate} becomes
+\begin{equation}
+n'=\lambda\left[(p-q)n+q\right]+\frac{1-\lambda}2
+\label{eq:ratenoise}
+\end{equation}
+for all protocols.
+
+\subsection{Random protocol}
+
+For constant $\Delta$ and $g$, the Rabi formula gives $1-p$ and $q$ as $(4g^2/\Omega_\mp^2)\sin^2(\Omega_\mp\tau/2)$ after a time $\tau$, where $\Omega_\mp^2=(\eps\mp\Delta)^2+4g^2$. With \cref{eq:ratenoise}, the average over $\tau\in[0,2t]$ can thus be carried out. With
+\begin{align}
+S(\omega)&=\mathrm{Re}\,\frac{1-e^{-2(2\kappa+i\omega)t}}{2(2\kappa+i\omega)t},\nonumber\\
+A_\mp&=\left\langle\frac{2g^2}{\Omega_\mp^2}\left[S(0)-S(\Omega_\mp)\right]\right\rangle_\Delta,
+\label{eq:exactrandom}
+\end{align}
+where $\langle\cdot\rangle_\Delta$ is the average over the bath frequencies, the stationary state has
+\begin{equation}
+n=\frac12-\frac12\,\frac{A_--A_+}{1-S(0)+A_-+A_+}.
+\label{eq:nrandom}
+\end{equation}
+This is the exact mean occupation for any $g$, $t$, and $\kappa$, and for any set of bath frequencies. For $\kappa=0$, we have $S(0)=1$ and $n=A_+/(A_-+A_+)$. For $\eps_mt\gg1$, the average over $\Delta$ gives
+\begin{equation}
+A_-=\frac{2\pi\eta^2}{Wt}F(\eta),\quad F(\eta)=2\int_0^1(1-y)\,J_0(4\eta y)\,dy,
+\label{eq:F}
+\end{equation}
+with the Bessel function $J_0$. For weak coupling, $F\simeq1-2\eta^2/3$. The factor $F$ describes the saturation of the resonant transitions, which reduces the cooling but not the heating, $A_+\simeq2g^2/[(\eps+\Delta_m)(\eps+\Delta_M)]$. In leading order in $1/t$ and for $\kappa t\ll1$, we obtain
+\begin{equation}
+e_k=\frac1{F(\eta)}\left[\frac{2W}{\pi t(\eps_k+\Delta_m)(\eps_k+\Delta_M)}+\frac{\kappa Wt^2}{\pi\eta^2}\right].
+\label{eq:erandom}
+\end{equation}
+For $F=1$, this is the result of Ref.~\cite{Molpeceres2026Benchmark}. To reach an infidelity $\delta_F$ without noise, $t\propto N/(F\delta_F)$ and $A_-^{-1}\log(2N/\delta_F)$ cycles are required, so that $T_F=\order((N/\delta_F)^2\log(N/\delta_F))$~\cite{Molpeceres2026Benchmark} with a prefactor $\propto1/(\eta^2F^3)$. Minimizing \cref{eq:erandom} with respect to $t$ gives $e_{\rm opt}\propto\kappa^{1/3}/(\eta^2F^3)^{1/3}$. Both quantities are thus optimal for the same value $\eta\simeq0.744$. Compared to $\eta=0.5$, which is used in Ref.~\cite{Molpeceres2026Benchmark}, the total time decreases by $20\%$ and the relative energy by $7\%$.
+
+\emph{Thermal states.} The random protocol can be extended to Gibbs states with inverse temperature $\beta$. To this end, each bath mode is initially occupied with probability $f(\Delta)$ instead of being empty, where $f(x)=1/(e^{\beta x}+1)$ and $\Delta$ is the bath frequency of the cycle. If the bath has the occupation $\nu$, the term $\nu(1-p-q)$ is added to the right-hand side of \cref{eq:rate}, and the average over the cycles gives
+\begin{equation}
+n=\frac{\frac12[1-S(0)]+A_++\left\langle f(\Delta)\,(\alpha_--\alpha_+)\right\rangle_\Delta}{1-S(0)+A_-+A_+},
+\label{eq:nthermal}
+\end{equation}
+where $\alpha_\mp$ are the expressions in \cref{eq:exactrandom} before the average over $\Delta$. This result is again exact, and it reduces to \cref{eq:nrandom} for $\beta\to\infty$. A mode exchanges excitations with the bath mainly for $|\Delta-\eps|\lesssim1/t$, where the bath has the occupation $f(\eps)$. For $\kappa=0$, we thus have $n=f(\eps)+\order(1/t)$. As for the ground state, the total time scales as $(N/\delta)^2\log(N/\delta)$ if the deviations of the occupations have to add up to $\delta$, and the optimal deviation scales as $\kappa^{1/3}$ in the presence of noise. \Cref{eq:nthermal} determines the mean occupations. Since all modes experience the same sequence of frequencies, the occupations also fluctuate, and we determine these fluctuations numerically in \cref{sec:numerics}.
+
+\subsection{Sweep}
+
+\begin{prop}\label{prop:sweep}
+For $g\to0$ at fixed $c$, and uniformly for $\eps\in[\eps_m,\eps_M]$,
+\begin{align}
+p&=e^{-c}+\order(g),\label{eq:survival}\\
+q&\le g^2\left(\frac1{\eps+\Delta_m}+\frac1{\eps+\Delta_M}\right)^2+\order(g^3).
+\label{eq:heatbound}
+\end{align}
+\end{prop}
+
+\Cref{eq:survival} is the Landau--Zener formula~\cite{Landau1932Zur,Zener1932Nonadiabatic}: when the bath frequency passes the energy of a mode, the excitation remains in the system with probability $e^{-c}$, independently of $\eps$. The two terms in \cref{eq:heatbound} stem from the sudden switching at the end and at the beginning of the cycle. The sweep itself contributes only in higher order, as the second two-level system has a gap of at least $\eps+\Delta_m$.
+
+Together with \cref{lem:steady}, \cref{prop:sweep} shows that the occupation of the stationary state is $\order(g^2)$ for all modes. The relative phase of the two terms in \cref{eq:heatbound} varies rapidly with $\eps$ and $\Tc$. If we average over this phase, we obtain in leading order
+\begin{equation}
+e_k=\frac{2g^2a_k}{1-e^{-c}},\quad a_k=\frac1{(\eps_k+\Delta_m)^2}+\frac1{(\eps_k+\Delta_M)^2}.
+\label{eq:esweep}
+\end{equation}
+We use \cref{eq:esweep} for the prefactors of sums over many modes. The scalings follow from the bounds and do not rely on this average.
+
+To reach an infidelity $\delta_F$ in the absence of noise, it is sufficient that the stationary state contains at most $\delta_F/2$ excitations and that at most $\delta_F/2$ excitations remain from the initial state. With $\bar a=N^{-1}\sum_ka_k$, the first condition and \cref{eq:esweep} give $g^2=\delta_F(1-e^{-c})/(2N\bar a)$. Since the initial state has at most $N$ excitations and their number decreases by a factor $e^{-c}$ in each cycle, the second condition requires $c^{-1}\log(2N/\delta_F)$ cycles. Multiplying by the length \eqref{eq:Tc} of each cycle, we obtain
+\begin{equation}
+T_F=\frac{N\,W\,\bar a}{\pi(1-e^{-c})\,\delta_F}\,\log\frac{2N}{\delta_F}.
+\label{eq:TF}
+\end{equation}
+The bound \eqref{eq:heatbound} gives the same scaling with a larger prefactor.
+
+Compared to the random protocol, the sweep saves a factor $N/\delta_F$, since the fraction of excitations removed in each cycle does not decrease with the length of the cycle.
+
+For $\kappa\Tc\ll1$, the effect of the noise is to add $\kappa\Tc$ to the occupation of each mode in every cycle. Using \cref{eq:esweep,eq:Tc}, we obtain
+\begin{equation}
+e_k=\frac{2}{1-e^{-c}}\left(g^2a_k+\frac{\kappa cW}{2\pi g^2}\right).
+\label{eq:enoise}
+\end{equation}
+With the average $\tilde a=\sum_k\eps_ka_k/\sum_k\eps_k$, the optimal coupling is given by $g^4=\kappa cW/(2\pi\tilde a)$, and the corresponding relative energy is
+\begin{equation}
+e_{\rm opt}=\frac{4}{1-e^{-c}}\sqrt{\frac{c\,\tilde a W\kappa}{2\pi}} .
+\label{eq:eopt}
+\end{equation}
+It is minimal for $e^c=1+2c$, i.e., $c\simeq1.2564$, where $e_{\rm opt}\simeq2.50\sqrt{\tilde aW\kappa}$. We use this value of $c$ in all numerical calculations. The exponent is larger than for the random protocol, since the noise term is linear in $\Tc$, whereas it increases as $t^2$ in \cref{eq:erandom}.
+
+\begin{figure*}[t]
+\includegraphics[width=\linewidth]{fig_scaling.pdf}
+\caption{Scaling of the three protocols. Symbols show exact numerical results, and dashed lines show the leading-order formulas without fitted parameters. (a)~Relative energy of the stationary state versus the length $\Tc$ of the cycle (the mean time $t$ for the random protocol), for $N=100$ and $\kappa=0$. (b)~Total time to reach at most $\delta_F=0.1$ excitations, starting from the state of highest energy. (c)~Relative energy versus noise rate for $N=100$, minimized over the parameters of the cycle. The dashed lines have slope $1/3$ for the random protocol and $1/2$ for the sweep. The parameters are $\theta=\pi/3$ and $c=1.2564$, with $\eta=0.5$ for the random protocol.}
+\label{fig:scaling}
+\end{figure*}
+
+\subsection{Single cycle}\label{sec:gibbs}
+
+The heating during the sweep is caused in leading order by the sudden switching, and is therefore suppressed if the coupling is switched smoothly. For the pulse \eqref{eq:dk} with $K\to\infty$, the two-level problem was solved by Demkov and Kunike~\cite{Demkov1969Hypergeometric,Zlatanov2017Adiabatic}. With $4g_0^2=B^2+(2\tau_0)^{-2}$, the solution reads
+\begin{equation}
+\left.\begin{matrix}1-p\\q\end{matrix}\right\}=\frac{\cosh\beta B}{\cosh\beta B+\cosh\beta(B\mp\eps)},\quad\beta=\pi\tau_0.
+\label{eq:pdk}
+\end{equation}
+Up to corrections of relative order $e^{-2\beta(B-\eps)}$, we thus have~\cite{Mo2026Single}
+\begin{equation}
+p=q=f(\eps)=\frac1{e^{\beta\eps}+1}.
+\label{eq:fermi}
+\end{equation}
+According to \cref{eq:rate}, the occupation after one cycle is that of the Gibbs state with inverse temperature $\beta$, for any initial value of $n$. Since no parameter is random and the pair correlations vanish, the state after one cycle is the Gibbs state, provided that the initial state is Gaussian and fulfills the conditions of \cref{lem:steady}, as is the case for the maximally mixed state. For other initial states, the deviation is multiplied from both sides by a matrix of norm $\mathrm{sech}(\beta\eps/2)$ in each cycle.
+
+If the pulse is truncated at $\pm K\tau_0$, the omitted coupling has an area of order $\beta Be^{-K}$. The deviations of the $N$ occupations add up to at most $\delta$ if
+\begin{equation}
+T=2K\tau_0=\frac{2\beta}\pi\left[\log\frac{\beta BN}\delta+\order(1)\right],
+\label{eq:Tgibbs}
+\end{equation}
+where $B-\eps_M=\order(\beta^{-1}\log(N/\delta))$. The time increases linearly with $\beta$. This does not contradict the lower bounds of Ref.~\cite{Ding2026Sublinear}, which are polynomial in $N$, since those bounds hold for weak coupling and a fixed or random bath frequency. For a gapped system, $\beta=\eps_m^{-1}\log(2N/\delta_F)$ gives the ground state with infidelity $\delta_F$ in a time $T_F=\order(\eps_m^{-1}\log^2(N/\delta_F))$.
+
+In the presence of noise, \cref{eq:ratenoise,eq:fermi} give, up to the same corrections,
+\begin{equation}
+n=\frac12-\frac{e^{-2\kappa T}}2\tanh\frac{\beta\eps}2 .
+\label{eq:nsingle}
+\end{equation}
+For $\kappa T\ll1$, the relative energy is $e_k=2f(\eps_k)+2\kappa T$. In contrast to \cref{eq:enoise}, the noise term is not divided by a small coupling, and the first term decreases exponentially with the length of the cycle. With $\beta=\eps_m^{-1}\log\kappa^{-1}$ and $K=\order(\log\kappa^{-1})$, we obtain
+\begin{equation}
+e_{\rm opt}=\order\!\left(\frac{\kappa}{\eps_m}\log^2\frac1\kappa\right).
+\label{eq:eoptsingle}
+\end{equation}
+For thermal states with $\eps\ll\beta^{-1}$, \cref{eq:nsingle} describes a Gibbs state whose temperature is increased by the factor $e^{2\kappa T}$.
+
+\begin{figure*}[t]
+\includegraphics[width=\linewidth]{fig_exact.pdf}
+\caption{Exact results. (a)~Number of excitations in the stationary state of the random protocol divided by its weak-coupling limit versus $\eta$, for $N=80$, $t=300$, and $\kappa=0$. Symbols are numerical results, the solid line shows \cref{eq:nrandom}, and the dashed line $1/F(\eta)$. (b)~Occupations after a single cycle \eqref{eq:dk} that starts from the maximally mixed state, for $N=40$ and $\beta=\pi\tau_0=1$ (orange), $3$ (blue), and $10$ (green). Symbols are numerical results, and the dashed lines show \cref{eq:fermi}. (c)~Mean deviation of the occupations from $f(\eps_k)$ for the random protocol with a thermal bath, for $N=100$ and $\beta=2$ (blue) and $5$ (orange). Symbols are numerical results, and the lines show \cref{eq:nthermal}. In all panels, $\theta=\pi/3$.}
+\label{fig:exact}
+\end{figure*}
+
+\section{Numerical results}\label{sec:numerics}
+
+We compare these results with exact calculations for $\theta=\pi/3$. For each momentum, we compute the map of one cycle on the correlation matrix, determine its stationary state, and count the cycles needed starting from the state of highest energy. We use the library gaussianx~\cite{gaussianx}, which evolves the system and the bath without the factorization \eqref{eq:split}. For the random protocol, we average over a dense set of frequencies in $[\Delta_m,\Delta_M]$, with $\eta=0.5$. The stationary occupations agree with \cref{eq:ratenoise,eq:nrandom,eq:nthermal} up to rounding errors.
+
+\emph{Individual modes.} As $g$ decreases, the decay per cycle in the sweep approaches $1-e^{-c}$ for all energies [\cref{fig:modes}(b)]. The relative energy divided by $g^2$ oscillates around \cref{eq:esweep} with an amplitude comparable to its mean. It exceeds the leading-order bound by at most $19\%$ for $g=0.05$ and $4\%$ for $g=0.01$ [\cref{fig:modes}(c)].
+
+\emph{Total time.} For the random protocol and the sweep, the relative energy decreases as $1/t$ and $1/\Tc$, respectively [\cref{fig:scaling}(a)]. At equal length, the energy of the sweep is slightly higher, but it requires fewer cycles. \Cref{fig:scaling}(b) shows the total time for $\delta_F=0.1$ without parameter optimization. For these two protocols, we choose the cycle length for which the analytical expressions give $\delta_F/2$ excitations in the stationary state. When $N$ is doubled, the total time of the random protocol increases with an effective exponent between $2.11$ and $2.14$, as expected for $N^2\log N$. It exceeds the weak-coupling result by $21\%$ for $N=320$. This is mainly due to the factor $1/F$ in \cref{eq:erandom}, which is $1.18$ for $\eta=0.5$ [\cref{fig:exact}(a)]. For the sweep, the ratio between the total time and \cref{eq:TF} decreases from $1.42$ at $N=10$ to $1.00$ at $N=320$, with small jumps since the number of cycles, $6$ or $7$, is an integer. At $N=320$, the total times of the random protocol and the sweep are $1.3\times10^7$ and $2.2\times10^4$, respectively. For the single cycle, we minimize the length over a grid of $\tau_0$, $B$, and $K$, using the two-level systems. It increases from $19$ at $N=10$ to $60$ at $N=320$, and is $2.3\times10^2$ for $N=10^6$.
+
+\emph{Thermal states.} For the random protocol with a thermal bath, the mean deviation of the occupations from $f(\eps_k)$ decreases as $1/t$ [\cref{fig:exact}(c)]. For $t=400$, it is $4.5\times10^{-4}$ for $\beta=2$ and $6.5\times10^{-4}$ for $\beta=5$, whereas it is $0.15$ and $0.029$ if the bath is initially empty. Along a random sequence of cycles with $t=200$, the variance of $n_k$, averaged over the modes, is $5\times10^{-6}$ and $4\times10^{-5}$ in units of $f(1-f)$, respectively. In the presence of noise, the optimal deviation increases with an effective exponent between $0.33$ and $0.35$ for $\kappa$ between $10^{-7}$ and $10^{-4}$.
+
+After a single cycle starting from the maximally mixed state, the occupations agree with \cref{eq:fermi} [\cref{fig:exact}(b)]. For $K=24$ and $B=\eps_M+8/\beta$, the deviation is below $2\times10^{-8}$. For $N=100$, the length required for the deviations to add up to at most $0.1$ is $T=4.8$, $19$, and $57$ for $\beta=1$, $5$, and $20$, respectively. For $\beta=2$, this length increases from $7.0$ at $N=10$ to $18$ at $N=10^5$.
+
+\emph{Noise.} \Cref{fig:scaling}(c) shows the relative energy in the presence of noise, minimized over the length of the cycle and, for the single cycle, also over $\tau_0$ and $B$. For the sweep, this energy agrees with \cref{eq:eopt} within $9\%$ for $\kappa$ between $10^{-7}$ and $10^{-3}$. For the random protocol, the slope approaches $1/3$ for small $\kappa$, whereas for the single cycle it lies between $0.73$ and $0.85$, which is consistent with a linear scaling with logarithmic corrections. At $\kappa=10^{-6}$, the relative energies of the random protocol, the sweep, and the single cycle are $1.3\times10^{-2}$, $2.8\times10^{-3}$, and $2.0\times10^{-4}$, respectively.
+
+\section{Outlook}
+
+The scaling of the achievable energy with the noise rate is determined by the number of cycles and by the way in which the coupling is switched. These results hold for a gapped system. At the critical point $\theta=\pi/4$, the gap closes as $1/N$. Although \cref{eq:nsingle} remains valid, we have not analyzed the optimal energy. Our derivation also relies on the independence of the modes. For interacting systems, sweeps have been studied numerically in Refs.~\cite{Matthies2024Programmable,Mo2026Single}, and it is an open question whether the scaling with the noise rate persists there.
+
+\emph{Data and code.} The code and data of this paper are available at \url{https://github.com/LionSR/physics/tree/main/papers/noisy-cooling}. AI assistants (Claude) took part in the derivations, the calculations, and the writing.
+
+\appendix
+
+\section{Proofs}\label{app:proofs}
+
+\emph{Proof of \cref{lem:steady}.} According to \cref{eq:split}, the propagator of one cycle is $U_1\otimes U_2$ with
+\begin{equation}
+U_1=\begin{pmatrix}\alpha&-\bar\beta\\\beta&\bar\alpha\end{pmatrix},\quad U_2=\begin{pmatrix}a&-\bar b\\b&\bar a\end{pmatrix},
+\end{equation}
+where $|\alpha|^2=p$ and $|b|^2=q$. The rows $s_+$ and $s_-$, in the order $(s_+,s_-,b_+,b_-)$, are thus $(\alpha a,\bar\beta\bar b,-\bar\beta a,-\alpha\bar b)$ and $(\beta b,\bar\alpha\bar a,\bar\alpha b,\beta\bar a)$. At the beginning of the cycle, the correlation matrix is diagonal with the entries $(n,1-n,0,1)$. At its end,
+\begin{align}
+n'&=n\,p(1-q)+(1-n)(1-p)q+pq\nonumber\\&=(p-q)n+q,\nonumber\\
+\langle\hat a_{-k}\hat a_k\rangle&\propto [n+(1-n)-1]\,\alpha\bar\beta a\bar b=0 .
+\end{align}
+The difference between two arbitrary states is multiplied from both sides by the $2\times2$ block of $U_1\otimes U_2$ that acts on the system. Its norm is at most $\sqrt{p(1-q)}+\sqrt{(1-p)q}$, which is smaller than $1$ unless $1-p=q$. This shows convergence and uniqueness.\hfill$\square$
+
+\emph{Proof of \cref{prop:sweep}.} \Cref{eq:survival} is the Landau--Zener formula~\cite{Landau1932Zur,Zener1932Nonadiabatic} for the first two-level system, whose energy difference $\eps-\Delta$ changes at the rate $v$. As the sweep starts and ends at a detuning of at least $\eps_m/2$ from the resonance, the amplitude changes by $\order(g/\eps_m)$. The second system has a gap of at least $\eps+\Delta_m$, and its Hamiltonian changes at the rate $v=\order(g^2)$ during a time $\Tc=W/v$. According to the adiabatic theorem with a gap~\cite{Jansen2007Bounds}, it follows its eigenstates up to an amplitude $\order(v+v^2\Tc)=\order(g^2)$. At the two ends, the eigenstates differ from $\uparrow$ and $\downarrow$ by the amplitudes $g/(\eps+\Delta_M)+\order(g^3)$ and $g/(\eps+\Delta_m)+\order(g^3)$. The amplitude of the transition is at most the sum of these contributions, which gives \cref{eq:heatbound}.\hfill$\square$
+
+\bibliography{references}
+\end{document}
