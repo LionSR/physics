@@ -1,0 +1,97 @@
+cluster,circuit,step,observable,value
+4x4,light-2,0,staggered,0.07358507158
+tilted,light-2,0,staggered,0.07341891542
+20 sites,light-2,0,staggered,0.0732533893
+4x4,light-2,0,doublons,0.03959656064
+tilted,light-2,0,doublons,0.03952155917
+20 sites,light-2,0,doublons,0.03944698251
+4x4,light-2,0,distance1,0.06971205249
+tilted,light-2,0,distance1,0.06955616476
+20 sites,light-2,0,distance1,0.06940240881
+4x4,light-2,0,distance2,0.003817895273
+tilted,light-2,0,distance2,0.003806652007
+20 sites,light-2,0,distance2,0.003793720482
+4x4,light-2,2,staggered,0.3865900926
+tilted,light-2,2,staggered,0.3861042737
+20 sites,light-2,2,staggered,0.3856527237
+4x4,light-2,2,doublons,0.2925575859
+tilted,light-2,2,doublons,0.2924372875
+20 sites,light-2,2,doublons,0.2923456823
+4x4,light-2,2,distance1,0.1483755588
+tilted,light-2,2,distance1,0.1492479654
+20 sites,light-2,2,distance1,0.1504597763
+4x4,light-2,2,distance2,0.1942789773
+tilted,light-2,2,distance2,0.1964314148
+20 sites,light-2,2,distance2,0.1970660333
+4x4,light-2,3,staggered,0.3079207231
+tilted,light-2,3,staggered,0.3055802264
+20 sites,light-2,3,staggered,0.3025711072
+4x4,light-2,3,doublons,0.2643388167
+tilted,light-2,3,doublons,0.2634166131
+20 sites,light-2,3,doublons,0.2622753422
+4x4,light-2,3,distance1,0.02271008966
+tilted,light-2,3,distance1,0.02791230907
+20 sites,light-2,3,distance1,0.02779171994
+4x4,light-2,3,distance2,0.1424929757
+tilted,light-2,3,distance2,0.1629883826
+20 sites,light-2,3,distance2,0.1562240199
+4x4,light-2,4,staggered,0.2847425874
+tilted,light-2,4,staggered,0.2828863021
+20 sites,light-2,4,staggered,0.2819828592
+4x4,light-2,4,doublons,0.2632030772
+tilted,light-2,4,doublons,0.2628549303
+20 sites,light-2,4,doublons,0.2630230434
+4x4,light-2,4,distance1,0.03341632323
+tilted,light-2,4,distance1,0.03451701743
+20 sites,light-2,4,distance1,0.02982793894
+4x4,light-2,4,distance2,0.1411162494
+tilted,light-2,4,distance2,0.1600104185
+20 sites,light-2,4,distance2,0.1526075387
+4x4,dark-2,0,staggered,0.07358507158
+tilted,dark-2,0,staggered,0.07341891542
+20 sites,dark-2,0,staggered,0.07325423625
+4x4,dark-2,0,doublons,0.03959656064
+tilted,dark-2,0,doublons,0.03952155917
+20 sites,dark-2,0,doublons,0.03944734171
+4x4,dark-2,0,distance1,0.06971205249
+tilted,dark-2,0,distance1,0.06955616476
+20 sites,dark-2,0,distance1,0.06940315235
+4x4,dark-2,0,distance2,0.003817895273
+tilted,dark-2,0,distance2,0.003806652007
+20 sites,dark-2,0,distance2,0.00379382235
+4x4,dark-2,2,staggered,0.2518466462
+tilted,dark-2,2,staggered,0.2503131681
+20 sites,dark-2,2,staggered,0.2487477326
+4x4,dark-2,2,doublons,0.1595670239
+tilted,dark-2,2,doublons,0.1600741214
+20 sites,dark-2,2,doublons,0.1607012422
+4x4,dark-2,2,distance1,0.1798745735
+tilted,dark-2,2,distance1,0.1752057749
+20 sites,dark-2,2,distance1,0.1702047925
+4x4,dark-2,2,distance2,0.02453312362
+tilted,dark-2,2,distance2,0.02835663783
+20 sites,dark-2,2,distance2,0.02345966029
+4x4,dark-2,3,staggered,0.2719121981
+tilted,dark-2,3,staggered,0.2667646869
+20 sites,dark-2,3,staggered,0.2616524548
+4x4,dark-2,3,doublons,0.1704226315
+tilted,dark-2,3,doublons,0.170030526
+20 sites,dark-2,3,doublons,0.1696685712
+4x4,dark-2,3,distance1,0.1798249565
+tilted,dark-2,3,distance1,0.1795752623
+20 sites,dark-2,3,distance1,0.1713886748
+4x4,dark-2,3,distance2,0.05023533646
+tilted,dark-2,3,distance2,0.05241135034
+20 sites,dark-2,3,distance2,0.0486987956
+4x4,dark-2,4,staggered,0.2389831475
+tilted,dark-2,4,staggered,0.2336655013
+20 sites,dark-2,4,staggered,0.2266427988
+4x4,dark-2,4,doublons,0.1569954899
+tilted,dark-2,4,doublons,0.1580697434
+20 sites,dark-2,4,doublons,0.1583030554
+4x4,dark-2,4,distance1,0.1591224532
+tilted,dark-2,4,distance1,0.1541964433
+20 sites,dark-2,4,distance1,0.1453165679
+4x4,dark-2,4,distance2,0.04865993431
+tilted,dark-2,4,distance2,0.05433061601
+20 sites,dark-2,4,distance2,0.04896986019

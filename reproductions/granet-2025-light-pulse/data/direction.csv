@@ -1,0 +1,7 @@
+task,theory,id,observable,direction,value,err_lo,err_hi,prediction,mc_se,finding,reason
+light-pulse-direction,light,bond_x-horizontal,"Nearest-neighbour pair correlation, raw",along the field,0.07023198714990357,0.0045067966691044745,0.0045067966691044745,0.09494600920550303,0.0001975703089971137,outside,
+light-pulse-direction,dark,bond_x-horizontal,"Nearest-neighbour pair correlation, raw",along the field,0.07023198714990357,0.0045067966691044745,0.0045067966691044745,0.043816903818883896,0.002401934414675559,inconclusive,not_run
+light-pulse-direction,small,bond_x-horizontal,"Nearest-neighbour pair correlation, raw",along the field,0.07023198714990357,0.0045067966691044745,0.0045067966691044745,0.02546975586933877,0.0006494195689810793,inconclusive,not_run
+light-pulse-direction,light,bond_y-horizontal,"Nearest-neighbour pair correlation, raw",across the field,-0.006809006254337287,0.0045145532871100754,0.0045145532871100754,0.0007543639679356358,3.3447444376573984e-05,outside,
+light-pulse-direction,dark,bond_y-horizontal,"Nearest-neighbour pair correlation, raw",across the field,-0.006809006254337287,0.0045145532871100754,0.0045145532871100754,0.0450647214050208,9.370075759825708e-05,inconclusive,not_run
+light-pulse-direction,small,bond_y-horizontal,"Nearest-neighbour pair correlation, raw",across the field,-0.006809006254337287,0.0045145532871100754,0.0045145532871100754,0.0035887156897174708,0.00041904703543545847,inconclusive,not_run

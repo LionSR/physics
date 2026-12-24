@@ -1,0 +1,49 @@
+task,theory,id,observable,time,value,err_lo,err_hi,prediction,mc_se,finding,reason
+light-pulse-pairing,light,staggered-before,"Staggered pair correlation, raw",0.0,0.049953421190079166,0.0047629259638399995,0.0047629259638399995,0.07350215119795075,0.00016615532270918,outside,
+light-pulse-pairing,dark,staggered-before,"Staggered pair correlation, raw",0.0,0.049953421190079166,0.0047629259638399995,0.0047629259638399995,0.07350215119795075,0.00016615532270918,inconclusive,not_run
+light-pulse-pairing,small,staggered-before,"Staggered pair correlation, raw",0.0,0.049953421190079166,0.0047629259638399995,0.0047629259638399995,0.07350215119795075,0.00016615532270918,inconclusive,not_run
+light-pulse-pairing,light,staggered-pulse,"Staggered pair correlation, raw",0.75,0.26584044825669506,0.025487055830787846,0.025487055830787846,0.38419305616638755,0.00044228379593741485,outside,
+light-pulse-pairing,dark,staggered-pulse,"Staggered pair correlation, raw",0.75,0.26584044825669506,0.025487055830787846,0.025487055830787846,0.2500842666253287,0.0015753076253948728,inconclusive,not_run
+light-pulse-pairing,small,staggered-pulse,"Staggered pair correlation, raw",0.75,0.26584044825669506,0.025487055830787846,0.025487055830787846,0.13670995123879903,0.0010002965538445374,inconclusive,not_run
+light-pulse-pairing,light,staggered-relax1,"Staggered pair correlation, raw",1.125,0.11525207496261028,0.038899196625854546,0.038899196625854546,0.30492097363196435,0.00228836970584273,outside,
+light-pulse-pairing,dark,staggered-relax1,"Staggered pair correlation, raw",1.125,0.11525207496261028,0.038899196625854546,0.038899196625854546,0.26792489279669746,0.005112404131197956,inconclusive,not_run
+light-pulse-pairing,small,staggered-relax1,"Staggered pair correlation, raw",1.125,0.11525207496261028,0.038899196625854546,0.038899196625854546,0.26823036991231297,0.0036999025781590533,inconclusive,not_run
+light-pulse-pairing,light,staggered-relax2,"Staggered pair correlation, raw",1.5,0.13232680533883645,0.04291602122599371,0.04291602122599371,0.2816675748931582,0.0019345198238212014,outside,
+light-pulse-pairing,dark,staggered-relax2,"Staggered pair correlation, raw",1.5,0.13232680533883645,0.04291602122599371,0.04291602122599371,0.23592342093006813,0.0052601253117225966,inconclusive,not_run
+light-pulse-pairing,small,staggered-relax2,"Staggered pair correlation, raw",1.5,0.13232680533883645,0.04291602122599371,0.04291602122599371,0.22358364228569616,0.0014122461371369188,inconclusive,not_run
+light-pulse-pairing,light,staggered_mitigated-before,"Staggered pair correlation, mitigated",0.0,0.0732,0.0093,0.0093,0.07350215119795075,0.00016615532270918,within,
+light-pulse-pairing,dark,staggered_mitigated-before,"Staggered pair correlation, mitigated",0.0,0.0732,0.0093,0.0093,0.07350215119795075,0.00016615532270918,inconclusive,not_run
+light-pulse-pairing,small,staggered_mitigated-before,"Staggered pair correlation, mitigated",0.0,0.0732,0.0093,0.0093,0.07350215119795075,0.00016615532270918,inconclusive,not_run
+light-pulse-pairing,light,staggered_mitigated-pulse,"Staggered pair correlation, mitigated",0.75,0.4241,0.086,0.086,0.38419305616638755,0.00044228379593741485,within,
+light-pulse-pairing,dark,staggered_mitigated-pulse,"Staggered pair correlation, mitigated",0.75,0.4241,0.086,0.086,0.2500842666253287,0.0015753076253948728,inconclusive,not_run
+light-pulse-pairing,small,staggered_mitigated-pulse,"Staggered pair correlation, mitigated",0.75,0.4241,0.086,0.086,0.13670995123879903,0.0010002965538445374,inconclusive,not_run
+light-pulse-pairing,light,staggered_mitigated-relax1,"Staggered pair correlation, mitigated",1.125,0.1756,0.1396,0.1396,0.30492097363196435,0.00228836970584273,within,
+light-pulse-pairing,dark,staggered_mitigated-relax1,"Staggered pair correlation, mitigated",1.125,0.1756,0.1396,0.1396,0.26792489279669746,0.005112404131197956,inconclusive,not_run
+light-pulse-pairing,small,staggered_mitigated-relax1,"Staggered pair correlation, mitigated",1.125,0.1756,0.1396,0.1396,0.26823036991231297,0.0036999025781590533,inconclusive,not_run
+light-pulse-pairing,light,staggered_mitigated-relax2,"Staggered pair correlation, mitigated",1.5,0.5427,0.2014,0.2014,0.2816675748931582,0.0019345198238212014,outside,
+light-pulse-pairing,dark,staggered_mitigated-relax2,"Staggered pair correlation, mitigated",1.5,0.5427,0.2014,0.2014,0.23592342093006813,0.0052601253117225966,inconclusive,not_run
+light-pulse-pairing,small,staggered_mitigated-relax2,"Staggered pair correlation, mitigated",1.5,0.5427,0.2014,0.2014,0.22358364228569616,0.0014122461371369188,inconclusive,not_run
+light-pulse-pairing,light,doublons-before,"Doublon density, raw",0.0,0.04750319190481667,0.0015324796342066867,0.0015324796342066867,0.03955914530195885,7.500110570086288e-05,outside,
+light-pulse-pairing,dark,doublons-before,"Doublon density, raw",0.0,0.04750319190481667,0.0015324796342066867,0.0015324796342066867,0.03955914530195885,7.500110570086288e-05,inconclusive,not_run
+light-pulse-pairing,small,doublons-before,"Doublon density, raw",0.0,0.04750319190481667,0.0015324796342066867,0.0015324796342066867,0.03955914530195885,7.500110570086288e-05,inconclusive,not_run
+light-pulse-pairing,light,doublons-pulse,"Doublon density, raw",0.75,0.27883262207778164,0.002357609047145621,0.002357609047145621,0.2916577556239267,9.578251720843145e-05,outside,
+light-pulse-pairing,dark,doublons-pulse,"Doublon density, raw",0.75,0.27883262207778164,0.002357609047145621,0.002357609047145621,0.15951534943863016,0.0005153348335995289,inconclusive,not_run
+light-pulse-pairing,small,doublons-pulse,"Doublon density, raw",0.75,0.27883262207778164,0.002357609047145621,0.002357609047145621,0.19057813031368895,0.00038335915521467423,inconclusive,not_run
+light-pulse-pairing,light,doublons-relax1,"Doublon density, raw",1.125,0.25647367330958026,0.0031214188306388207,0.0031214188306388207,0.26315353620822796,0.0008792229487960546,outside,
+light-pulse-pairing,dark,doublons-relax1,"Doublon density, raw",1.125,0.25647367330958026,0.0031214188306388207,0.0031214188306388207,0.1695932104993692,0.0003965479449842546,inconclusive,not_run
+light-pulse-pairing,small,doublons-relax1,"Doublon density, raw",1.125,0.25647367330958026,0.0031214188306388207,0.0031214188306388207,0.25650037030930684,0.0018694245424352718,inconclusive,not_run
+light-pulse-pairing,light,doublons-relax2,"Doublon density, raw",1.5,0.2589030061320978,0.0031731429600784867,0.0031731429600784867,0.26214907542643984,0.0003518186359067199,outside,
+light-pulse-pairing,dark,doublons-relax2,"Doublon density, raw",1.5,0.2589030061320978,0.0031731429600784867,0.0031731429600784867,0.15719174908507422,0.0010830276133302064,inconclusive,not_run
+light-pulse-pairing,small,doublons-relax2,"Doublon density, raw",1.5,0.2589030061320978,0.0031731429600784867,0.0031731429600784867,0.23451969553508106,0.000718447527830568,inconclusive,not_run
+light-pulse-pairing,light,doublons_mitigated-before,"Doublon density, mitigated",0.0,0.0378,0.0032,0.0032,0.03955914530195885,7.500110570086288e-05,within,
+light-pulse-pairing,dark,doublons_mitigated-before,"Doublon density, mitigated",0.0,0.0378,0.0032,0.0032,0.03955914530195885,7.500110570086288e-05,inconclusive,not_run
+light-pulse-pairing,small,doublons_mitigated-before,"Doublon density, mitigated",0.0,0.0378,0.0032,0.0032,0.03955914530195885,7.500110570086288e-05,inconclusive,not_run
+light-pulse-pairing,light,doublons_mitigated-pulse,"Doublon density, mitigated",0.75,0.292,0.0081,0.0081,0.2916577556239267,9.578251720843145e-05,within,
+light-pulse-pairing,dark,doublons_mitigated-pulse,"Doublon density, mitigated",0.75,0.292,0.0081,0.0081,0.15951534943863016,0.0005153348335995289,inconclusive,not_run
+light-pulse-pairing,small,doublons_mitigated-pulse,"Doublon density, mitigated",0.75,0.292,0.0081,0.0081,0.19057813031368895,0.00038335915521467423,inconclusive,not_run
+light-pulse-pairing,light,doublons_mitigated-relax1,"Doublon density, mitigated",1.125,0.252,0.012,0.012,0.26315353620822796,0.0008792229487960546,within,
+light-pulse-pairing,dark,doublons_mitigated-relax1,"Doublon density, mitigated",1.125,0.252,0.012,0.012,0.1695932104993692,0.0003965479449842546,inconclusive,not_run
+light-pulse-pairing,small,doublons_mitigated-relax1,"Doublon density, mitigated",1.125,0.252,0.012,0.012,0.25650037030930684,0.0018694245424352718,inconclusive,not_run
+light-pulse-pairing,light,doublons_mitigated-relax2,"Doublon density, mitigated",1.5,0.261,0.014,0.014,0.26214907542643984,0.0003518186359067199,within,
+light-pulse-pairing,dark,doublons_mitigated-relax2,"Doublon density, mitigated",1.5,0.261,0.014,0.014,0.15719174908507422,0.0010830276133302064,inconclusive,not_run
+light-pulse-pairing,small,doublons_mitigated-relax2,"Doublon density, mitigated",1.5,0.261,0.014,0.014,0.23451969553508106,0.000718447527830568,inconclusive,not_run
