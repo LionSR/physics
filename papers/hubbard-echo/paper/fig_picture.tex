@@ -1,0 +1,45 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath,tikz}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing}
+\definecolor{hop}{HTML}{DCE6F2}\definecolor{int}{HTML}{F6D9B8}\definecolor{ref}{HTML}{D5E8D4}\definecolor{flip}{HTML}{C0392B}
+\tikzset{g/.style={draw=black!70,line width=.4pt,minimum height=8mm,inner sep=1pt,font=\scriptsize,rounded corners=.6pt},
+ S/.style={g,fill=hop,minimum width=5.4mm},P/.style={g,fill=int,minimum width=4.6mm},Q/.style={g,fill=ref,minimum width=6mm},
+ w/.style={line width=.35pt,black!60},sp/.style={-{Stealth[length=1.4mm]},line width=.7pt},hp/.style={-{Stealth[length=1.5mm]},line width=.5pt}}
+\newcommand{\site}[2]{\draw[line width=.4pt,black!70,fill=white] (#1,#2) circle (.24);}
+\newcommand{\up}[3][black]{\draw[sp,#1] (#2,#3-.17)--(#2,#3+.17);}
+\newcommand{\dn}[3][black]{\draw[sp,#1] (#2,#3+.17)--(#2,#3-.17);}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\useasboundingbox (-.15,.75) rectangle (8.05,-4.4);
+% (a) pair creation
+\node[anchor=west,font=\scriptsize] at (-.15,.58) {(a) pair creation: refocused};
+\draw[w] (.4,-.1)--(1.2,-.1);\site{.4}{-.1}\site{1.2}{-.1}\up{.4}{-.1}\dn{1.2}{-.1}
+\draw[w] (2.45,-.1)--(3.25,-.1);\site{2.45}{-.1}\site{3.25}{-.1}\up{3.17}{-.1}\dn{3.33}{-.1}
+\draw[hp] (1.56,0)--(2.09,0);\draw[hp] (2.09,-.2)--(1.56,-.2);
+\node[font=\tiny] at (1.82,.2) {$S$};\node[font=\tiny] at (1.82,-.4) {$\tilde S$};
+\node[font=\tiny] at (3.0,-.55) {phase $e^{-i\pi}=-1$};
+\foreach \x/\l in {.4/A,1.2/B} \node[font=\tiny,black!60] at (\x,-.5) {$\l$};
+% (b) charge motion
+\begin{scope}[xshift=4.35cm]
+\node[anchor=west,font=\scriptsize] at (-.15,.58) {(b) charge motion: persists};
+\draw[w] (.4,-.1)--(1.2,-.1);\site{.4}{-.1}\site{1.2}{-.1}\dn{1.2}{-.1}
+\draw[w] (2.45,-.1)--(3.25,-.1);\site{2.45}{-.1}\site{3.25}{-.1}\dn[flip]{2.45}{-.1}
+\draw[hp] (1.56,-.1)--(2.09,-.1);\node[font=\tiny] at (1.82,.1) {$S$};
+\node[font=\tiny,text=flip] at (2.45,-.55) {flipped spin};
+\foreach \x/\l in {.4/A,1.2/B} \node[font=\tiny,black!60] at (\x,-.5) {$\l$};
+\end{scope}
+% (c) circuit
+\begin{scope}[yshift=-1.85cm]
+\node[anchor=west,font=\scriptsize] at (-.15,.68) {(c) three Trotter steps};
+\foreach \y in {-3,-1,1,3} \draw[w] (.0,\y mm) -- (7.95,\y mm);
+\foreach \k in {0,1,2}{\node[S] at (.5+2.6*\k,0) {$S$};\node[P] at (1.3+2.6*\k,0) {$P$};\node[S] at (2.1+2.6*\k,0) {$\tilde S$};}
+\end{scope}
+% (d) folded
+\begin{scope}[yshift=-3.5cm]
+\node[anchor=west,font=\scriptsize] at (-.15,.68) {(d) the same circuit, folded};
+\foreach \y in {-3,-1,1,3} \draw[w] (.0,\y mm) -- (7.95,\y mm);
+\node[S] at (.5,0) {$S$};\node[P] at (1.3,0) {$R$};\node[Q] at (2.6,0) {$Q$};\node[P] at (3.9,0) {$R$};\node[Q] at (5.2,0) {$Q$};\node[P] at (6.5,0) {$R$};\node[S] at (7.3,0) {$S^\dagger$};
+\draw[decorate,decoration={brace,mirror,amplitude=2.5pt},line width=.4pt] (2.25,-.5) -- (5.55,-.5) node[midway,below=2pt,font=\tiny] {$Q^2=1$: without flipped spins $R=1$ and everything cancels};
+\end{scope}
+\end{tikzpicture}
+\end{document}

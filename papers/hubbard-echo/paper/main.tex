@@ -1,0 +1,88 @@
+\documentclass[aps,prl,twocolumn,superscriptaddress,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doilink}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\begin{document}
+\title{Interaction-induced echo in a Hubbard quantum circuit}
+\author{Sirui Lu}
+\affiliation{Max-Planck-Institut f\"ur Quantenoptik and Munich Center for Quantum Science and Technology}
+\date{\today}
+\begin{abstract}
+In a Trotter circuit of the Hubbard model, the interaction enters only through a phase per step. We show that when this phase is $\pi$, the interaction acts as an echo pulse: it cancels the hops that create doubly occupied sites and leaves the motion of existing charges unchanged. To leading order in the step, a circuit that starts without doubly occupied sites follows the dynamics of infinite repulsion. The echo explains why antiferromagnetic order recovers in classical simulations of a recent 72-qubit experiment, and it makes the circuit easier to simulate.
+\end{abstract}
+\maketitle
+
+Quantum processors now run circuits of interacting electrons on lattices beyond exact simulation. In a recent experiment \cite{phasecraft}, a N\'eel state with one vacancy evolves under the Hubbard model on $6\times6$ sites. At strong interaction, the reported antiferromagnetic order decays, whereas classical simulations of the same circuit \cite{patchwork,ccs} find that it returns at late times. Continuous evolution shows no such return, and Ref.~\cite{ccs} attributed the recovery to the finite time step. Here we identify the mechanism.
+
+\emph{Circuit.---}Let $H=T+UN_d$, where $T$ is the hopping, of strength $J$, on a bipartite lattice with arbitrary flux, and $N_d$ counts doubly occupied sites. One step of duration $\delta t$ is
+\begin{equation}
+W=\tilde S\,P\,S,\qquad P=e^{-i\varphi N_d},\qquad \varphi=U\delta t ,
+\label{W}
+\end{equation}
+where $S$ is a sweep over all bonds for half a step and $\tilde S$ is the same sweep in reverse order [Fig.~\ref{pic}(c)]. Since $\varphi$ enters only modulo $2\pi$, the circuit is farthest from free particles at $\varphi=\pi$. The initial N\'eel state has spin up on sublattice $A$ and spin down on $B$, with some sites left empty.
+
+\emph{Two kinds of hops.---}Call a singly occupied site flipped if its spin is opposite to that in the N\'eel state, and let $N_f$ count the flipped spins. Let $G=\pm1$ be the parity of the number of particles on $B$. A spin-down particle sits on a doubly occupied site, is a flipped spin on $A$, or is an unflipped spin on $B$. The number of these particles is conserved. Doubly occupied sites do not affect $G$, which is therefore the parity of all single spins on $B$, flipped or not. It follows that
+\begin{equation}
+(-1)^{N_d}=\pm\,G\,(-1)^{N_f},
+\label{parity}
+\end{equation}
+with a fixed overall sign. Every hop changes the sign of $G$, so it changes the parity of exactly one of $N_d$ and $N_f$. This gives two kinds of hops. In the first, a particle joins another and leaves an empty site behind, or the reverse; a pair of charges is created or destroyed [Fig.~\ref{pic}(a)]. In the second, a charge, empty or doubly occupied, moves to a neighboring site, and one spin is flipped or restored [Fig.~\ref{pic}(b)]. We write $T=T_{\rm pair}+T_{\rm move}$ \cite{macdonald}.
+
+\begin{figure}[b]
+\includegraphics[width=\columnwidth]{fig_picture.pdf}
+\caption{(a) A hop that creates a pair of charges acquires the phase $\pi$ and is undone by the next sweep, to leading order. (b) A hop that moves a charge acquires no phase and flips or restores a spin. (c) Circuit with sweeps $S$, $\tilde S$ and interaction pulses $P$. (d) Equivalent circuit, Eq.~(\ref{fold}).}
+\label{pic}
+\end{figure}
+
+\emph{Echo.---}A pulse with $\varphi=\pi$ reverses the sign of the first kind only,
+\begin{equation}
+e^{i\pi N_d}\,(T_{\rm pair}+T_{\rm move})\,e^{-i\pi N_d}=-T_{\rm pair}+T_{\rm move}.
+\label{echo}
+\end{equation}
+To leading order, pairs created before the pulse are removed after it, as a $\pi$ pulse refocuses a precessing spin. The two signs occur equally often in the circuit, so only the motion of charges survives on average. For $\varphi-\pi$ of order $J\delta t$ or smaller, we find $W=(-1)^{N_d}e^{-iH_{\rm eff}\delta t}$ with
+\begin{equation}
+H_{\rm eff}=T_{\rm move}+\frac{\varphi-\pi}{\delta t}\,N_d+O(J^2\delta t).
+\label{Heff}
+\end{equation}
+The leading terms conserve $N_d$, and the initial state has no doubly occupied site. The evolution is then that of the Hubbard model at infinite repulsion. Without a vacancy the N\'eel state is frozen. A vacancy still moves, and it disturbs the order by displacing the spins along its path.
+
+Exact calculations on small lattices confirm this picture. At fixed hopping per step, the staggered magnetization $M_s$ is largest, and the density of doubly occupied sites smallest, at $\varphi=\pi$ after any number of steps shown [Fig.~\ref{res}(a,b)]. As the step is reduced at $\varphi=\pi$, the circuit approaches the dynamics at $U=\infty$ [Fig.~\ref{res}(c)]. It is already close at $J\delta t=0.4$, the largest step of the experiment.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_echo.pdf}
+\caption{(a) Staggered magnetization and (b) density of doubly occupied sites versus the phase per step, after $m$ steps with $J\delta t=0.4$ (exact, $4\times4$, $\pi$ flux). (c) At $\varphi=\pi$ the circuit follows the evolution at $U=\infty$ (exact, $3\times3$, no flux). (d) The experiment, $6\times6$, $U/J=8$, $\pi$ flux, three steps: Eq.~(\ref{fold}) with at most $K$ interacting sites, continuous time \cite{phasecraft}, and published data \cite{phasecraft,zenodo}. All lattices have one vacancy.}
+\label{res}
+\end{figure}
+
+\emph{Folding.---}The circuit can also be rewritten exactly. Since $G$ reverses the sign of every hop, $\tilde S=GS^\dagger G$. With Eq.~(\ref{parity}), and up to a sign and a final $G$ that leave occupations unchanged, $m$ steps become
+\begin{equation}
+W^m\simeq S^\dagger R\,(Q R)^{m-1}S,\qquad Q=SGS^\dagger,\quad Q^2=1,
+\label{fold}
+\end{equation}
+where $R=(-1)^{N_f}e^{-i(\varphi-\pi)N_d}$ [Fig.~\ref{pic}(d)]. This holds for any $\varphi$, flux, and depth. If $R$ is replaced by the identity, all factors cancel in pairs and the initial occupations return. At $\varphi=\pi$, $R$ differs from the identity only when the number of flipped spins is odd.
+
+This form suggests an approximation. The operator $R$ is a product over sites, $R=\prod_iR_i$, where we share the phase of $N_d$ equally between doubly occupied and empty sites, whose numbers differ by a constant. Then $R_i=1$ on an unflipped spin, and $R_i\approx1$ on an empty or doubly occupied site if $\varphi\approx\pi$. When few spins are flipped, $R_i$ matters on few sites. We compute expectation values with $R_i$ kept on at most $K$ sites, and combine all such sets by inclusion and exclusion. All particles still move on the full lattice. Because $Q^2=1$, each interacting site involves only two orbitals per spin at any depth. The cost is polynomial in the lattice size at fixed $K$ and exponential in $K$.
+
+\emph{The recovery.---}In the experiment, each time $t$ is reached by a separate circuit with the same number of steps. The phase $\varphi$ therefore grows with $t$, and at $U/J=8$ it reaches $\pi$ near the last time. In the circuits for intermediate times, $\varphi$ is far from $\pi$, pairs form, and the order is reduced. In those for late times, the echo suppresses the pairs from the first step on, and more of the order remains. The magnetization plotted against $t$ thus recovers [Fig.~\ref{res}(d)]. In continuous time $\varphi\to0$ and there is no echo. Our results change little beyond $K=4$, although we have no rigorous bound on the truncation. The recovery is absent from the published data. Their error mitigation is trained at $U=0$ \cite{phasecraft}, where there is no echo, so its accuracy in this regime is not established.
+
+\emph{Relation to other work.---}Coherent-core simulation \cite{ccs}, which also finds the recovery, restricts the motion to regions of the lattice. It is not tied to a value of $\varphi$, while our truncation is justified for $\varphi\approx\pi$ or for small $J\delta t$, when few charges and flipped spins are created. The folding of tensor networks \cite{banuls,muller} pairs each gate with its adjoint in an expectation value; here the sweeps are paired within the circuit itself. Echoes from $\pi$ pulses are known in Rydberg arrays \cite{maskara,bluvstein}, where they reverse the entire Hamiltonian. Here the pulse is the interaction of the model, and it reverses only part of the hopping.
+
+\emph{Outlook.---}The argument requires only a bipartite lattice, and holds for any flux, dimension, and number of vacancies. A digital processor could use the echo to reach the regime of infinite repulsion in a few steps, and study there how doped charges move through a background of spins. As they move, these charges flip spins, and more sites must then be kept in $R$. How $K$ must grow with depth is an open question. It will decide how far such circuits can be simulated in this way.
+
+\emph{Data and code} accompany this paper. AI assistants were used in the calculations and in drafting.
+
+\begin{thebibliography}{99}
+\bibitem{phasecraft} F. Alam \emph{et al.}, \arxiv{2510.26845v3} (2025).
+\bibitem{patchwork} M. S. Rudolph and Z. Holmes, \arxiv{2612.06180} (2026).
+\bibitem{ccs} P. Bermejo and M. Cerezo, \arxiv{2612.29058} (2026).
+\bibitem{macdonald} A. H. MacDonald, S. M. Girvin, and D. Yoshioka, \doilink{10.1103/PhysRevB.37.9753}{Phys. Rev. B \textbf{37}, 9753} (1988).
+\bibitem{zenodo} Phasecraft \emph{et al.}, \doilink{10.5281/zenodo.17881822}{Zenodo 17881822} (2025).
+\bibitem{banuls} M. C. Ba\~nuls, M. B. Hastings, F. Verstraete, and J. I. Cirac, \doilink{10.1103/PhysRevLett.102.240603}{Phys. Rev. Lett. \textbf{102}, 240603} (2009).
+\bibitem{muller} A. M\"uller-Hermes, J. I. Cirac, and M. C. Ba\~nuls, \doilink{10.1088/1367-2630/14/7/075003}{New J. Phys. \textbf{14}, 075003} (2012).
+\bibitem{maskara} N. Maskara \emph{et al.}, \doilink{10.1103/PhysRevLett.127.090602}{Phys. Rev. Lett. \textbf{127}, 090602} (2021).
+\bibitem{bluvstein} D. Bluvstein \emph{et al.}, \doilink{10.1126/science.abg2530}{Science \textbf{371}, 1355} (2021).
+\end{thebibliography}
+\end{document}
