@@ -42,7 +42,7 @@ def main():
     number("The published Monte Carlo deviates by {0.003} and {0.006}, but it was fitted to these values", published[1], published[2])
     number("whose median is {0.007} for nearest and {0.004} for diagonal neighbours", *(np.median(v["err_lo"][here]) for here in (one, two)))
     extrapolated = v["T"][one] < checks.EXTRAPOLATED
-    number("For the {17} data sets with $T<t/4$", sum(extrapolated))
+    number("For the {17} data sets with $T\\lt t/4$", sum(extrapolated))
     words("all of them doped", 0.01, abs(v["delta"][one][extrapolated]).min(), 1)
 
     def mean_ratio(top, bottom, here):

@@ -94,7 +94,7 @@ def main():
 
     settings = zip(*(sorted(rows_of(comparison, p, "signed"), key=lambda r: r["doping"]) for p in ("2A", "2B")), strict=True)
     combined = [near["value"] + diagonal["value"] / 2 for near, diagonal in settings if abs(near["doping"]) < 0.025]
-    for text in (r"C^{(2)}(1)+\tfrac12\,C^{(2)}(\sqrt2)\ge-0.187.", "Near half filling the measured correlations violate this inequality."):
+    for text in (r"C^{(2)}(1)+\tfrac12\thinspace C^{(2)}(\sqrt2)\ge-0.187.", "Near half filling the measured correlations violate this inequality."):
         words(text, -1, max(combined), -0.187)
 
     d, ours, theirs = (column(temperatures, k) for k in ("doping", "T", "published"))

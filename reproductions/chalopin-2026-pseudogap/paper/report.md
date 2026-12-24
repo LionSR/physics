@@ -112,12 +112,12 @@ The exact solution, the single determinants and the real-time superpositions eva
 
 **Spin-projected superpositions.** This is our extension. The small space is spanned by $|x\rangle$, by ten determinants from its evolution in imaginary time at intervals of $0.1/t$, and by one determinant for every pair of neighbouring opposite spins, which starts with these two spins exchanged and evolves for the imaginary time $0.5/t$. All are projected on states with a definite total spin $S$. The sum contains only arrangements with equal numbers of both spins, or with one more spin up if $N$ is odd, and every projected state counts $2S+1$ times, once for every orientation of its spin. In this approximation the complete sum would give other correlations (`supplementary/audit.md`).
 
-**Published Monte Carlo.** The release of the experiment contains the fitted result of determinant quantum Monte Carlo for every data set. For the 17 data sets with $T<t/4$, all of them doped, the authors extrapolated the calculation to lower temperature. Between the calculated dopings and temperatures they interpolate linearly. This makes the curves of two data sets at half filling and $T/t\approx0.7$ to 0.8 too strong (`supplementary/panels.md`).
+**Published Monte Carlo.** The release of the experiment contains the fitted result of determinant quantum Monte Carlo for every data set. For the 17 data sets with $T\lt t/4$, all of them doped, the authors extrapolated the calculation to lower temperature. Between the calculated dopings and temperatures they interpolate linearly. This makes the curves of two data sets at half filling and $T/t\approx0.7$ to 0.8 too strong (`supplementary/panels.md`).
 
 **Limit for mixtures.** The weighted sum is
 
 $$
-B=\frac{1}{36\cdot145}\sum_d k_dM_d\,C(d),
+B=\frac{1}{36\cdot145}\sum_d k_dM_d\thinspace C(d),
 $$
 
 where $d$ runs over $1,\sqrt2,2,\sqrt5,\sqrt8$ with the factors $k_d=24,16,6,4,1$, and $M_d$ is the number of ordered pairs at this distance among the 145 sites. The proof of the limit is in `supplementary/bound.md`.

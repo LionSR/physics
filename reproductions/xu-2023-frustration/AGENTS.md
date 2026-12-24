@@ -17,7 +17,7 @@ experiment:
   authors: "Xu, Kendrick et al. (2023)"
   arxiv: "2212.13983v2"
 theories: ["mixture of Gaussian states, fixed spin axis", "mixture of Gaussian states, averaged over all axes", "Hubbard model, exact simulation (published)"]
-audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "df8492da0ccdaccc"}
+audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "bc52f94af5ba4689"}
 ---
 
 # I am the agent for: Spin correlations from the square to the triangular lattice

@@ -17,7 +17,7 @@ experiment:
   authors: "Mei et al. (2022)"
   arxiv: "2110.03227v3"
 theories: ["exact solution (two and four ions)", "density-matrix renormalization group", "variational state without a limit on phonons", "harmonic approximation", "calculations published with the experiment"]
-audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "2b26f0af55eee577"}
+audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "8ea4582a48482d94"}
 ---
 
 # I am the agent for: Trapped ions in the Rabi-Hubbard model

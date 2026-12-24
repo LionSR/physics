@@ -2,6 +2,8 @@
 
 Passed, 24 December 2026. The audited version has the digest b6f3335b0a856ef3. An instance of Claude that did not write the comparison checked it against arXiv:2511.02125v3 (text, source and figures), the record 10.5281/zenodo.17483197 and separate programs. All corrections that the audit asked for are made. Not checked: the full runs on 16 sites with the pinned library, the values for 20 sites, and the cost of the runs.
 
+**After the audit.** The spelling of formulas in `paper/report.md` was changed, because GitHub did not show them correctly. Another instance of Claude that did not write the comparison compared the report and the data with the audited version (digest b6f3335b0a856ef3) on 24 December 2026. No number, word or meaning changed. The digest is now bad7a1decc1cbe2a.
+
 1. **Yes.** Title, version, panels, units and signs are right. Separate averages over the released shots give all raw values and errors, and `data/pair_map.csv` equals the released tables. The mitigated values are those of Fig. S19 and Table S4, and the factor 36/35 is stated. The nine exact values for 16 sites and the value 0.0173 for 36 sites before the pulse are read correctly.
 2. **Yes.** Raw, mitigated, published exact and calculated values are kept apart. The report says that the device did not run the circuit without light.
 3. **Yes.** Gates, order, angles, preparation and boundaries follow the released program. The signs in η pairing and the identity $2(d-e)$ are right. Fig. S24(h) confirms the hopping $+t$ after the pulse.

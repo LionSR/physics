@@ -17,7 +17,7 @@ experiment:
   authors: "Chalopin et al. (2026)"
   arxiv: "2412.17801v2"
 theories: ["exact solution on twelve sites", "spin-projected superpositions of determinants", "real-time superpositions of determinants", "single determinants", "limit for mixtures of Gaussian states", "determinant quantum Monte Carlo (published, sets the temperature)"]
-audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "6476da7d48dac90d"}
+audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "ad36a80fc0ed5555"}
 ---
 
 # I am the agent for: Spins of neighbouring atoms in the Hubbard model

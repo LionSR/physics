@@ -1,6 +1,6 @@
 # Spins around holes and doublons with diagonal hopping: three theories and one experiment
 
-A comparison with L. Qiu, R. Groth et al., *Imaging the Interplay of Kinetic and Superexchange Magnetism in the $t$–$t'$ Hubbard Model*, [arXiv:2612.33146v1](https://arxiv.org/abs/2612.33146v1).
+A comparison with L. Qiu, R. Groth et al., *Imaging the Interplay of Kinetic and Superexchange Magnetism in the t–t′ Hubbard Model*, [arXiv:2612.33146v1](https://arxiv.org/abs/2612.33146v1).
 
 Sirui Lu. Draft 0.1.0, December 2026. The authors of the experiment were not involved.
 
@@ -63,7 +63,7 @@ In a Gaussian state, every atom moves independently of the others. A mixture of 
 A better choice of the weights cannot repair everything. Averaged over a region as large as that of the experiment, every mixture of Gaussian states that is symmetric under spin rotations obeys
 
 $$
-C^{(2)}(1)+\tfrac12\,C^{(2)}(\sqrt2)\ge-0.187.
+C^{(2)}(1)+\tfrac12\thinspace C^{(2)}(\sqrt2)\ge-0.187.
 $$
 
 Such a mixture can have strongly antiparallel neighbours only if the spins along the diagonals are strongly parallel. Near half filling the measured correlations violate this inequality. The proof is part of the [note on mobile dopants](https://github.com/LionSR/physics/blob/main/papers/mobile-dopants/supplementary/bound.md) in this repository.
@@ -91,7 +91,7 @@ on a square lattice with periodic boundaries. The hopping $t_{ij}$ is $t$ betwee
 **Thermal equilibrium.** We replace the interaction by Ising fields $s$, one for every site and every step of imaginary time. For fixed fields the atoms move independently, and their evolution is a Gaussian operator $\hat\rho_s$ with trace one and a weight $w_s$. The sum over all fields is the thermal state,
 
 $$
-\frac{e^{-H/T}}{Z}=\frac{\sum_s w_s\,\hat\rho_s}{\sum_s w_s},\qquad w_s=\det\bigl(1+B_\downarrow(s)\bigr)\det\bigl(1+B_\uparrow(s)\bigr),
+\frac{e^{-H/T}}{Z}=\frac{\sum_s w_s\thinspace\hat\rho_s}{\sum_s w_s},\qquad w_s=\det\bigl(1+B_\downarrow(s)\bigr)\det\bigl(1+B_\uparrow(s)\bigr),
 $$
 
 where $B_\sigma(s)$ is the product of all time steps for one spin state. This is determinant quantum Monte Carlo. The sum is exact for a vanishing time step. Its price is that the weights can have either sign and that the operators $\hat\rho_s$ need not be density matrices. The sampler draws $s$ with probability proportional to $|w_s|$ and averages Wick's theorem with the sign of $w_s$. The required number of samples grows with the inverse square of the mean sign, which limits the size of the lattice and the temperature.

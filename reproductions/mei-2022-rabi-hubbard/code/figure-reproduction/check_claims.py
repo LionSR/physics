@@ -70,7 +70,7 @@ def main():
     critical = sorted({r["gc_mf_khz"] for r in read("variational_ten_ions.csv")})
     for text in ("The drift therefore moves the critical coupling by about 0.35 kHz (shaded areas).", "It moves the calculated transition by about 0.35 kHz."):
         words(text, 0.345, (critical[2] - critical[0]) / 2, 0.355)
-    for text in ("if the trap frequency may drift by 0.3 kHz, which is too much to distinguish $1.03\\,g_c$ from $g_c$.", "The data cannot distinguish a transition at 1.03 g_c from one at g_c."):
+    for text in ("if the trap frequency may drift by 0.3 kHz, which is too much to distinguish $1.03\\thinspace g_c$ from $g_c$.", "The data cannot distinguish a transition at 1.03 g_c from one at g_c."):
         words(text, 2, (critical[2] - critical[0]) / 2 / (0.03 * critical[1]), 10)
     dmrg, variational = {d: dmrg_ten_ions(d) for d in range(1, 6)}, {d: variational_ten_ions(d)[1] for d in range(1, 6)}
     apart = {(d, g): abs(c / at(dmrg[d], g) - 1) for d in dmrg for g, c in variational[d].T}
@@ -110,12 +110,12 @@ def main():
             words(text, 0.8, measured, min(calculated) - 0.05)
     early = [r for r in rows("exact", figure="2f", n_ions=2) if 0.8 < r["g_over_gc"] < 1]
     for f in (min, max):
-        words("Between 0.8 and $1.0\\,g_c$ it is two to three times as large as calculated", 2, f(r["value"] / r["prediction"] for r in early), 3)
+        words("Between 0.8 and $1.0\\thinspace g_c$ it is two to three times as large as calculated", 2, f(r["value"] / r["prediction"] for r in early), 3)
     words("which such a drift does not explain.", 0, min(r["value"] - r["error"] - r["high"] for r in early), 1)
-    for text in ("Above $1.1\\,g_c$ two ions have at least 90% of the calculated correlation", "Above $1.1\\,g_c$ it reaches at least 90% of the calculated value.", "Above 1.1 g_c, two ions have at least 90% of the calculated correlation"):
+    for text in ("Above $1.1\\thinspace g_c$ two ions have at least 90% of the calculated correlation", "Above $1.1\\thinspace g_c$ it reaches at least 90% of the calculated value.", "Above 1.1 g_c, two ions have at least 90% of the calculated correlation"):
         words(text, 0.9, min(central_pairs(sizes=(2,))), 1)
-    for text in ("but the central ions of the chains with six to 16 ions only 35 to 81%.", "Above $1.1\\,g_c$ the central ions of chains with six to 16 ions have 35 to 81% of its correlation.",
-                 "Above $1.1\\,g_c$ the central ions of chains with six to 16 ions have only 35 to 81% of our calculated correlation"):
+    for text in ("but the central ions of the chains with six to 16 ions only 35 to 81%.", "Above $1.1\\thinspace g_c$ the central ions of chains with six to 16 ions have 35 to 81% of its correlation.",
+                 "Above $1.1\\thinspace g_c$ the central ions of chains with six to 16 ions have only 35 to 81% of our calculated correlation"):
         words(text, 0.345, min(central_pairs()), 0.355)
         words(text, 0.805, max(central_pairs()), 0.815)
     words("and 44 to 110% of the published one, which allows too few phonons.", 0.435, min(central_pairs(theory="published")), 0.445)
@@ -124,7 +124,7 @@ def main():
                  "At stronger coupling, the central ions of longer chains are less correlated than calculated"):
         words(text, 0.3, max(central_pairs()), 0.9)
     beyond = [r for r in rows("variational", figure="2f", n_ions=6) if r["g_over_gc"] > 1.2] + rows("dmrg", figure="2a")[-1:]
-    for text in ("The drift alone cannot explain the points for six ions above $1.2\\,g_c$ and for ten ions at the largest coupling, which lie below the shaded areas.",
+    for text in ("The drift alone cannot explain the points for six ions above $1.2\\thinspace g_c$ and for ten ions at the largest coupling, which lie below the shaded areas.",
                  "The drift does not explain this for six ions above 1.2 g_c and for ten ions at the largest coupling"):
         words(text, 0.01, min(r["low"] - r["value"] - r["error"] for r in beyond), 1)
     longest = [r for _, r in central_ions(1.1, (14, 16))]
@@ -136,7 +136,7 @@ def main():
     six = [left_after_detection(r) for ratio, r in central_ions(1.3, (6,))]
     others = [left_after_detection(r) for ratio, r in central_ions(1.1) if not (r["n_ions"] == 6 and ratio > 1.3)]
     last_ten = max(central_ions(1.1, (10,)), key=lambda point: point[0])[1]
-    for text in ("Together with a drift that may differ from point to point it is enough for most points, but not for six ions above $1.3\\,g_c$ and, by a little, for ten ions at the largest coupling.",
+    for text in ("Together with a drift that may differ from point to point it is enough for most points, but not for six ions above $1.3\\thinspace g_c$ and, by a little, for ten ions at the largest coupling.",
                  "Together with the errors of detection it would be enough for all points except those of six ions above 1.3 g_c and, by a little, ten ions at the largest coupling."):
         words(text, 2, min(six), 10)
         words(text, 1, left_after_detection(last_ten), 1.5)
@@ -147,7 +147,7 @@ def main():
     # the ramp of two ions
     two = {theory: rows(theory, figure="2f", n_ions=2) for theory in ("exact", "ramp")}
     ground, along = ({round(r["g_over_gc"], 2): r["prediction"] for r in two[t]} for t in ("exact", "ramp"))
-    words("Along the ramp the exact evolution reaches less than half of the ground-state correlation at $1.22\\,g_c$ (Fig. 2a)", 0.4, along[1.22] / ground[1.22], 0.5)
+    words("Along the ramp the exact evolution reaches less than half of the ground-state correlation at $1.22\\thinspace g_c$ (Fig. 2a)", 0.4, along[1.22] / ground[1.22], 0.5)
     evolution = read("two_ions_evolution.csv")
     for g in (1.33, 1.426):
         words("and at larger couplings a loss of coherence reduces it further", 0.7, np.interp(g, *ramp_up(0, "ramp with dephasing", coherence_ms=1)) / np.interp(g, *ramp_up(0)), 0.9)
@@ -272,7 +272,7 @@ def main():
         words(text, 0.02, axes[key][1 - k], 0.05)
     moved = list(central_pairs_on_the_sine())
     for f in (min, max):
-        words("If the points of ten and 16 ions were converted to the sine like those of 14 ions, their couplings above $1.1\\,g_c$ would be smaller by 2 to 4%", 0.02, 1 - f(factor for n, factor, _ in moved if n != 14), 0.0425)
+        words("If the points of ten and 16 ions were converted to the sine like those of 14 ions, their couplings above $1.1\\thinspace g_c$ would be smaller by 2 to 4%", 0.02, 1 - f(factor for n, factor, _ in moved if n != 14), 0.0425)
     on_the_sine = [ratio for *_, ratio in moved] + central_pairs(sizes=(6,))
     words("and the lowest value of 35% would become 52%.", 0.515, min(on_the_sine), 0.525)
     words("The central ions would still be less correlated than calculated.", 0.5, max(on_the_sine), 0.9)
@@ -288,7 +288,7 @@ def main():
     words("and agrees with the variational state, which has no limit (Fig. 4a).", 0.995, at(variational[1], 6) / at(dmrg[1], 6), 1.005)
     chain = select("phonon_cutoff.csv", "cutoff", "correlation", chain="uniform", pair="center", max_bond=30, seed=1)
     best = next(r["C_center"] for r in lowest(read("qpt_uniform_scaling.csv")) if (r["n_sites"], r["g_over_gc"]) == (30, 1.6))
-    words("In a chain of 30 ions at $1.6\\,g_c$ even 20 phonons are not enough.", 0.05, 1 - chain[1][chain[0] == 20][0] / best, 0.1)
+    words("In a chain of 30 ions at $1.6\\thinspace g_c$ even 20 phonons are not enough.", 0.05, 1 - chain[1][chain[0] == 20][0] / best, 0.1)
     score = {(theory, f): tables.score(rows(theory, figure=f), theory)[2] for theory in ("published", "dmrg") for f in TEN}
     for text in ("The published calculation is closer for the first three pairs", "Closer to the data for the three nearest pairs of ten ions, but only because it allows too few phonons.",
                  "For the nearest pairs in the chain of ten ions the published curve is closer to the data than ours (Table 1).", "For neighbours in the chain of ten ions the published calculation comes closer to the data, but only because it allows too few quanta of vibration.",

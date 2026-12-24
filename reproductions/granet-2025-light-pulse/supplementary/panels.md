@@ -57,7 +57,7 @@ The positive correlation between nearest neighbours before the pulse follows fro
 
 **Initial value:** One and two steps after the pulse, the raw staggered sum lies 1.7 and 1.9 standard errors above the raw value before the pulse.
 
-**Strength of η pairing:** The measured and the calculated states have $e<d$ at all four times. After the first step of the pulse, which the device did not measure, the exact circuit has a staggered sum of $-0.008$ and $e=0.201$. The increase of the raw $e$ is not evidence for the light by itself, because noise moves $e$ towards 1/4. After the pulse, $e$ of the exact circuit grows from 0.100 to 0.121 without a field. This is an effect of the long steps. In 12 steps it changes only from 0.122 to 0.123.
+**Strength of η pairing:** The measured and the calculated states have $e\lt d$ at all four times. After the first step of the pulse, which the device did not measure, the exact circuit has a staggered sum of $-0.008$ and $e=0.201$. The increase of the raw $e$ is not evidence for the light by itself, because noise moves $e$ towards 1/4. After the pulse, $e$ of the exact circuit grows from 0.100 to 0.121 without a field. This is an effect of the long steps. In 12 steps it changes only from 0.122 to 0.123.
 
 **Pulse in 12 steps:** After the pulse the averages oscillate. The doublon density varies between 0.19 and 0.29, the staggered sum between 0.14 and 0.33, and the part from nearest neighbours between $-0.01$ and 0.19. Without light the doublon density stays between 0.05 and 0.06, and the staggered sum between 0.10 and 0.11. If the steps are halved again, the staggered sum changes by at most 0.0037 at the four measured times.
 

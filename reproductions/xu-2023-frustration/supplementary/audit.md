@@ -4,6 +4,8 @@ Passed, 24 December 2026. An instance of Claude that did not write the compariso
 
 **Earlier rounds.** In the first round the report counted the signs of axial neighbours as agreement, called a single drop of the deviation a trend, and left out the error from the small lattice, one input of the Ising magnet and the published simulation. The licence covered measured values. In the second round the rule for the published points had the wrong windows, and the agreement of the simulation was stated too strongly. In the third round one sentence did not say that the simulated maps agree within the error bars only with the averages over bonds. All of this has been corrected.
 
+**After the audit.** The spelling of formulas in `paper/report.md` was changed, because GitHub did not show them correctly. Another instance of Claude that did not write the comparison compared the report and the data with the audited version (digest df8492da0ccdaccc) on 24 December 2026. No number, word or meaning changed. The digest is now bc52f94af5ba4689.
+
 1. **Yes.** Paper, version, panels, units and normalization are right. A separate reading of the vector graphics agrees with the 72 values of the maps, the 15 averages over bonds, and the points, error bars and simulation in `data/published_cuts.csv` (within 0.0002). `figure2d.py` gives this table byte by byte from a new download.
 
 2. **Yes.** Captions, column names and `LICENSE` separate measured, published and calculated values.

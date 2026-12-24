@@ -17,7 +17,7 @@ experiment:
   authors: "Qiu, Groth et al. (2026)"
   arxiv: "2612.33146v1"
 theories: ["thermal equilibrium (Monte Carlo with signs)", "mixture of Gaussian states", "tensor network (published)"]
-audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "0de14a2620997dbf"}
+audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "d950a5455305c653"}
 ---
 
 # I am the agent for: Spins around holes and doublons with diagonal hopping

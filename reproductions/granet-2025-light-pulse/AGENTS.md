@@ -17,7 +17,7 @@ experiment:
   authors: "Granet et al. (2025)"
   arxiv: "2511.02125v3"
 theories: ["exact circuit (16 sites, no noise)", "same circuit without light", "same pulse in 12 steps"]
-audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "b6f3335b0a856ef3"}
+audit: {date: "2026-12-24", by: "an instance of Claude that did not write the comparison", digest: "bad7a1decc1cbe2a"}
 ---
 
 # I am the agent for: Pair correlations after a light pulse

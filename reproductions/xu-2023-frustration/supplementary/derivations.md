@@ -7,7 +7,7 @@ This file contains the arguments behind the interpretation in `paper/report.md`.
 In every Slater determinant of the mixture the spins point up or down along one axis. Let $C^\parallel_{\mathbf d}$ be the correlation of the spin components along this axis, and $C^\perp_{\mathbf d}$ that of a component perpendicular to it. If the experiment measures a component at an angle $\vartheta$ to the axis, the mixture predicts
 
 $$
-C_{\mathbf d}(\vartheta)=\cos^2\vartheta\;C^\parallel_{\mathbf d}+\sin^2\vartheta\;C^\perp_{\mathbf d}.
+C_{\mathbf d}(\vartheta)=\cos^2\vartheta\thickspace C^\parallel_{\mathbf d}+\sin^2\vartheta\thickspace C^\perp_{\mathbf d}.
 $$
 
 The average over all directions of the axis is
@@ -22,7 +22,7 @@ The Hamiltonian commutes with the total spin, and the experiment uses the same n
 
 ## Two spins
 
-Two spins with the exchange energy $J\,\mathbf S_1\cdot\mathbf S_2$ show the difference between the thermal state and the mixture in its simplest form. The table lists $4\langle S^a_1S^a_2\rangle$ for a direction $a$.
+Two spins with the exchange energy $J\thinspace\mathbf S_1\cdot\mathbf S_2$ show the difference between the thermal state and the mixture in its simplest form. The table lists $4\langle S^a_1S^a_2\rangle$ for a direction $a$.
 
 | State | Along the axis | Perpendicular to it | Average over all directions |
 |---|---|---|---|
@@ -52,7 +52,7 @@ The position also depends on the ratio of exchange energy and temperature. The I
 If every site has one atom, a Slater determinant with a fixed axis is a pattern of spins $s_i=\pm1$. Hops between antiparallel neighbours lower its energy. To second order in the hopping the energy is
 
 $$
-E=\sum_{\langle ij\rangle}\frac{J_{ij}}{4}\,(s_is_j-1),\qquad J_{ij}=\frac{4t_{ij}^2}{U},
+E=\sum_{\langle ij\rangle}\frac{J_{ij}}{4}\thinspace(s_is_j-1),\qquad J_{ij}=\frac{4t_{ij}^2}{U},
 $$
 
 which is the expectation value of the exchange $J_{ij}(\mathbf S_i\cdot\mathbf S_j-\frac14)$ in this pattern. The weight of the pattern is $e^{-E/T}$. In this limit the mixture is an Ising magnet, in which only the components of the spins along the axis interact.
@@ -70,7 +70,7 @@ The repulsion of the experiment is not strong enough for this limit to be exact.
 The fraction of singly occupied sites is an input from the mixture, and the factor is the only fitted number. Both together reproduce the mixture, so its excess over the experiment is that of an Ising magnet. Without the axial neighbours, the mean correlation of the mixture on the last two maps is only about 0.02, so the largest deviations of the magnet are not small there. The ordering temperature on an infinite lattice follows from [Houtappel's condition](https://doi.org/10.1016/0031-8914%2850%2990130-3)
 
 $$
-\sinh^2 2K-2\sinh 2K\,\sinh 2K'=1,\qquad K=\frac{J}{4T},\quad K'=\frac{J'}{4T}.
+\sinh^2 2K-2\sinh 2K\thinspace\sinh 2K'=1,\qquad K=\frac{J}{4T},\quad K'=\frac{J'}{4T}.
 $$
 
 A magnet whose spins can turn in all directions does not order in two dimensions at any temperature above zero ([Mermin and Wagner](https://doi.org/10.1103/PhysRevLett.17.1133)).

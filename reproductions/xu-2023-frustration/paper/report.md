@@ -84,7 +84,7 @@ $$
 
 on a square lattice, where $t_{ij}$ is $t$ between axial neighbours and $t'$ along the diagonal (1,1). We set $\hbar=k_B=1$.
 
-**Quantities.** The spin correlation is $C_{\mathbf d}=4(\langle S^z_iS^z_{i+\mathbf d}\rangle-\langle S^z_i\rangle\langle S^z_{i+\mathbf d}\rangle)$, averaged over the sites $i$. The structure factor is $S(\mathbf q)=\sum_{\mathbf d}C_{\mathbf d}\,e^{i\mathbf q\cdot\mathbf d}$.
+**Quantities.** The spin correlation is $C_{\mathbf d}=4(\langle S^z_iS^z_{i+\mathbf d}\rangle-\langle S^z_i\rangle\langle S^z_{i+\mathbf d}\rangle)$, averaged over the sites $i$. The structure factor is $S(\mathbf q)=\sum_{\mathbf d}C_{\mathbf d}\thinspace e^{i\mathbf q\cdot\mathbf d}$.
 
 **Calibration.** Table 2 lists the parameters that the paper gives. The hopping follows from the calibrated optical lattice. The authors obtained $U/t$ from separate images of clouds with more atoms. They compared the density of singly occupied sites and the axial correlation with determinant quantum Monte Carlo. At half filling they then chose $T/t$ such that this calculation gives the measured axial correlation. The method is exact on a small lattice apart from the time step and the statistical error. We use the central values.
 
@@ -101,13 +101,13 @@ on a square lattice, where $t_{ij}$ is $t$ between axial neighbours and $t'$ alo
 **Mixture of Gaussian states.** The thermal state is a sum over all distributions $x$ of the atoms over the sites and the two spin states. In Eq. (13) of [Cruz, Cirac and Wild](https://arxiv.org/abs/2611.19313v1) each of them evolves over half the inverse temperature,
 
 $$
-e^{-H/T}=\sum_x e^{-H/2T}|x\rangle\langle x|\,e^{-H/2T}\approx\sum_x w_x\,|\psi_x\rangle\langle\psi_x| .
+e^{-H/T}=\sum_x e^{-H/2T}|x\rangle\langle x|\thinspace e^{-H/2T}\approx\sum_x w_x\thinspace|\psi_x\rangle\langle\psi_x| .
 $$
 
 The approximation replaces the exact evolution by the best evolution within Slater determinants, which are the Gaussian states with a fixed number of atoms. $|\psi_x\rangle$ is the final determinant. Its weight follows from the energy $E_x(\tau)$ on the way,
 
 $$
-w_x=\exp\Bigl(-2\int_0^{1/2T}E_x(\tau)\,\mathrm d\tau\Bigr).
+w_x=\exp\Bigl(-2\int_0^{1/2T}E_x(\tau)\thinspace\mathrm d\tau\Bigr).
 $$
 
 The authors of the method tested it for atoms without spin and proposed the Hubbard model as an application.

@@ -136,7 +136,7 @@ The staggered sum is $-\sum(-1)^{x+y}P(x,y)$ over all $(x,y)\neq(0,0)$. The stre
 **Exact circuit.** We apply the gates of the authors' [released program](https://doi.org/10.5281/zenodo.17483197) to the exact state, with the library [gaussianx](https://github.com/LionSR/gaussianx). The circuit first prepares a state with low energy. Every time step of length $\tau=0.375/t$ then applies
 
 $$
-e^{-iU\tau D/2}\,e^{i\tau K_2}\,e^{i\tau K_1}\,e^{-iU\tau D/2},
+e^{-iU\tau D/2}\thinspace e^{i\tau K_2}\thinspace e^{i\tau K_1}\thinspace e^{-iU\tau D/2},
 $$
 
 where $D=\sum_in_{i\uparrow}n_{i\downarrow}$, and $-(K_1+K_2)$ is the hopping term of $H$ with the phase factor $e^{iA}$ averaged over the step. In each of the two parts, electrons with opposite spins hop on different plaquettes. As in the experiment, we average over the four combinations of periodic and antiperiodic boundaries. The two lattices of 16 sites have the periods $(4,0),(0,4)$ and $(4,2),(0,4)$. We quote the mean of the two and use their difference as the numerical error.

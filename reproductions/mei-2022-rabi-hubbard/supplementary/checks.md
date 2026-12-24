@@ -8,7 +8,7 @@
 - **Error bars of Fig. 3.** In all ten curves the error bars equal $\sqrt{(1-z^2)/M}$ within 0.0002, where $z$ is the magnetization and $M$ is 200 or 400. They are therefore the statistical error of $M$ repetitions and contain no systematic error.
 - **Measured quantity.** The paper turns the measured direction of both spins from $x$ to $y$ and takes the amplitude of the resulting oscillation as the correlation $C_{ij}$. This equals $|\langle\sigma_i^x\sigma_j^x\rangle|$ only without correlations along $y$, which the paper assumes. For two ions the exact calculation confirms it. The two quantities differ by at most 0.0025 in the ground state and 0.0032 along the ramp (`code/figure-reproduction/two_ions.py`).
 - **Offset at weak coupling.** The correlation cannot be negative, so noise makes it too large. The two points of the most distant pair of ten ions below 4 kHz are 0.034 and 0.018, where the calculated value is below 0.001.
-- **Detection.** For neighbours the paper states a correlated error of 5% and a fidelity of 97 to 98% for each ion. By its own formula, the measured correlation is then 0.84 to 0.87 of the true one. The correlated error is smaller for distant pairs. The published values are not corrected, and neither are ours. Drift and detection together lower the calculated correlation of the central ions to the measured one, except at four points above $1.1\,g_c$ with six to 16 ions. The three points of six ions above $1.3\,g_c$ lie lower by 2.6, 5.2 and 2.7 error bars, and the point of ten ions at the largest coupling by 1.4. For this estimate we take the most favourable drift within 0.3 kHz at every point and the larger loss by detection.
+- **Detection.** For neighbours the paper states a correlated error of 5% and a fidelity of 97 to 98% for each ion. By its own formula, the measured correlation is then 0.84 to 0.87 of the true one. The correlated error is smaller for distant pairs. The published values are not corrected, and neither are ours. Drift and detection together lower the calculated correlation of the central ions to the measured one, except at four points above $1.1\thinspace g_c$ with six to 16 ions. The three points of six ions above $1.3\thinspace g_c$ lie lower by 2.6, 5.2 and 2.7 error bars, and the point of ten ions at the largest coupling by 1.4. For this estimate we take the most favourable drift within 0.3 kHz at every point and the larger loss by detection.
 
 ## The vibrations
 
@@ -55,7 +55,7 @@ At 6 kHz a limit of 30 phonons changes the correlations by at most 0.2%. At 5.0 
 
 **Variational state.** From 5.2 kHz on it agrees with DMRG within 0.4% for all pairs. Close to the transition it is less accurate, as the table shows.
 
-**A longer chain.** The table shows the scaled correlation $N^{1/4}C$ for a uniform chain of 30 ions at $1.6\,g_c$.
+**A longer chain.** The table shows the scaled correlation $N^{1/4}C$ for a uniform chain of 30 ions at $1.6\thinspace g_c$.
 
 | Pair | Published | Limit 10 | 14 | 20 | 30 | 40 | Variational state |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -144,11 +144,11 @@ At weak coupling the factor accounts for most of the deviation, but it was fitte
 ## Limits
 
 - **Trap frequency.** The supplement of the paper says that the vibration in which all ions move together has the trap frequency. It is the highest one of every chain. It enters $\delta_0$ directly. For Fig. 2 the lowest vibration then has 2.07 to 2.17 kHz, and the paper says about 2 kHz. In Fig. 1 of the report all calculations use 2 kHz. In Fig. 2 of the report the couplings are divided by the $g_c$ of the same calculation.
-- **Size of the drift.** The authors name slow drifts of the trap frequency as a source of error and show the effect of 0.3 kHz. They describe no measurement of the drift. If it was smaller, more points disagree with the calculations, and if it was larger, fewer. According to DMRG calculations of the audit, the points of six ions above $1.2\,g_c$ would need a drift of 0.4 to 0.8 kHz to reach the calculation with their error bars.
+- **Size of the drift.** The authors name slow drifts of the trap frequency as a source of error and show the effect of 0.3 kHz. They describe no measurement of the drift. If it was smaller, more points disagree with the calculations, and if it was larger, fewer. According to DMRG calculations of the audit, the points of six ions above $1.2\thinspace g_c$ would need a drift of 0.4 to 0.8 kHz to reach the calculation with their error bars.
 - **Uniform coupling.** The lasers couple the 16th ion with 86% of the strength of the eighth. The paper leaves this out of its calculations, and we do the same.
 - **Loss of coherence.** Our model assumes fast random fluctuations of the trap frequency, the same for all vibrations. Slow drifts from one repetition to the next act differently. The coherence times in Fig. S7 are our choice.
 - **Accuracy of the variational state.** For six, 14 and 16 ions we estimate the numerical error of the variational and of the published ground states from the deviations from DMRG for ten ions at the same $g/g_c$. For 16 ions the evolution at strong coupling has no error estimate, and all its points are inconclusive.
-- **Exact ground states of the old record.** For the six couplings from $g_c$ on for two ions, and the four for four ions, the solver behind `data/exact_qpt_n2_n4.csv` did not reach its own tolerance. For two ions the separate program confirms the values. For four ions no second calculation exists, and at $1.4\,g_c$ the number of phonons is too small. We use the values for four ions only up to $1.2\,g_c$, to judge the variational state in [figures.md](figures.md).
+- **Exact ground states of the old record.** For the six couplings from $g_c$ on for two ions, and the four for four ions, the solver behind `data/exact_qpt_n2_n4.csv` did not reach its own tolerance. For two ions the separate program confirms the values. For four ions no second calculation exists, and at $1.4\thinspace g_c$ the number of phonons is too small. We use the values for four ions only up to $1.2\thinspace g_c$, to judge the variational state in [figures.md](figures.md).
 
 ## How the work was done
 

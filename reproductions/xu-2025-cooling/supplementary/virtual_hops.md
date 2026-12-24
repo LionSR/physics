@@ -40,7 +40,7 @@ $$
 
 for all $|\mathbf d|>1$, where $\mathbf e$ runs over the four neighbours of a site. The same expression holds for $|\mathbf d|=1$ after subtracting $w[1+C(\mathbf d)]$, and for $\mathbf d=0$ after adding $4w[1+C(1)]$. The sum over all displacements does not change, because hops conserve the total spin.
 
-For any hopping amplitudes $t_{ij}$ the same result in matrix form is $C-L(W)C-CL(W)+L(W\circ(1+C))$, with $W_{ij}=|t_{ij}/U|^2$, the elementwise product $\circ$ and $L(W)_{ij}=\delta_{ij}\sum_kW_{ik}-W_{ij}$. The library gaussianx contains this form, and `code/src/sample.py` uses it.
+For any hopping amplitudes $t_{ij}$ the same result in matrix form is $C-L(W)C-CL(W)+L(W\circ(1+C))$, with $W_{ij}=|t_{ij}/U|^2$, the elementwise product $\circ$ and $L_{ij}(W)=\delta_{ij}\sum_kW_{ik}-W_{ij}$. The library gaussianx contains this form, and `code/src/sample.py` uses it.
 
 ## The squared staggered moment
 
