@@ -35,6 +35,13 @@
     font-size: var(--sl-text-sm);
     font-variant-numeric: tabular-nums;
   }
+  /* Narrow gaps between the columns help to keep the last column of a wide table in view. */
+  & :where(:is(th, td):not(:first-child)) {
+    padding-inline-start: 0.4rem;
+  }
+  & :where(:is(th, td):not(:last-child)) {
+    padding-inline-end: 0.4rem;
+  }
   & :where(.katex-display) {
     overflow-x: auto;
     overflow-y: hidden;
