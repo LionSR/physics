@@ -10,9 +10,14 @@ const repository: Loader = {
   name: "repository",
   async load({ store, parseData, renderMarkdown, generateDigest }) {
     store.clear();
-    for (const { file, id, intro = "" } of pages) {
+    for (const { file, id, intro = "", overview } of pages) {
       const path = join(root, file);
       const [, ...lines] = read(file).split("\n");
+      if (overview) {
+        const first = lines.findIndex((line) => line.startsWith("## "));
+        if (first < 0) throw new Error(`${file} has no section`);
+        lines.splice(first, 0, overview);
+      }
       const body = `${intro}\n\n${lines.join("\n")}`;
       const rendered = await renderMarkdown(body, { fileURL: pathToFileURL(path) });
       const data = await parseData({ id, data: { title: title(file) } });

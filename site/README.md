@@ -6,7 +6,7 @@ The website <https://sirui-lu.com/physics/> shows the Markdown files of this rep
 |---|---|
 | Overview | `README.md` |
 | Rules for comparisons | `reproductions/README.md` |
-| A comparison with an experiment | `reproductions/<slug>/paper/report.md` |
+| A comparison with an experiment | `reproductions/<slug>/paper/report.md`, with the table of the theories from the `README.md` of the folder after the summary |
 | A paper | `papers/<slug>/README.md`, with links to its PDF files |
 | Supplementary texts | `supplementary/*.md` of each folder |
 
