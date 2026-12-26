@@ -1,0 +1,18 @@
+group,name,value
+preparation,zz,0.12060681
+preparation,x1,0.08211975
+preparation,yy,0.05188793
+preparation,x2,0.33385306
+preparation,xx,0
+preparation,hopping,0.10667747
+preparation,interaction,0.48897462
+preparation,spin,-0.04714107
+step,tau,0.375
+step 1,hopping_re,0.7511
+step 1,hopping_im,0.47413
+step 2,hopping_re,-0.7511
+step 2,hopping_im,0.47413
+step 3,hopping_re,1
+step 3,hopping_im,0
+step 4,hopping_re,1
+step 4,hopping_im,0

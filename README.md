@@ -1,8 +1,8 @@
 # Physics
 
-Papers in physics, each with the code and data behind it. Every folder in `papers/` is a complete publication in the [Agentic Publication Protocol](https://agenticpapers.app) (APP): open it in a coding agent that reads `AGENTS.md` and ask about the paper.
+Papers in physics, and comparisons of theories with published experiments, each with the code and data behind it. Every folder in `papers/` and `reproductions/` is a complete publication in the [Agentic Publication Protocol](https://agenticpapers.app) (APP): open it in a coding agent that reads `AGENTS.md` and ask about it.
 
-The papers are at different stages. The status column says how far each has been checked. AI assistants took part in the calculations and the writing; each paper says how.
+The folders are at different stages. The status column says how far each has been checked. AI assistants took part in the calculations and the writing; each folder says how.
 
 ## Papers
 
@@ -18,7 +18,25 @@ The papers are at different stages. The status column says how far each has been
 
 "Draft" means that the authors have not released a version and nobody has audited the paper independently.
 
-## Read a paper with an agent
+## Reproductions of experiments
+
+Each folder compares one published experiment with one or more theories. [reproductions/README.md](reproductions/README.md) has the rules. The authors of the experiments are not involved.
+
+<!-- reproductions:begin -->
+| Experiment | Comparison | Theories | Version | Status |
+|---|---|---|---|---|
+| [Chalopin et al. (2026)](https://arxiv.org/abs/2412.17801v2) | [Spins of neighbouring atoms in the Hubbard model: four theories on twelve sites and one experiment](reproductions/chalopin-2026-pseudogap/) ([report](reproductions/chalopin-2026-pseudogap/paper/report.md)) | exact solution on twelve sites; spin-projected superpositions of determinants; real-time superpositions of determinants; single determinants; limit for mixtures of Gaussian states; determinant quantum Monte Carlo (published, sets the temperature) | 0.1.0 | Draft, audited 2026-12-24 |
+| [Granet et al. (2025)](https://arxiv.org/abs/2511.02125v3) | [Pair correlations after a light pulse: a quantum computer and three calculations without noise](reproductions/granet-2025-light-pulse/) ([report](reproductions/granet-2025-light-pulse/paper/report.md)) | exact circuit (16 sites, no noise); same circuit without light; same pulse in 12 steps | 0.1.0 | Draft, audited 2026-12-24 |
+| [Guo et al. (2026)](https://arxiv.org/abs/2603.27627v3) | [Sixty ions coupled unequally to one vibration: four models and one experiment](reproductions/guo-2026-dicke/) ([report](reproductions/guo-2026-dicke/paper/report.md)) | equal couplings; two or three groups of ions; individual couplings; curves published with the experiment | 0.1.0 | Draft, audited 2026-12-24 |
+| [Mei et al. (2022)](https://arxiv.org/abs/2110.03227v3) | [Trapped ions in the Rabi-Hubbard model: four calculations and one experiment](reproductions/mei-2022-rabi-hubbard/) ([report](reproductions/mei-2022-rabi-hubbard/paper/report.md)) | exact solution (two and four ions); density-matrix renormalization group; variational state without a limit on phonons; harmonic approximation; calculations published with the experiment | 0.1.0 | Draft, audited 2026-12-24 |
+| [Qiu, Groth et al. (2026)](https://arxiv.org/abs/2612.33146v1) | [Spins around holes and doublons with diagonal hopping: three theories and one experiment](reproductions/qiu-2026-kinetic/) ([report](reproductions/qiu-2026-kinetic/paper/report.md)) | thermal equilibrium (Monte Carlo with signs); mixture of Gaussian states; tensor network (published) | 0.1.0 | Draft, audited 2026-12-24 |
+| [Xu, Kendrick et al. (2023)](https://arxiv.org/abs/2212.13983v2) | [Spin correlations from the square to the triangular lattice: three theories and one experiment](reproductions/xu-2023-frustration/) ([report](reproductions/xu-2023-frustration/paper/report.md)) | mixture of Gaussian states, fixed spin axis; mixture of Gaussian states, averaged over all axes; Hubbard model, exact simulation (published) | 0.1.0 | Draft, audited 2026-12-24 |
+| [Xu et al. (2025)](https://arxiv.org/abs/2502.00095v2) | [Virtual hops in a cold Hubbard antiferromagnet: three theories and one experiment](reproductions/xu-2025-cooling/) ([report](reproductions/xu-2025-cooling/paper/report.md)) | Heisenberg model, spins only; Heisenberg model with virtual hops; Hubbard model, exact simulation (published) | 0.1.0 | Draft, audited 2026-12-24 |
+<!-- reproductions:end -->
+
+"Audited" means that a person or an AI agent that did not write the comparison has checked it. The folder contains the report of the audit.
+
+## Read with an agent
 
 ```sh
 git clone https://github.com/LionSR/physics
@@ -28,6 +46,6 @@ claude   # or any agent that reads AGENTS.md
 
 ## Layout
 
-Each paper owns its folder: manuscript, code, data, environment and license. No paper imports from another. [COLLECTION.md](COLLECTION.md) explains how several papers share one repository under a protocol written for one paper per repository, and how to add or release a paper.
+Each paper and each reproduction owns its folder: manuscript, code, data, environment and license. No folder imports from another. [COLLECTION.md](COLLECTION.md) explains how several papers share one repository under a protocol written for one paper per repository, and how to add or release one.
 
-Cite the individual paper with the BibTeX entry in its `AGENTS.md`. Each paper has its own `LICENSE`; the files outside `papers/` are under the Apache License 2.0.
+Cite the individual paper or reproduction with the BibTeX entry in its `AGENTS.md`, and for a reproduction also the experiment. Each folder has its own `LICENSE`; the files outside `papers/` and `reproductions/` are under the Apache License 2.0.

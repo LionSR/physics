@@ -1,10 +1,10 @@
-# Several papers in one APP repository
+# Several publications in one APP repository
 
 APP 1.1.0 describes one paper per repository: `AGENTS.md` sits at the root, and a release is the tuple `(repo_url, tag, commit, tree)`. It has no rule for a repository with several papers. This repository uses the protocol as it stands, with the conventions below.
 
 ## Conventions
 
-1. **A paper folder is a publication root.** `papers/<slug>/` contains everything APP asks for at `<repo-root>`. All paths in its files are relative to that folder, and it uses nothing outside it.
+1. **A paper folder is a publication root.** `papers/<slug>/` contains everything APP asks for at `<repo-root>`. All paths in its files are relative to that folder, and it uses nothing outside it. A comparison with an experiment is a publication of the same kind in `reproductions/<slug>/`, with the additions in [reproductions/README.md](reproductions/README.md). What follows holds for both, with `reproductions/` in place of `papers/`.
 2. **The root is an index.** The root `AGENTS.md` has no APP frontmatter, so no tool mistakes the collection for a paper. It sends the agent to the right folder.
 3. **A release tag points to the folder alone.** `git subtree split` makes a commit whose root is the paper folder. The tag `<slug>-v<version>` names that commit.
 
@@ -28,13 +28,13 @@ git rev-parse <slug>-v0.1.0^{tree} <commit on main>:papers/<slug>
 
 A later version of APP could cover this case with an optional `path` in the manifest and a tag prefix.
 
-## Add a paper
+## Add a paper or a reproduction
 
-1. Create `papers/<slug>/` with the APP layout. The slug is short, lowercase and permanent.
-2. Run `python scripts/check.py --write`. It checks every paper folder and updates the table in `README.md`.
+1. Create `papers/<slug>/` or `reproductions/<slug>/` with the APP layout. The slug is short, lowercase and permanent.
+2. Run `python scripts/check.py --write`. It checks every folder and updates the tables in `README.md`.
 3. Open a pull request.
 
-## Release a paper
+## Release
 
 A release needs the approval of its authors.
 

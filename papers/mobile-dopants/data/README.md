@@ -30,10 +30,6 @@ Temperatures `T` and energies are in units of the hopping t. U = 11.2 unless a c
 
 ## Origin of the experimental values
 
-`comparison.csv` is an unchanged copy from the reproduction record of [arXiv:2612.33146v1](https://arxiv.org/abs/2612.33146v1) in [gaussianx](https://github.com/LionSR/gaussianx/pull/467) (folder `benchmarks/hubbard_microscope/kinetic_magnetism`, commit `d5a99989`). The measured values were read from the vector graphics of the paper, because the authors announce a release of their data only upon publication. The reading error is far below the error bars. The figure needs only the copy in this folder. The original is at
+`comparison.csv` is an unchanged copy from the [comparison of three theories with arXiv:2612.33146v1](https://github.com/LionSR/physics/tree/main/reproductions/qiu-2026-kinetic) in this repository. The measured values were read from the vector graphics of the paper, because the authors announce a release of their data only upon publication. The reading error is far below the error bars. The figure needs only the copy in this folder.
 
-```sh
-curl -L -O https://raw.githubusercontent.com/LionSR/gaussianx/d5a999892cd48de47376e9411d753cd4fed4e153/benchmarks/hubbard_microscope/kinetic_magnetism/comparison.csv
-```
-
-The same record contains the programs for the sum with signs and for the positive mixture, and an independent audit by an AI system.
+That comparison contains the programs for the sum with signs and for the positive mixture, and an independent audit by an AI system.

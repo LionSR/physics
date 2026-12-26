@@ -20,4 +20,4 @@ and the right side is at most 3 R_ij in absolute value.
 
 **The experiment.** With the upper end of both error bars, C(1) + C(sqrt2)/2 stays below the bound at five settings, all with doping between -0.03 and 0.03. The published values are corrected for the detection fidelity of 0.98 per spin. Without this correction, that is, times 0.98^2, the setting at -0.028 has the central value -0.186 and lies just above the bound. The other four stay below it with their error bars, the closest at -0.1876. The error bars can be correlated, so no joint confidence level is assigned. The bound does not apply to the sum with signs, whose operators are not density matrices, nor to Eq. (2), which describes one spin component and is not symmetric under spin rotations.
 
-The same derivation, with other experiments, is part of [gaussianx](https://github.com/LionSR/gaussianx) (`benchmarks/hubbard_microscope/bounds.md`).
+The comparison with [an experiment on the pseudogap](https://github.com/LionSR/physics/tree/main/reproductions/chalopin-2026-pseudogap) in this repository uses a bound of the same kind for five distances.

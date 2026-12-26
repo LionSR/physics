@@ -2,6 +2,7 @@
 protocol: agentic-publication-protocol
 protocol_version: "1.1.0"
 title: "Cooling free fermions in the presence of noise: exact results"
+short_title: "Cooling in the presence of noise"
 authors:
   - name: "Sirui Lu"
     affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"

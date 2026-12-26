@@ -9,6 +9,25 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - run: pip install pyyaml
       - run: python scripts/check.py
+  claims:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Recompute the numbers of every reproduction from its tables
+        run: |
+          for folder in reproductions/*/; do
+            echo "== $folder"
+            pip install --quiet -r "$folder/environment/requirements.txt"
+            python "$folder/code/figure-reproduction/check_claims.py"
+          done

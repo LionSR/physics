@@ -2,6 +2,7 @@
 protocol: agentic-publication-protocol
 protocol_version: "1.1.0"
 title: "Symmetry and classical simulation of a 120-qubit Hubbard circuit"
+short_title: "A 120-qubit Hubbard circuit"
 authors:
   - name: "Sirui Lu"
     affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"

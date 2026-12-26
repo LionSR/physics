@@ -2,6 +2,7 @@
 protocol: agentic-publication-protocol
 protocol_version: "1.1.0"
 title: "Interaction-induced echo in a Hubbard quantum circuit"
+short_title: "Echo in a Hubbard circuit"
 authors:
   - name: "Sirui Lu"
     affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
