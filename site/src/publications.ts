@@ -1,6 +1,6 @@
 /** The Markdown files of the repository that become pages, and where their links lead on the website. */
 import { existsSync, globSync, readFileSync, statSync } from "node:fs";
-import { basename, join, posix, resolve } from "node:path";
+import { join, posix, resolve } from "node:path";
 import { parse } from "yaml";
 
 export const repo = "https://github.com/LionSR/physics";
@@ -11,7 +11,6 @@ export const read = (file: string) => readFileSync(join(root, file), "utf8");
 
 interface Publication {
   path: string;
-  title: string;
   short_title: string;
 }
 
@@ -20,8 +19,6 @@ interface Page {
   id: string;
   /** Markdown between the title and the text. */
   intro?: string;
-  /** Markdown before the first section, after the summary. */
-  overview?: string;
 }
 
 const publications = (kind: string): Publication[] =>
@@ -35,38 +32,14 @@ export const pdfs = globSync("papers/*/paper/{main,supplement}.pdf", { cwd: root
 
 export const title = (file: string) => read(file).split("\n", 1)[0].replace(/^# /, "");
 
-/** The table in the README of a comparison that sets its theories against the experiment. */
-function theories({ path }: Publication) {
-  const table = read(`${path}/README.md`).match(/^\|.*\n\|[-| :]+\n(\|.*\n)+/m);
-  if (!table) throw new Error(`${path}/README.md has no table of the theories`);
-  return `## Theories compared with the experiment\n\n${table[0]}`;
-}
-
-/** The main text of a publication and its supplementary texts, which link to each other. */
-function pagesOf({ path, title: name }: Publication, main: string, overview?: string): Page[] {
-  const folder = posix.relative(posix.dirname(main), "supplementary");
-  const notes = globSync(`${path}/supplementary/*.md`, { cwd: root }).sort();
-  const links = notes.map((file) => `[${title(file)}](${folder}/${basename(file)})`);
-  return [
-    {
-      file: `${path}/${main}`,
-      id: path,
-      intro: [`[Code, data and citation](${repo}/tree/main/${path})`, ...links].join(" · "),
-      overview,
-    },
-    ...notes.map((file) => ({
-      file,
-      id: `${path}/${basename(file, ".md")}`,
-      intro: `Supplementary to [${name}](../${main}).`,
-    })),
-  ];
-}
-
 export const pages: Page[] = [
   { file: "README.md", id: "index" },
   { file: "reproductions/README.md", id: "reproductions" },
-  ...reproductions.flatMap((p) => pagesOf(p, "paper/report.md", theories(p))),
-  ...papers.flatMap((p) => pagesOf(p, "README.md")),
+  ...[...papers, ...reproductions].map(({ path }) => ({
+    file: `${path}/README.md`,
+    id: path,
+    intro: `[Code, data and citation](${repo}/tree/main/${path})`,
+  })),
 ];
 
 /** Address of a link in a file of the repository: a page, a PDF of this site, or a file on GitHub. */
