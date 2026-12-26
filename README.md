@@ -1,6 +1,7 @@
 # Physics
 
 Papers in physics, and comparisons of theories with published experiments, each with the code and data behind it. Every folder in `papers/` and `reproductions/` is a complete publication in the [Agentic Publication Protocol](https://agenticpapers.app) (APP): open it in a coding agent that reads `AGENTS.md` and ask about it.
+The website [sirui-lu.com/physics](https://sirui-lu.com/physics/) shows the same texts.
 
 The folders are at different stages. The status column says how far each has been checked. AI assistants took part in the calculations and the writing; each folder says how.
 

@@ -1,0 +1,62 @@
+/* Colours of the figures and of https://sirui-lu.com/gaussianx/. */
+:root[data-theme="light"] {
+  --ink: #202c35;
+  --blue: #176597;
+  --paper: #fff;
+  --muted: #526574;
+}
+:root[data-theme="dark"] {
+  --ink: #ecf1f5;
+  --blue: #80c7f5;
+  --paper: #1e2129;
+  --muted: #bdc9d1;
+}
+:root {
+  --sl-color-bg: var(--paper);
+  --sl-color-bg-nav: var(--paper);
+  --sl-color-text: var(--ink);
+  --sl-color-white: var(--ink);
+  --sl-color-accent: var(--blue);
+  --sl-color-text-accent: var(--blue);
+  --sl-content-width: 48rem;
+  --sl-text-h1: clamp(1.6rem, 3.5vw, 2.1rem);
+  --sl-text-h2: 1.5rem;
+  --sl-text-h3: 1.2rem;
+}
+
+.sl-markdown-content {
+  & :where(a) {
+    text-decoration: none;
+  }
+  & :where(a:hover) {
+    text-decoration: underline;
+  }
+  & :where(table) {
+    font-size: var(--sl-text-sm);
+    font-variant-numeric: tabular-nums;
+  }
+  /* Narrow gaps between the columns help to keep the last column of a wide table in view. */
+  & :where(:is(th, td):not(:first-child)) {
+    padding-inline-start: 0.4rem;
+  }
+  & :where(:is(th, td):not(:last-child)) {
+    padding-inline-end: 0.4rem;
+  }
+  & :where(.katex-display) {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  /* Figures have a white background in both themes. */
+  & img {
+    background: #fff;
+    border-radius: 0.3rem;
+  }
+  /* The paragraph after an image is its caption. */
+  & p:has(> img) + p {
+    margin-block-start: 0.5rem;
+    margin-block-end: 2rem;
+    font-size: var(--sl-text-sm);
+    line-height: 1.55;
+    color: var(--muted);
+  }
+}
