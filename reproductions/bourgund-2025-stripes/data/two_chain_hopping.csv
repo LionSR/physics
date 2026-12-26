@@ -1,0 +1,9 @@
+chains,site in between,hopping_Hz,with direct hopping_Hz
+along the chains,none,163.05,
+simple expression,neglected,22.12,
+higher,empty,21.79,28.69
+higher,triplet,21.79,28.69
+higher,singlet,93.00,86.29
+lower,empty,21.79,14.88
+lower,triplet,21.79,14.88
+lower,singlet,5.14,11.34
