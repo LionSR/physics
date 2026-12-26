@@ -1,0 +1,17 @@
+lattice,start,model,stage,doubles,"0,1","1,1","0,2 over low","0,2 over low undivided","0,2 over high","0,2 over high undivided","spin 1,0","spin 0,1"
+3 x 3,0.15,without doubly occupied sites,end of the ramp,0.00000,0.07499,-0.02475,-0.04219,-0.10331,-0.00284,-0.00659,-0.15384,-0.27449
+3 x 3,0.15,without doubly occupied sites,frozen linearly,0.00000,0.06825,-0.01863,-0.04657,-0.11017,-0.00252,-0.00642,-0.14998,-0.27622
+3 x 3,0.15,without doubly occupied sites,frozen exponentially,0.00000,0.06180,-0.01344,-0.04788,-0.11446,-0.00198,-0.00602,-0.14584,-0.27730
+3 x 3,0.15,without doubly occupied sites,20 ms later,0.00000,0.08418,-0.02387,-0.04374,-0.12060,-0.00987,-0.01454,-0.13658,-0.28458
+3 x 3,0.15,without doubly occupied sites,"20 ms later, frozen linearly",0.00000,0.07388,-0.01718,-0.04084,-0.11763,-0.00893,-0.01348,-0.13618,-0.28346
+3 x 3,0.15,without doubly occupied sites,"20 ms later, frozen exponentially",0.00000,0.06559,-0.01210,-0.03923,-0.11538,-0.00773,-0.01208,-0.13574,-0.28245
+4 x 3,0.15,without doubly occupied sites,end of the ramp,0.00000,0.10806,-0.00420,-0.04396,-0.12761,0.00058,-0.00511,-0.15199,-0.30027
+4 x 3,0.15,without doubly occupied sites,frozen linearly,0.00000,0.10099,0.00263,-0.05066,-0.13734,0.00146,-0.00443,-0.14740,-0.30308
+4 x 3,0.15,without doubly occupied sites,frozen exponentially,0.00000,0.09423,0.00795,-0.05325,-0.14375,0.00249,-0.00362,-0.14216,-0.30499
+4 x 3,0.15,without doubly occupied sites,20 ms later,0.00000,0.10824,-0.00153,-0.05417,-0.17300,-0.00224,-0.01789,-0.11528,-0.32050
+4 x 3,0.15,without doubly occupied sites,"20 ms later, frozen linearly",0.00000,0.09674,0.00460,-0.04964,-0.16796,-0.00174,-0.01742,-0.11453,-0.31920
+4 x 3,0.15,without doubly occupied sites,"20 ms later, frozen exponentially",0.00000,0.08803,0.00875,-0.04751,-0.16448,-0.00125,-0.01691,-0.11358,-0.31811
+3 x 3,0.15,complete,start,0.00778,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,-0.42890,0.00000
+3 x 3,0.15,complete,end of the ramp,0.01177,0.01407,0.00128,0.01784,0.00159,-0.00315,-0.00964,-0.15078,-0.23611
+3 x 3,0.15,complete,frozen linearly,0.00263,0.05534,-0.01183,-0.02679,-0.06754,-0.00401,-0.00955,-0.14731,-0.25084
+3 x 3,0.15,complete,frozen exponentially,0.00058,0.06055,-0.01045,-0.04047,-0.09187,-0.00408,-0.00970,-0.14306,-0.25505
