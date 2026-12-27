@@ -17,8 +17,10 @@ A calculation can be repeated exactly. An experiment can only be compared with a
 
 - Write down the Hamiltonian, the initial state or temperature, and the computed quantity, in the units of the experiment.
 - Say what the theory assumes and what it leaves out, for example the trap, the preparation, decoherence or detection errors.
+- If the paper names a term that the theory leaves out, estimate its effect on the compared quantity, for example on a small lattice. An agreement without this term does not confirm the theory.
 - Take the couplings from the paper. Say which of them are measured, which are fitted and which are missing.
 - Include the calculation published with the experiment as one of the theories if there is one.
+- Search for calculations that were published after the experiment. Say what they already settle.
 
 ### 3. Separate calibration from prediction
 
@@ -58,6 +60,22 @@ Only a converged calculation can reveal an error of the model.
 - Show the experiment and the theories on the same axes and in the same units.
 - Say what agrees, what does not, and which check would settle the difference. A disagreement alone does not mean that the experiment or a theory is wrong.
 - Have the comparison audited before it is merged, and again when its report or its data change.
+
+## Tensor networks and variational Monte Carlo
+
+The sampling error of a variational state does not show how far the state is from the true one. These calculations therefore need more than the rules above:
+
+- State the lattice, its boundary, the number of atoms of each spin, the bond dimension or the number of parameters, the accuracy of the contraction, and how the state was prepared, for example by a simple update or by an optimization, and from which start.
+- Give the energy next to a reference for the same lattice and boundary. A good energy does not guarantee good correlations, so test a correlation as well where its exact value is known, for example at half filling.
+- Show at least two bond dimensions and two lattices, at the density and temperature of the comparison. The change between them belongs to the numerical error.
+- Show how the correlation changes when the energy is lowered further. A state after a simple update can agree with an experiment although a state with a lower energy does not.
+- Do not take the ground state for granted when the atoms have a low temperature. The ground state can have an order, for example stripes, that is already lost at this temperature.
+- Average over a region like that of the experiment, and use the density of this region and not that of the whole lattice. On a small lattice, show how much the result changes with the region.
+- A state can break a symmetry that the real system keeps, for example with a preferred spin direction. Average the correlation over all directions, so that $\tfrac43\langle\mathbf S_i\cdot\mathbf S_j\rangle$ replaces $4\langle S^z_iS^z_j\rangle$.
+- Above zero temperature, say which ensemble the state describes and how its temperature was determined. A state that maximizes the Rényi-2 entropy at a given energy is not a thermal state. Compare it with the experiment at equal energy or entropy and not at an equal temperature parameter.
+- Take the sampling error from independent chains.
+
+Call the results preliminary until these points are met.
 
 ## Audit
 
