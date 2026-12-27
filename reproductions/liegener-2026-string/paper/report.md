@@ -4,13 +4,13 @@ A comparison with K. Liegener, F. Kofler et al., *Observation of string breaking
 
 Sirui Lu. Draft 0.1.0, December 2026. The authors of the experiment were not involved.
 
-**Summary.** Two static color charges are joined by a string of flux. The string breaks when a pair of fermions screens the charges. Liegener, Kofler et al. prepare the ground state of the smallest such model with gauge group SU(2) on six superconducting qubits, for many masses of the fermions and couplings $g$. Every link of their model has only two values of the flux, $j=0$ and $1/2$. We solve the same model with more values until nothing changes. With the cutoff of the experiment our calculation gives the published exact curves, and the measured points follow them. Without the cutoff, at the coupling $g=1.14$ that the paper uses to tell SU(2) from the group Z$_2$, the string breaks at the mass 0.075 instead of 0.369. The paper's criterion for SU(2) is that the magnetic energy shrinks when the string forms, while it grows in the corresponding Z$_2$ model for any couplings. At this coupling it shrinks by 45% with the cutoff and by 3% without it. Above $g=1.21$ it grows for SU(2) too. Another quantity takes over. Just above the level crossing the density of particles is 0.54 in the full theory, 0.11 with the cutoff, and exactly zero in the Z$_2$ model for any couplings.
+**Summary.** Two static color charges are joined by a string of flux. The string breaks when a pair of fermions screens the charges. Liegener, Kofler et al. prepare the ground state of the smallest such model with gauge group SU(2) on six superconducting qubits, for many masses of the fermions and couplings $g$. Every link of their model has only two values of the flux, $j=0$ and $1/2$. We solve the same model with more values until nothing changes. With the cutoff of the experiment our calculation gives the published exact curves, and the measured points follow them. Without the cutoff, at the coupling $g=1.14$ that the paper uses to tell SU(2) from the group $Z_2$, the string breaks at the mass 0.075 instead of 0.369. The paper's criterion for SU(2) is that the magnetic energy shrinks when the string forms, while it grows in the corresponding $Z_2$ model for any couplings. At this coupling it shrinks by 45% with the cutoff and by 3% without it. Above $g=1.21$ it grows for SU(2) too. Another quantity takes over. Just above the level crossing the density of particles is 0.54 in the full theory, 0.11 with the cutoff, and exactly zero in the $Z_2$ model for any couplings.
 
 ## The experiment
 
 The model has two sites, joined by two links that form one plaquette. Each site has a static charge of spin 1/2 and holds up to two fermions. A fermion pair costs the energy $2m$. The electric energy of a link is $g^2j(j+1)/2$, and the magnetic energy is $H_B=-(2/g^2)\thinspace\mathrm{tr}\thinspace U$ with the product $U$ of the two link matrices. At a large mass a string of flux joins the charges along one link or the other. At a small mass a quark and an antiquark screen the charges, and the density of particles $\rho$ is close to one.
 
-The allowed fluxes $j=0$ and $1/2$ are also those of a Z$_2$ theory. The paper therefore asks how one can see that the simulated theory is SU(2), and it looks for "a criterion to verify that genuinely non-Abelian physics has been simulated". Its answer is the magnetic energy. When the string replaces the pair at growing mass, the size of this energy falls in the SU(2) model. In a Z$_2$ model it always grows, for any couplings. The measured size falls, already before error mitigation. The paper says that with the cutoff, and within the accuracy of the experiment, the density of particles is not enough to tell the two theories apart.
+The allowed fluxes $j=0$ and $1/2$ are also those of a $Z_2$ theory. The paper therefore asks how one can see that the simulated theory is SU(2), and it looks for "a criterion to verify that genuinely non-Abelian physics has been simulated". Its answer is the magnetic energy. When the string replaces the pair at growing mass, the size of this energy falls in the SU(2) model. In a $Z_2$ model it always grows, for any couplings. The measured size falls, already before error mitigation. The paper says that with the cutoff, and within the accuracy of the experiment, the density of particles is not enough to tell the two theories apart.
 
 The authors name the limits of the cutoff. They call the model a toy model at low $g$, where its transition "must not be interpreted as a prediction of full SU(2) Yang–Mills theory", because the limit $g\to0$ needs a much larger cutoff. They also explain that the cutoff removes the flux $j=1$ and thereby halves the amplitude with which the plaquette moves the string. They do not give results for a larger cutoff.
 
@@ -50,18 +50,18 @@ At strong coupling the cutoff matters less. The mass at which the string breaks 
 
 At $g=1.14$ the size of the magnetic energy falls by 45% at the crossing in the model of the experiment. It falls by 10% with $j\leq1$ and by 3% in the full theory. Towards larger masses it then grows, and far from the crossing it is 12% larger than on the side of the broken string.
 
-- **Above $g=1.21$ the sign is reversed.** The size of the magnetic energy grows, as in a Z$_2$ theory. With $j\leq1/2$ this happens above $g=1.38$. The paper gives its argument for $g\lesssim1.35$, which agrees.
+- **Above $g=1.21$ the sign is reversed.** The size of the magnetic energy grows, as in a $Z_2$ theory. With $j\leq1/2$ this happens above $g=1.38$. The paper gives its argument for $g\lesssim1.35$, which agrees.
 - **From $g=0.5$ to 1.02 there is no level crossing at positive mass.** The string still breaks when the mass decreases, but the density changes smoothly, without a jump. With $j\leq1/2$ the crossing exists at all these couplings.
 
 The mechanism is the one that the paper describes. A loop of flux that is added to a string of spin 1/2 gives $j=0$ with weight 1/4 and $j=1$ with weight 3/4. With $j\leq1/2$ the second part is missing, so the string gains less magnetic energy than the empty links of the broken string. When $j=1$ is allowed, most of this disadvantage disappears.
 
 ### Without the cutoff, the density tells the theories apart
 
-A weak or reversed change of the magnetic energy does not make the two theories equal. Table 2 compares SU(2) with the Z$_2$ model of the paper. As in the paper, three factors in the Z$_2$ model are adjusted, so that it has the same level crossing and the same hopping and magnetic energy at half the mass of the crossing.
+A weak or reversed change of the magnetic energy does not make the two theories equal. Table 2 compares SU(2) with the $Z_2$ model of the paper. As in the paper, three factors in the $Z_2$ model are adjusted, so that it has the same level crossing and the same hopping and magnetic energy at half the mass of the crossing.
 
 **Table 2. Both sides of the level crossing.** Change: relative change of the size of the magnetic energy. $\rho$: density of particles just above the crossing.
 
-| $g$ | Limit | Crossing | Change, SU(2) | Change, Z$_2$ | $\rho$, SU(2) | $\rho$, Z$_2$ |
+| $g$ | Limit | Crossing | Change, SU(2) | Change, $Z_2$ | $\rho$, SU(2) | $\rho$, $Z_2$ |
 |---|---|---:|---:|---:|---:|---:|
 | 1.10 | $j\leq1/2$ | 0.386 | −47.4% | +47.5% | 0.10 | 0 |
 | 1.10 | full | 0.049 | −4.0% | +19.5% | 0.62 | 0 |
@@ -72,13 +72,13 @@ A weak or reversed change of the magnetic energy does not make the two theories 
 | 1.30 | $j\leq1/2$ | 0.354 | −25.1% | +98.2% | 0.12 | 0 |
 | 1.30 | full | 0.157 | +9.7% | +66.1% | 0.32 | 0 |
 
-The magnetic energies still differ, but the rise in the Z$_2$ model depends on how its couplings are adjusted. The density does not. In every Z$_2$ model the hopping cannot act on the symmetric string, as the paper shows, so there are no particles at all above the crossing. In SU(2) the hopping also acts on the symmetric string, with the weight 3/8 that the paper derives and calls the origin of the difference. With the cutoff this gives a density of only 0.11, and the nearest measured value, 0.09 with an error of 0.06, cannot be told from zero. The density of mesons in Fig. 4a of the paper must vanish in the Z$_2$ model too. Its first two points above the crossing are 2.1 and 2.6 error bars above zero, which is a hint at most. In the full theory the density of particles is 0.54 at $g=1.14$.
+The magnetic energies still differ, but the rise in the $Z_2$ model depends on how its couplings are adjusted. The density does not. In every $Z_2$ model the hopping cannot act on the symmetric string, as the paper shows, so there are no particles at all above the crossing. In SU(2) the hopping also acts on the symmetric string, with the weight 3/8 that the paper derives and calls the origin of the difference. With the cutoff this gives a density of only 0.11, and the nearest measured value, 0.09 with an error of 0.06, cannot be told from zero. The density of mesons in Fig. 4a of the paper must vanish in the $Z_2$ model too. Its first two points above the crossing are 2.1 and 2.6 error bars above zero, which is a hint at most. In the full theory the density of particles is 0.54 at $g=1.14$.
 
-A density alone is not enough, because below its crossing a Z$_2$ model can have almost any density. The state must also be known to be even under the reflection that exchanges the links. A density that is clearly not zero in the even ground state would exclude every Z$_2$ model of this kind with positive couplings.
+A density alone is not enough, because below its crossing a $Z_2$ model can have almost any density. The state must also be known to be even under the reflection that exchanges the links. A density that is clearly not zero in the even ground state would exclude every $Z_2$ model of this kind with positive couplings.
 
 ## What this means
 
-The device was asked to prepare the ground state of the model with $j\leq1/2$, and most data agree with it. At its coupling this model differs from every Z$_2$ model, as the paper says. But a magnetic energy that shrinks is no general property of SU(2). At the coupling of the experiment most of the fall is an effect of the cutoff. At most other couplings from $g=0.5$ upwards the energy grows, or there is no level crossing. An experiment with more flux per link should measure the density of particles together with the reflection parity, just above the level crossing. There must be a crossing, so the coupling must be above 1.02. It should not be much larger, because the density falls from 0.62 at $g=1.10$ to 0.32 at $g=1.30$.
+The device was asked to prepare the ground state of the model with $j\leq1/2$, and most data agree with it. At its coupling this model differs from every $Z_2$ model, as the paper says. But a magnetic energy that shrinks is no general property of SU(2). At the coupling of the experiment most of the fall is an effect of the cutoff. At most other couplings from $g=0.5$ upwards the energy grows, or there is no level crossing. An experiment with more flux per link should measure the density of particles together with the reflection parity, just above the level crossing. There must be a crossing, so the coupling must be above 1.02. It should not be much larger, because the density falls from 0.62 at $g=1.10$ to 0.32 at $g=1.30$.
 
 ## Methods
 
@@ -92,7 +92,7 @@ A sum over $b$ is implied. The phases of the paper are absorbed in the fermions 
 
 **Transition.** The reflection that exchanges the links divides the states into two sectors. The broken string is odd, and the symmetric intact string is even. The level crossing is the mass at which the lowest levels of both sectors cross. The mass with $\rho=1/2$ differs from it at the calculated couplings from $g=1.04$ to 1.16 in the full theory, and at strong coupling.
 
-**Z$_2$ model.** We use the six states and the Hamiltonian in the appendix of the paper. With $j\leq1/2$ and $g=1.14$ the magnetic energy goes from −1.32 to −2.00, as the red line in its Fig. 4c.
+**$Z_2$ model.** We use the six states and the Hamiltonian in the appendix of the paper. With $j\leq1/2$ and $g=1.14$ the magnetic energy goes from −1.32 to −2.00, as the red line in its Fig. 4c.
 
 **Coupling.** The ten couplings of the paper are evenly spaced on a logarithmic scale from 0.2 to 10. We infer that its 1.14 stands for 1.138 and its 0.737 for 0.7368. With these values the critical masses round to the published ones.
 

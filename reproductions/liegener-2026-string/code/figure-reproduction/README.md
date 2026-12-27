@@ -16,5 +16,5 @@ Run from the folder of this reproduction after the setup in `environment/README.
 | The model of the experiment is reproduced | Results | largest difference from the published exact curves below 0.0001 | exact diagonalization against the vector graphics of the paper |
 | The string breaks much earlier in the full theory | Fig. 1 | $\rho=1/2$ at 0.075 instead of 0.369 | exact diagonalization |
 | The fall of the magnetic energy is mostly an effect of the cutoff | Fig. 2 | fall of 3% instead of 45% | the same |
-| The density tells SU(2) from Z$_2$ without the cutoff | Table 2 | 0.54 and 0 just above the crossing at $g=1.14$ | the same, for both models |
+| The density tells SU(2) from $Z_2$ without the cutoff | Table 2 | 0.54 and 0 just above the crossing at $g=1.14$ | the same, for both models |
 | The level crossing is absent at weak coupling | Fig. 2 | no crossing from 0.5 to 1.02 | the same, with $j\leq4$ and $j\leq6$ |
