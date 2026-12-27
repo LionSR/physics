@@ -8,7 +8,7 @@ A comparison with the experiment of K. Liegener, F. Kofler et al., *Observation 
 |---|---|---|
 | Two values of the flux, $j\leq1/2$ | The model that the experiment prepares. | Gives the published exact curves. The measured points follow it, with a magnetic energy of the broken string that is somewhat too small. |
 | Full group SU(2) | The same model with all values of the flux. | At $g=1.14$ the string breaks at the mass 0.075 instead of 0.369. The calculated fall of the magnetic energy, the paper's criterion for SU(2), is 3% instead of 45%, and it becomes a rise above $g=1.21$. |
-| Z$_2$, with adjusted couplings | The Abelian model of the paper. | The magnetic energy grows at the transition, and there are no particles above it. In full SU(2) the density there is 0.54 at $g=1.14$, so the density tells the theories apart if the reflection parity of the state is known. |
+| $Z_2$, with adjusted couplings | The Abelian model of the paper. | The magnetic energy grows at the transition, and there are no particles above it. In full SU(2) the density there is 0.54 at $g=1.14$, so the density tells the theories apart if the reflection parity of the state is known. |
 
 ![Density of particles and magnetic energy against the mass, for four limits of the flux and from the experiment](paper/fig1.png)
 
